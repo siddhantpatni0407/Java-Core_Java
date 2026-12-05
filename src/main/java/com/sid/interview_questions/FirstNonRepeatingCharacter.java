@@ -33,7 +33,6 @@ public class FirstNonRepeatingCharacter {
                 return entry.getKey();
             }
         }
-
         return null;
     }
 
