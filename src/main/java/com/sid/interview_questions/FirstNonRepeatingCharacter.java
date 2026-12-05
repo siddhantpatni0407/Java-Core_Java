@@ -13,73 +13,100 @@ package com.sid.interview_questions;
 
 import java.util.LinkedHashMap;
 import java.util.Map;
+import java.util.function.Function;
+import java.util.stream.Collectors;
 
 public class FirstNonRepeatingCharacter {
 
-    /**Approach - 1
-     * Finds the first non-repeating character in the given input string.
-     *
-     * @param input The string to check.
-     * @return The first non-repeating character, or null if all characters repeat.
-     */
-    public static Character findFirstNonRepeatingCharacter1(String input) {
+    // Approach 1: Using LinkedHashMap
+    // Time: O(n), Space: O(k)
+    public static Character findUsingLinkedHashMap(String str) {
 
-        // LinkedHashMap is used to preserve the order of insertion
-        Map<Character, Integer> freqMap = new LinkedHashMap<>();
+        Map<Character, Integer> map = new LinkedHashMap<>();
 
-        // Step 1: Count frequency of each character in the input string
-        for (char ch : input.toCharArray()) {
-            // getOrDefault returns the value if key exists, otherwise returns 0
-            freqMap.put(ch, freqMap.getOrDefault(ch, 0) + 1);
+        for (char ch : str.toCharArray()) {
+            map.put(ch, map.getOrDefault(ch, 0) + 1);
         }
 
-        // Step 2: Iterate through the map to find the first character with frequency 1
-        for (Map.Entry<Character, Integer> entry : freqMap.entrySet()) {
+        for (Map.Entry<Character, Integer> entry : map.entrySet()) {
             if (entry.getValue() == 1) {
-                return entry.getKey(); // Found the first unique character
+                return entry.getKey();
             }
         }
 
-        // If no unique character found, return null
         return null;
     }
 
-    /** Approach - 2
-     * Finds the first non-repeating character in the given input string
-     * by checking if the first and last index of each character are the same.
-     *
-     * @param input The input string
-     * @return The first non-repeating character, or null if none found
-     */
-    public static Character findFirstNonRepeatingCharacter2(String input) {
-        int length = input.length();
+    // Approach 2: Using Character Frequency Array
+    // Time: O(n), Space: O(1) for ASCII characters
+    public static Character findUsingArray(String str) {
 
-        for (int i = 0; i < length; i++) {
-            char currentChar = input.charAt(i);
+        int[] frequency = new int[256];
 
-            // indexOf returns the first occurrence, lastIndexOf returns the last occurrence
-            if (input.indexOf(currentChar) == input.lastIndexOf(currentChar)) {
-                return currentChar; // Found the first non-repeating character
+        for (char ch : str.toCharArray()) {
+            frequency[ch]++;
+        }
+
+        for (char ch : str.toCharArray()) {
+            if (frequency[ch] == 1) {
+                return ch;
             }
         }
 
-        return null; // No unique character found
+        return null;
     }
 
-    /**
-     * Main method to test the functionality with example input.
-     *
-     * @param args Command-line arguments (not used).
-     */
-    public static void main(String[] args) {
-        String input = "aabbcdec";
-        Character result = findFirstNonRepeatingCharacter1(input);
+    // Approach 3: Using indexOf() and lastIndexOf()
+    // Time: O(n^2), Space: O(1)
+    public static Character findUsingIndexOf(String str) {
 
-        if (result != null) {
-            System.out.println("First non-repeating character : " + result);
-        } else {
-            System.out.println("No non-repeating character found.");
+        for (int i = 0; i < str.length(); i++) {
+
+            char ch = str.charAt(i);
+
+            if (str.indexOf(ch) == str.lastIndexOf(ch)) {
+                return ch;
+            }
         }
+
+        return null;
+    }
+
+    // Approach 4: Using Java 8 Stream API
+    // Time: O(n), Space: O(k)
+    public static Character findUsingStream(String str) {
+
+        Map<Character, Long> map = str.chars()
+                .mapToObj(ch -> (char) ch)
+                .collect(Collectors.groupingBy(
+                        Function.identity(),
+                        LinkedHashMap::new,
+                        Collectors.counting()
+                ));
+
+        return map.entrySet()
+                .stream()
+                .filter(entry -> entry.getValue() == 1)
+                .map(Map.Entry::getKey)
+                .findFirst()
+                .orElse(null);
+    }
+
+    public static void main(String[] args) {
+
+        String str = "abachchchz";
+
+        System.out.println("Approach 1 - LinkedHashMap: "
+                + findUsingLinkedHashMap(str));
+
+        System.out.println("Approach 2 - Character Array: "
+                + findUsingArray(str));
+
+        System.out.println("Approach 3 - indexOf: "
+                + findUsingIndexOf(str));
+
+        System.out.println("Approach 4 - Java 8 Stream: "
+                + findUsingStream(str));
     }
 
 }
