@@ -1,8 +1,8 @@
 /**
  * This program finds the first occurrence of a non-repeating character in a given string.
  * Example:
- * Input  : "aabbcdec"
- * Output : 'd'
+ * Input : "abachchchz"
+ * Output: 'b'
  * <p>
  * Approach:
  * 1. Use a LinkedHashMap to count the frequency of each character while maintaining the order.
