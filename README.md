@@ -237,6 +237,7 @@ This package contains standalone coding exercises covering common technical inte
 | Two Sum | [TwoSum.java](src/main/java/com/sid/interview_questions/TwoSum.java) |
 | Three Sum | [ThreeSum.java](src/main/java/com/sid/interview_questions/ThreeSum.java) |
 | Find common elements in arrays | [FindCommonElementsInArrays.java](src/main/java/com/sid/interview_questions/FindCommonElementsInArrays.java) |
+| Find the missing number in an array containing numbers from 0 to N | [MissingNumber.java](src/main/java/com/sid/interview_questions/MissingNumber.java) |
 | Search in sorted 2D matrix | [SearchInSorted2DMatrix.java](src/main/java/com/sid/interview_questions/SearchInSorted2DMatrix.java) |
 | Generate power set | [GeneratePowerSet.java](src/main/java/com/sid/interview_questions/GeneratePowerSet.java) |
 | Daily temperatures | [DailyTemperatures.java](src/main/java/com/sid/interview_questions/DailyTemperatures.java) |
