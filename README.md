@@ -254,6 +254,11 @@ This package contains algorithmic challenges and problem-solving exercises inspi
 | [HourglassSum.java](src/main/java/com/sid/hackerrank/HourglassSum.java) | Find the maximum hourglass sum in a 6 × 6 matrix |
 | [NewYearChaos.java](src/main/java/com/sid/hackerrank/NewYearChaos.java) | Count minimum bribes or detect a too-chaotic queue |
 | [SparseArrays.java](src/main/java/com/sid/hackerrank/SparseArrays.java) | Count occurrences of query strings efficiently |
+| [BalancedBrackets.java](src/main/java/com/sid/hackerrank/BalancedBrackets.java) | Validate balanced brackets using a stack |
+| [SherlockAndAnagrams.java](src/main/java/com/sid/hackerrank/SherlockAndAnagrams.java) | Count pairs of anagrammatic substrings |
+| [MinimumSwaps2.java](src/main/java/com/sid/hackerrank/MinimumSwaps2.java) | Find minimum swaps to sort a permutation |
+| [ArrayManipulation.java](src/main/java/com/sid/hackerrank/ArrayManipulation.java) | Apply range updates using a difference array and prefix sums |
+| [FrequencyQueries.java](src/main/java/com/sid/hackerrank/FrequencyQueries.java) | Support insert, delete and frequency-existence queries efficiently |
 
 ### Review notes
 
