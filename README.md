@@ -146,7 +146,6 @@ Examples are grouped by collection type:
 | Arrays | [array](src/main/java/com/sid/collection_framework/array/) | Sorting, searching, reversing, rotation, duplicates, union, intersection, Kth largest/smallest |
 | Lists | [list](src/main/java/com/sid/collection_framework/list/) | ArrayList operations, iteration, modification, conversion, duplicate removal |
 | Maps | [map](src/main/java/com/sid/collection_framework/map/) | Map operations, ConcurrentHashMap, custom HashMap |
-| Sets | [set](src/main/java/com/sid/collection_framework/set/) | Set operations and implementations, where available |
 
 Useful starting points:
 
