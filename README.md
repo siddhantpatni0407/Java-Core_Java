@@ -1,14 +1,7 @@
 # Java-Core_Java
 
-A hands-on Java repository containing core Java programs, data-structure and algorithm exercises, Java 8 Stream API examples, Java 21 feature demonstrations, and coding questions commonly discussed in technical interviews.
-
-**Repository:** [siddhantpatni0407/Java-Core_Java](https://github.com/siddhantpatni0407/Java-Core_Java)  
-**Last updated:** 2026-12-09  
-**Primary language:** Java  
-**Build tool:** Maven  
-**Java version:** 21
-
----
+A hands-on Java repository containing core Java programs, data-structure and algorithm exercises, Java 8 Stream API
+examples, Java 21 feature demonstrations, and coding questions commonly discussed in technical interviews.
 
 ## Table of Contents
 
@@ -29,27 +22,20 @@ A hands-on Java repository containing core Java programs, data-structure and alg
 
 ## Overview
 
-This repository is a practical learning and interview-preparation collection. Examples are organized by Java topic so that individual concepts and coding exercises can be explored independently.
+This repository is a practical learning and interview-preparation collection. Examples are organized by Java topic so
+that individual concepts and coding exercises can be explored independently.
 
 The codebase currently includes:
 
 - Fundamental programming exercises covering numbers and strings.
 - Array, List, Map, Set, and other collection-related examples.
-- Java 8 features, including lambda expressions, functional interfaces, streams, collectors, Optional, and the modern Date/Time API.
-- Java 21 feature examples, including virtual threads, sequenced collections, record patterns, and pattern-matching switch.
-- Interview-style algorithmic problems involving arrays, strings, streams, collections, searching, sorting, and problem solving.
+- Java 8 features, including lambda expressions, functional interfaces, streams, collectors, Optional, and the modern
+  Date/Time API.
+- Java 21 feature examples, including virtual threads, sequenced collections, record patterns, and pattern-matching
+  switch.
+- Interview-style algorithmic problems involving arrays, strings, streams, collections, searching, sorting, and problem
+  solving.
 - Cryptography and hashing demonstrations.
-
-## Technology Stack
-
-| Technology | Usage |
-|---|---|
-| Java 21 | Main language and compiler target |
-| Maven | Dependency and build management |
-| Lombok | Boilerplate reduction in selected examples |
-| Apache Commons Lang | Utility functions |
-| Jackson | JSON processing and Java time support |
-| Spring Security Crypto | Cryptographic utility examples |
 
 ## Repository Structure
 
@@ -75,63 +61,25 @@ The tree above highlights the main learning areas; it is not an exhaustive listi
 
 ## Getting Started
 
-### Prerequisites
-
-- JDK 21
-- Maven 3.8+ (or an IDE with Maven support)
-- Git
-
-Check the installed versions:
-
-```bash
-java -version
-mvn -version
-```
-
-### Clone the repository
-
-```bash
-git clone https://github.com/siddhantpatni0407/Java-Core_Java.git
-cd Java-Core_Java
-```
-
-### Build the project
-
-```bash
-mvn clean compile
-```
-
-### Run an example
-
-Open the required class in your IDE and run its `main` method. For example:
-
-```text
-src/main/java/com/sid/interview_questions/FirstNonRepeatingCharacter.java
-```
-
-Many examples are standalone classes, so you can run an individual program without starting an application.
-
----
-
 ## Core Java Programs
 
 **Package:** `com.sid.basic_programs`
 
 Fundamental number and string exercises:
 
-| Program | What it demonstrates |
-|---|---|
-| [Anagram.java](src/main/java/com/sid/basic_programs/Anagram.java) | Checking whether two strings are anagrams |
-| [ArmstrongNumber.java](src/main/java/com/sid/basic_programs/ArmstrongNumber.java) | Armstrong number validation |
-| [EvenOddNumber.java](src/main/java/com/sid/basic_programs/EvenOddNumber.java) | Checking even and odd numbers |
-| [Factorial.java](src/main/java/com/sid/basic_programs/Factorial.java) | Factorial calculation |
-| [Fibonacci.java](src/main/java/com/sid/basic_programs/Fibonacci.java) | Fibonacci sequence |
-| [PrimeNumber.java](src/main/java/com/sid/basic_programs/PrimeNumber.java) | Prime number validation |
-| [PrimeFactors.java](src/main/java/com/sid/basic_programs/PrimeFactors.java) | Finding prime factors |
-| [PalindromeNumber.java](src/main/java/com/sid/basic_programs/PalindromeNumber.java) | Numeric palindrome validation |
-| [PalindromeString.java](src/main/java/com/sid/basic_programs/PalindromeString.java) | String palindrome validation |
-| [LeapYear.java](src/main/java/com/sid/basic_programs/LeapYear.java) | Leap year validation |
-| [LargestOfThree.java](src/main/java/com/sid/basic_programs/LargestOfThree.java) | Finding the largest of three numbers |
+| Program                                                                             | What it demonstrates                      |
+|-------------------------------------------------------------------------------------|-------------------------------------------|
+| [Anagram.java](src/main/java/com/sid/basic_programs/Anagram.java)                   | Checking whether two strings are anagrams |
+| [ArmstrongNumber.java](src/main/java/com/sid/basic_programs/ArmstrongNumber.java)   | Armstrong number validation               |
+| [EvenOddNumber.java](src/main/java/com/sid/basic_programs/EvenOddNumber.java)       | Checking even and odd numbers             |
+| [Factorial.java](src/main/java/com/sid/basic_programs/Factorial.java)               | Factorial calculation                     |
+| [Fibonacci.java](src/main/java/com/sid/basic_programs/Fibonacci.java)               | Fibonacci sequence                        |
+| [PrimeNumber.java](src/main/java/com/sid/basic_programs/PrimeNumber.java)           | Prime number validation                   |
+| [PrimeFactors.java](src/main/java/com/sid/basic_programs/PrimeFactors.java)         | Finding prime factors                     |
+| [PalindromeNumber.java](src/main/java/com/sid/basic_programs/PalindromeNumber.java) | Numeric palindrome validation             |
+| [PalindromeString.java](src/main/java/com/sid/basic_programs/PalindromeString.java) | String palindrome validation              |
+| [LeapYear.java](src/main/java/com/sid/basic_programs/LeapYear.java)                 | Leap year validation                      |
+| [LargestOfThree.java](src/main/java/com/sid/basic_programs/LargestOfThree.java)     | Finding the largest of three numbers      |
 
 Browse all examples in [basic_programs](src/main/java/com/sid/basic_programs/).
 
@@ -141,11 +89,11 @@ Browse all examples in [basic_programs](src/main/java/com/sid/basic_programs/).
 
 Examples are grouped by collection type:
 
-| Topic | Directory | Examples |
-|---|---|---|
+| Topic  | Directory                                                  | Examples                                                                                       |
+|--------|------------------------------------------------------------|------------------------------------------------------------------------------------------------|
 | Arrays | [array](src/main/java/com/sid/collection_framework/array/) | Sorting, searching, reversing, rotation, duplicates, union, intersection, Kth largest/smallest |
-| Lists | [list](src/main/java/com/sid/collection_framework/list/) | ArrayList operations, iteration, modification, conversion, duplicate removal |
-| Maps | [map](src/main/java/com/sid/collection_framework/map/) | Map operations, ConcurrentHashMap, custom HashMap |
+| Lists  | [list](src/main/java/com/sid/collection_framework/list/)   | ArrayList operations, iteration, modification, conversion, duplicate removal                   |
+| Maps   | [map](src/main/java/com/sid/collection_framework/map/)     | Map operations, ConcurrentHashMap, custom HashMap                                              |
 
 Useful starting points:
 
@@ -162,19 +110,19 @@ Useful starting points:
 
 Explore Java 8 language and library features through focused examples.
 
-| Topic | Directory | Coverage |
-|---|---|---|
-| Lambda expressions | [lambda](src/main/java/com/sid/java8/features/lambda/) | Lambda syntax, sorting, functional-style implementation |
-| Functional interfaces | [functionalinterface](src/main/java/com/sid/java8/features/functionalinterface/) | Predicate, Function, Consumer, Supplier, BiFunction |
-| Method references | [methodreference](src/main/java/com/sid/java8/features/methodreference/) | Static, instance, and constructor references |
-| Stream API | [stream](src/main/java/com/sid/java8/features/stream/) | Intermediate and terminal operations |
-| Stream basics | [stream/basics](src/main/java/com/sid/java8/features/stream/basics/) | Filtering, mapping, sorting, grouping, reducing, matching |
-| Optional | [optional](src/main/java/com/sid/java8/features/optional/) | Safe null handling, map, flatMap, orElse, orElseThrow |
-| Collectors | [collectors](src/main/java/com/sid/java8/features/collectors/) | Collecting and aggregating stream results |
-| Parallel streams | [parallelstreams](src/main/java/com/sid/java8/features/parallelstreams/) | Parallel stream processing |
-| Date and Time API | [datetime](src/main/java/com/sid/java8/features/datetime/) | LocalDate, LocalDateTime, Instant, Duration, Period, formatting |
-| Default methods | [defaultmethods](src/main/java/com/sid/java8/features/defaultmethods/) | Interface default methods |
-| CompletableFuture | [completablefuture](src/main/java/com/sid/java8/features/completablefuture/) | Asynchronous task composition |
+| Topic                 | Directory                                                                        | Coverage                                                        |
+|-----------------------|----------------------------------------------------------------------------------|-----------------------------------------------------------------|
+| Lambda expressions    | [lambda](src/main/java/com/sid/java8/features/lambda/)                           | Lambda syntax, sorting, functional-style implementation         |
+| Functional interfaces | [functionalinterface](src/main/java/com/sid/java8/features/functionalinterface/) | Predicate, Function, Consumer, Supplier, BiFunction             |
+| Method references     | [methodreference](src/main/java/com/sid/java8/features/methodreference/)         | Static, instance, and constructor references                    |
+| Stream API            | [stream](src/main/java/com/sid/java8/features/stream/)                           | Intermediate and terminal operations                            |
+| Stream basics         | [stream/basics](src/main/java/com/sid/java8/features/stream/basics/)             | Filtering, mapping, sorting, grouping, reducing, matching       |
+| Optional              | [optional](src/main/java/com/sid/java8/features/optional/)                       | Safe null handling, map, flatMap, orElse, orElseThrow           |
+| Collectors            | [collectors](src/main/java/com/sid/java8/features/collectors/)                   | Collecting and aggregating stream results                       |
+| Parallel streams      | [parallelstreams](src/main/java/com/sid/java8/features/parallelstreams/)         | Parallel stream processing                                      |
+| Date and Time API     | [datetime](src/main/java/com/sid/java8/features/datetime/)                       | LocalDate, LocalDateTime, Instant, Duration, Period, formatting |
+| Default methods       | [defaultmethods](src/main/java/com/sid/java8/features/defaultmethods/)           | Interface default methods                                       |
+| CompletableFuture     | [completablefuture](src/main/java/com/sid/java8/features/completablefuture/)     | Asynchronous task composition                                   |
 
 Recommended examples:
 
@@ -190,24 +138,26 @@ Recommended examples:
 
 Practical examples of modern Java capabilities:
 
-| Example | Concept |
-|---|---|
-| [VirtualThreadsExample.java](src/main/java/com/sid/java21/features/VirtualThreadsExample.java) | Creating and running virtual threads |
-| [VirtualThreadFibonacci.java](src/main/java/com/sid/java21/features/VirtualThreadFibonacci.java) | Virtual thread usage in a sample program |
-| [StructuredConcurrencyExample.java](src/main/java/com/sid/java21/features/StructuredConcurrencyExample.java) | Structured concurrency API exploration |
-| [SequencedCollectionExample.java](src/main/java/com/sid/java21/features/SequencedCollectionExample.java) | Sequenced Collection operations |
-| [SequencedMapExample.java](src/main/java/com/sid/java21/features/SequencedMapExample.java) | Sequenced Map operations |
-| [PatternMatchingSwitchExample.java](src/main/java/com/sid/java21/features/PatternMatchingSwitchExample.java) | Pattern matching in switch |
-| [RecordPatternExample.java](src/main/java/com/sid/java21/features/RecordPatternExample.java) | Record patterns |
-| [NullHandlingSwitch.java](src/main/java/com/sid/java21/features/NullHandlingSwitch.java) | Null handling in switch |
-| [CopyOfExample.java](src/main/java/com/sid/java21/features/CopyOfExample.java) | Collection copy factory methods |
-| [HttpClientExample.java](src/main/java/com/sid/java21/features/HttpClientExample.java) | HTTP Client API |
-| [ConcurrentAPICallsExample.java](src/main/java/com/sid/java21/features/ConcurrentAPICallsExample.java) | Concurrent API calls |
-| [StringEnhancementsExample.java](src/main/java/com/sid/java21/features/StringEnhancementsExample.java) | String API enhancements |
+| Example                                                                                                      | Concept                                  |
+|--------------------------------------------------------------------------------------------------------------|------------------------------------------|
+| [VirtualThreadsExample.java](src/main/java/com/sid/java21/features/VirtualThreadsExample.java)               | Creating and running virtual threads     |
+| [VirtualThreadFibonacci.java](src/main/java/com/sid/java21/features/VirtualThreadFibonacci.java)             | Virtual thread usage in a sample program |
+| [StructuredConcurrencyExample.java](src/main/java/com/sid/java21/features/StructuredConcurrencyExample.java) | Structured concurrency API exploration   |
+| [SequencedCollectionExample.java](src/main/java/com/sid/java21/features/SequencedCollectionExample.java)     | Sequenced Collection operations          |
+| [SequencedMapExample.java](src/main/java/com/sid/java21/features/SequencedMapExample.java)                   | Sequenced Map operations                 |
+| [PatternMatchingSwitchExample.java](src/main/java/com/sid/java21/features/PatternMatchingSwitchExample.java) | Pattern matching in switch               |
+| [RecordPatternExample.java](src/main/java/com/sid/java21/features/RecordPatternExample.java)                 | Record patterns                          |
+| [NullHandlingSwitch.java](src/main/java/com/sid/java21/features/NullHandlingSwitch.java)                     | Null handling in switch                  |
+| [CopyOfExample.java](src/main/java/com/sid/java21/features/CopyOfExample.java)                               | Collection copy factory methods          |
+| [HttpClientExample.java](src/main/java/com/sid/java21/features/HttpClientExample.java)                       | HTTP Client API                          |
+| [ConcurrentAPICallsExample.java](src/main/java/com/sid/java21/features/ConcurrentAPICallsExample.java)       | Concurrent API calls                     |
+| [StringEnhancementsExample.java](src/main/java/com/sid/java21/features/StringEnhancementsExample.java)       | String API enhancements                  |
 
 Additional examples are available in the [Java 21 features directory](src/main/java/com/sid/java21/features/).
 
-> **Note:** Some newer Java APIs are preview or incubator features depending on the JDK release and compiler configuration. Check the source comments and the JDK 21 documentation before running those examples; preview features may require `--enable-preview`.
+> **Note:** Some newer Java APIs are preview or incubator features depending on the JDK release and compiler
+> configuration. Check the source comments and the JDK 21 documentation before running those examples; preview features
+> may require `--enable-preview`.
 
 ---
 
@@ -219,55 +169,55 @@ This package contains standalone coding exercises covering common technical inte
 
 ### Strings
 
-| Problem | Source |
-|---|---|
-| First non-repeating character | [FirstNonRepeatingCharacter.java](src/main/java/com/sid/interview_questions/FirstNonRepeatingCharacter.java) |
+| Problem                                        | Source                                                                                                                                       |
+|------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
+| First non-repeating character                  | [FirstNonRepeatingCharacter.java](src/main/java/com/sid/interview_questions/FirstNonRepeatingCharacter.java)                                 |
 | Longest substring without repeating characters | [LongestSubstringWithoutRepeatingCharacters.java](src/main/java/com/sid/interview_questions/LongestSubstringWithoutRepeatingCharacters.java) |
-| Character and word occurrences | [CharacterAndWordOccurrences.java](src/main/java/com/sid/interview_questions/CharacterAndWordOccurrences.java) |
-| Repeated characters | [FindRepeatedCharacters.java](src/main/java/com/sid/interview_questions/FindRepeatedCharacters.java) |
-| Sort characters by frequency | [SortCharactersByFrequency.java](src/main/java/com/sid/interview_questions/SortCharactersByFrequency.java) |
-| Consecutive repeating characters | [FindConsecutiveRepeatingCharacters.java](src/main/java/com/sid/interview_questions/FindConsecutiveRepeatingCharacters.java) |
-| Highest odd number substring | [HighestOddNumberSubstring.java](src/main/java/com/sid/interview_questions/HighestOddNumberSubstring.java) |
-| Group strings by length | [GroupStringsByLength.java](src/main/java/com/sid/interview_questions/GroupStringsByLength.java) |
+| Character and word occurrences                 | [CharacterAndWordOccurrences.java](src/main/java/com/sid/interview_questions/CharacterAndWordOccurrences.java)                               |
+| Repeated characters                            | [FindRepeatedCharacters.java](src/main/java/com/sid/interview_questions/FindRepeatedCharacters.java)                                         |
+| Sort characters by frequency                   | [SortCharactersByFrequency.java](src/main/java/com/sid/interview_questions/SortCharactersByFrequency.java)                                   |
+| Consecutive repeating characters               | [FindConsecutiveRepeatingCharacters.java](src/main/java/com/sid/interview_questions/FindConsecutiveRepeatingCharacters.java)                 |
+| Highest odd number substring                   | [HighestOddNumberSubstring.java](src/main/java/com/sid/interview_questions/HighestOddNumberSubstring.java)                                   |
+| Group strings by length                        | [GroupStringsByLength.java](src/main/java/com/sid/interview_questions/GroupStringsByLength.java)                                             |
 
 ### Arrays and Searching
 
-| Problem | Source |
-|---|---|
-| Two Sum | [TwoSum.java](src/main/java/com/sid/interview_questions/TwoSum.java) |
-| Three Sum | [ThreeSum.java](src/main/java/com/sid/interview_questions/ThreeSum.java) |
-| Find common elements in arrays | [FindCommonElementsInArrays.java](src/main/java/com/sid/interview_questions/FindCommonElementsInArrays.java) |
-| Find the missing number in an array containing numbers from 0 to N | [MissingNumber.java](src/main/java/com/sid/interview_questions/MissingNumber.java) |
-| Search in sorted 2D matrix | [SearchInSorted2DMatrix.java](src/main/java/com/sid/interview_questions/SearchInSorted2DMatrix.java) |
-| Generate power set | [GeneratePowerSet.java](src/main/java/com/sid/interview_questions/GeneratePowerSet.java) |
-| Daily temperatures | [DailyTemperatures.java](src/main/java/com/sid/interview_questions/DailyTemperatures.java) |
-| Stable threshold split | [StableThresholdSplit.java](src/main/java/com/sid/interview_questions/StableThresholdSplit.java) |
-| Maximum stock profit | [StockMaximumProfit.java](src/main/java/com/sid/interview_questions/StockMaximumProfit.java) |
-| Balanced brackets | [BalancedBrackets.java](src/main/java/com/sid/interview_questions/BalancedBrackets.java) |
+| Problem                                                            | Source                                                                                                       |
+|--------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
+| Two Sum                                                            | [TwoSum.java](src/main/java/com/sid/interview_questions/TwoSum.java)                                         |
+| Three Sum                                                          | [ThreeSum.java](src/main/java/com/sid/interview_questions/ThreeSum.java)                                     |
+| Find common elements in arrays                                     | [FindCommonElementsInArrays.java](src/main/java/com/sid/interview_questions/FindCommonElementsInArrays.java) |
+| Find the missing number in an array containing numbers from 0 to N | [MissingNumber.java](src/main/java/com/sid/interview_questions/MissingNumber.java)                           |
+| Search in sorted 2D matrix                                         | [SearchInSorted2DMatrix.java](src/main/java/com/sid/interview_questions/SearchInSorted2DMatrix.java)         |
+| Generate power set                                                 | [GeneratePowerSet.java](src/main/java/com/sid/interview_questions/GeneratePowerSet.java)                     |
+| Daily temperatures                                                 | [DailyTemperatures.java](src/main/java/com/sid/interview_questions/DailyTemperatures.java)                   |
+| Stable threshold split                                             | [StableThresholdSplit.java](src/main/java/com/sid/interview_questions/StableThresholdSplit.java)             |
+| Maximum stock profit                                               | [StockMaximumProfit.java](src/main/java/com/sid/interview_questions/StockMaximumProfit.java)                 |
+| Balanced brackets                                                  | [BalancedBrackets.java](src/main/java/com/sid/interview_questions/BalancedBrackets.java)                     |
 
 ### Java 8 Streams and Collections
 
-| Problem | Source |
-|---|---|
-| Filter valid integers from strings | [FilterValidIntegers.java](src/main/java/com/sid/interview_questions/FilterValidIntegers.java) |
-| Flatten and sort a nested list | [FlattenAndSortNestedListDescending.java](src/main/java/com/sid/interview_questions/FlattenAndSortNestedListDescending.java) |
-| Move zeros to the end | [MoveZerosToEnd.java](src/main/java/com/sid/interview_questions/MoveZerosToEnd.java) |
-| Sum digits in an integer array | [SumOfDigitsInIntegerArray.java](src/main/java/com/sid/interview_questions/SumOfDigitsInIntegerArray.java) |
-| Product feature stream operations | [ProductFeatureStreamOperations.java](src/main/java/com/sid/interview_questions/ProductFeatureStreamOperations.java) |
-| Sort employees by name and DOB | [SortEmployeesByNameAndDob.java](src/main/java/com/sid/interview_questions/SortEmployeesByNameAndDob.java) |
-| Increase salary and filter employees | [IncreaseSalaryAndFilterEmployees.java](src/main/java/com/sid/interview_questions/IncreaseSalaryAndFilterEmployees.java) |
-| Top three paid employees per department | [TopThreeHighestPaidEmployeesByDepartment.java](src/main/java/com/sid/interview_questions/TopThreeHighestPaidEmployeesByDepartment.java) |
-| Highest and second-highest employee salary | [HighestAndSecondHighestEmployeeSalary.java](src/main/java/com/sid/interview_questions/HighestAndSecondHighestEmployeeSalary.java) |
-| Nth-highest employee salary | [NthHighestEmployeeSalary.java](src/main/java/com/sid/interview_questions/NthHighestEmployeeSalary.java) |
+| Problem                                    | Source                                                                                                                                   |
+|--------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|
+| Filter valid integers from strings         | [FilterValidIntegers.java](src/main/java/com/sid/interview_questions/FilterValidIntegers.java)                                           |
+| Flatten and sort a nested list             | [FlattenAndSortNestedListDescending.java](src/main/java/com/sid/interview_questions/FlattenAndSortNestedListDescending.java)             |
+| Move zeros to the end                      | [MoveZerosToEnd.java](src/main/java/com/sid/interview_questions/MoveZerosToEnd.java)                                                     |
+| Sum digits in an integer array             | [SumOfDigitsInIntegerArray.java](src/main/java/com/sid/interview_questions/SumOfDigitsInIntegerArray.java)                               |
+| Product feature stream operations          | [ProductFeatureStreamOperations.java](src/main/java/com/sid/interview_questions/ProductFeatureStreamOperations.java)                     |
+| Sort employees by name and DOB             | [SortEmployeesByNameAndDob.java](src/main/java/com/sid/interview_questions/SortEmployeesByNameAndDob.java)                               |
+| Increase salary and filter employees       | [IncreaseSalaryAndFilterEmployees.java](src/main/java/com/sid/interview_questions/IncreaseSalaryAndFilterEmployees.java)                 |
+| Top three paid employees per department    | [TopThreeHighestPaidEmployeesByDepartment.java](src/main/java/com/sid/interview_questions/TopThreeHighestPaidEmployeesByDepartment.java) |
+| Highest and second-highest employee salary | [HighestAndSecondHighestEmployeeSalary.java](src/main/java/com/sid/interview_questions/HighestAndSecondHighestEmployeeSalary.java)       |
+| Nth-highest employee salary                | [NthHighestEmployeeSalary.java](src/main/java/com/sid/interview_questions/NthHighestEmployeeSalary.java)                                 |
 
 ### Data Structures and Object-Oriented Exercises
 
-| Problem | Source |
-|---|---|
+| Problem                           | Source                                                                                                             |
+|-----------------------------------|--------------------------------------------------------------------------------------------------------------------|
 | Binary tree level-order traversal | [BinaryTreeLevelOrderTraversal.java](src/main/java/com/sid/interview_questions/BinaryTreeLevelOrderTraversal.java) |
-| Cinema booking system | [CinemaBookingSystem.java](src/main/java/com/sid/interview_questions/CinemaBookingSystem.java) |
-| Top-performing students | [TopPerformingStudents.java](src/main/java/com/sid/interview_questions/TopPerformingStudents.java) |
-| Convert words to number | [ConvertWordsToNumber.java](src/main/java/com/sid/interview_questions/ConvertWordsToNumber.java) |
+| Cinema booking system             | [CinemaBookingSystem.java](src/main/java/com/sid/interview_questions/CinemaBookingSystem.java)                     |
+| Top-performing students           | [TopPerformingStudents.java](src/main/java/com/sid/interview_questions/TopPerformingStudents.java)                 |
+| Convert words to number           | [ConvertWordsToNumber.java](src/main/java/com/sid/interview_questions/ConvertWordsToNumber.java)                   |
 
 For the complete list, browse [all interview question source files](src/main/java/com/sid/interview_questions/).
 
@@ -277,33 +227,23 @@ For the complete list, browse [all interview question source files](src/main/jav
 
 **Package:** `com.sid.algorithm.security.encryption_decryption`
 
-| Example | Concept |
-|---|---|
-| [AESExample.java](src/main/java/com/sid/algorithm/security/encryption_decryption/AESExample.java) | AES encryption/decryption demonstration |
-| [RSAExample.java](src/main/java/com/sid/algorithm/security/encryption_decryption/RSAExample.java) | RSA key-pair encryption/decryption demonstration |
-| [BlowfishExample.java](src/main/java/com/sid/algorithm/security/encryption_decryption/BlowfishExample.java) | Blowfish cipher demonstration |
-| [DESExample.java](src/main/java/com/sid/algorithm/security/encryption_decryption/DESExample.java) | DES cipher demonstration |
-| [SHA256Example.java](src/main/java/com/sid/algorithm/security/encryption_decryption/SHA256Example.java) | SHA-256 digest generation |
-| [MD5Example.java](src/main/java/com/sid/algorithm/security/encryption_decryption/MD5Example.java) | MD5 digest demonstration |
+| Example                                                                                                     | Concept                                          |
+|-------------------------------------------------------------------------------------------------------------|--------------------------------------------------|
+| [AESExample.java](src/main/java/com/sid/algorithm/security/encryption_decryption/AESExample.java)           | AES encryption/decryption demonstration          |
+| [RSAExample.java](src/main/java/com/sid/algorithm/security/encryption_decryption/RSAExample.java)           | RSA key-pair encryption/decryption demonstration |
+| [BlowfishExample.java](src/main/java/com/sid/algorithm/security/encryption_decryption/BlowfishExample.java) | Blowfish cipher demonstration                    |
+| [DESExample.java](src/main/java/com/sid/algorithm/security/encryption_decryption/DESExample.java)           | DES cipher demonstration                         |
+| [SHA256Example.java](src/main/java/com/sid/algorithm/security/encryption_decryption/SHA256Example.java)     | SHA-256 digest generation                        |
+| [MD5Example.java](src/main/java/com/sid/algorithm/security/encryption_decryption/MD5Example.java)           | MD5 digest demonstration                         |
 
-These classes are learning examples, not production security guidance. DES, Blowfish, and MD5 are legacy algorithms and should not be selected for new security-sensitive applications. Prefer modern, reviewed cryptographic designs and authenticated encryption.
+These classes are learning examples, not production security guidance. DES, Blowfish, and MD5 are legacy algorithms and
+should not be selected for new security-sensitive applications. Prefer modern, reviewed cryptographic designs and
+authenticated encryption.
 
 ## Additional Reference Examples
 
-The [org.references.java8](src/main/java/org/references/java8/) package contains additional reference implementations and demonstrations for Java 8 topics, including functional interfaces, Optional, streams, map vs. flatMap, parallel streams, and exception handling.
+The [org.references.java8](src/main/java/org/references/java8/) package contains additional reference implementations
+and demonstrations for Java 8 topics, including functional interfaces, Optional, streams, map vs. flatMap, parallel
+streams, and exception handling.
 
 ---
-
-## How to Contribute
-
-1. Fork the repository.
-2. Create a feature branch for your changes.
-3. Add examples under the package that best matches the topic.
-4. Use descriptive class names and include a short problem statement or comments where useful.
-5. Verify that the project compiles with Java 21 using `mvn clean compile`.
-6. Submit a pull request with a clear summary.
-
----
-
-**Happy Coding!**  
-If this repository helps with your Java learning or interview preparation, consider giving it a ⭐.
