@@ -12,28 +12,19 @@
         <maven.compiler.release>21</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
-        <lombok.version>1.18.49</lombok.version>
+        <lombok.version>1.18.48</lombok.version>
         <commons-lang3.version>3.22.0</commons-lang3.version>
-        <jackson.version>2.21.9</jackson.version>
+        <jackson.version>2.23.0</jackson.version>
         <spring-security.version>7.2.0</spring-security.version>
     </properties>
 
     <dependencyManagement>
         <dependencies>
-            <!-- Keep all Jackson modules on the same supported release line. -->
+            <!-- Keep all Jackson components on one compatible release. -->
             <dependency>
                 <groupId>com.fasterxml.jackson</groupId>
                 <artifactId>jackson-bom</artifactId>
                 <version>${jackson.version}</version>
-                <type>pom</type>
-                <scope>import</scope>
-            </dependency>
-
-            <!-- Centralize Spring Security module versions. -->
-            <dependency>
-                <groupId>org.springframework.security</groupId>
-                <artifactId>spring-security-bom</artifactId>
-                <version>${spring-security.version}</version>
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
@@ -49,7 +40,7 @@
             <scope>provided</scope>
         </dependency>
 
-        <!-- Apache Commons Lang; 3.18.0+ fixes CVE-2025-48924. -->
+        <!-- Apache Commons Lang 3.18.0+ fixes CVE-2025-48924. -->
         <dependency>
             <groupId>org.apache.commons</groupId>
             <artifactId>commons-lang3</artifactId>
@@ -78,6 +69,7 @@
         <dependency>
             <groupId>org.springframework.security</groupId>
             <artifactId>spring-security-crypto</artifactId>
+            <version>${spring-security.version}</version>
         </dependency>
     </dependencies>
 </project>
