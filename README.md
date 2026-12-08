@@ -237,6 +237,36 @@ For the complete list, browse [all interview question source files](src/main/jav
 
 ---
 
+## HackerRank Solutions
+
+**Package:** `com.sid.hackerrank`
+
+This package contains algorithmic challenges and problem-solving exercises inspired by HackerRank. Existing solutions have also been reviewed and corrected for the issues noted below.
+
+| Program | Problem / Description |
+|---|---|
+| [DNSCache.java](src/main/java/com/sid/hackerrank/DNSCache.java) | Simulate URL lookups using an LRU DNS cache and cumulative lookup time |
+| [FizzBuzz.java](src/main/java/com/sid/hackerrank/FizzBuzz.java) | Print Fizz, Buzz, or FizzBuzz for a range of numbers |
+| [SumOfKPrimeNumbers.java](src/main/java/com/sid/hackerrank/SumOfKPrimeNumbers.java) | Determine whether a number can be expressed as the sum of exactly K primes |
+| [TotalExecutionTime.java](src/main/java/com/sid/hackerrank/TotalExecutionTime.java) | Calculate the sum of task durations, counting overlapping tasks separately |
+| [ZigzagTraversal.java](src/main/java/com/sid/hackerrank/ZigzagTraversal.java) | Traverse a rectangular matrix diagonally in alternating zigzag directions |
+| [LeftRotation.java](src/main/java/com/sid/hackerrank/LeftRotation.java) | Rotate an array left by D positions |
+| [HourglassSum.java](src/main/java/com/sid/hackerrank/HourglassSum.java) | Find the maximum hourglass sum in a 6 × 6 matrix |
+| [NewYearChaos.java](src/main/java/com/sid/hackerrank/NewYearChaos.java) | Count minimum bribes or detect a too-chaotic queue |
+| [SparseArrays.java](src/main/java/com/sid/hackerrank/SparseArrays.java) | Count occurrences of query strings efficiently |
+
+### Review notes
+
+- **DNSCache:** Fixed lookup and insertion to use the current URL, and implemented access-ordered LRU eviction. The result records cumulative time after each lookup.
+- **SumOfKPrimeNumbers:** Replaced shortcuts that could return incorrect results with prime-sieve plus dynamic programming for exactly K primes.
+- **TotalExecutionTime:** Simplified duration calculation. Overlapping tasks are counted independently, matching the original implementation's behavior.
+- **ZigzagTraversal:** Removed fixed row/column constants and implemented alternating diagonal traversal for rectangular matrices.
+- **FizzBuzz:** Retained the original `FizzBuzz_412` output for multiples of both 3 and 5.
+
+Run each standalone example by executing its `main()` method from your IDE. The added examples include sample inputs and basic complexity notes.
+
+---
+
 ## Security and Cryptography
 
 **Package:** `com.sid.algorithm.security.encryption_decryption`
