@@ -1,168 +1,309 @@
-# 📌 Java-Core_Java
+# Java-Core_Java
 
-## **📝 Last Updated :** **`2026-12-08`**
+A hands-on Java repository containing core Java programs, data-structure and algorithm exercises, Java 8 Stream API examples, Java 21 feature demonstrations, and coding questions commonly discussed in technical interviews.
 
-## 🏷 Programs Details
+**Repository:** [siddhantpatni0407/Java-Core_Java](https://github.com/siddhantpatni0407/Java-Core_Java)  
+**Last updated:** 2026-12-09  
+**Primary language:** Java  
+**Build tool:** Maven  
+**Java version:** 21
 
-| **Package Name**                                   | **Program File**                                                                                                                                                                                             | **Problem Definition**                                                                                                                                                                                             | **Concept Used**                                        | **Status** |
-|----------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------|------------|
-| `com.sid.algorithm.security.encryption_decryption` | [AESExample.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/algorithm/security/encryption_decryption/AESExample.java)                                            | Encrypts and decrypts data using AES (Advanced Encryption Standard) algorithm with a 256-bit key.                                                                                                                  | AES, Cipher API, Base64 Encoding                        | ✅          |
-| `com.sid.algorithm.security.encryption_decryption` | [BlowfishExample.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/algorithm/security/encryption_decryption/BlowfishExample.java)                                  | Implements Blowfish encryption and decryption with a 128-bit key.                                                                                                                                                  | Blowfish, Cipher API, Base64 Encoding                   | ✅          |
-| `com.sid.algorithm.security.encryption_decryption` | [DESExample.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/algorithm/security/encryption_decryption/DESExample.java)                                            | Uses Data Encryption Standard (DES) to encrypt and decrypt data with a 56-bit key.                                                                                                                                 | DES, Cipher API, Base64 Encoding                        | ✅          |
-| `com.sid.algorithm.security.encryption_decryption` | [MD5Example.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/algorithm/security/encryption_decryption/MD5Example.java)                                            | Generates an MD5 hash for a given input string.                                                                                                                                                                    | MD5, MessageDigest API                                  | ✅          |
-| `com.sid.algorithm.security.encryption_decryption` | [RSAExample.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/algorithm/security/encryption_decryption/RSAExample.java)                                            | Uses RSA public-private key pair for encrypting and decrypting data with 2048-bit keys.                                                                                                                            | RSA, KeyPair, Cipher API, Base64 Encoding               | ✅          |
-| `com.sid.algorithm.security.encryption_decryption` | [SHA256Example.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/algorithm/security/encryption_decryption/SHA256Example.java)                                      | Generates a SHA-256 hash from a given string.                                                                                                                                                                      | SHA-256, MessageDigest API                              | ✅          |
-| `com.sid.basic_programs`                           | [Anagram.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/basic_programs/Anagram.java)                                                                            | Check whether two given strings are an Anagram of each other or not                                                                                                                                                | HashMap, Char array                                     | ✅          |
-| `com.sid.basic_programs`                           | [ArmstrongNumber.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/basic_programs/ArmstrongNumber.java)                                                            | Check whether given number is Armstrong number or not                                                                                                                                                              | While loop, math ops                                    | ✅          |
-| `com.sid.basic_programs`                           | [EvenOddNumber.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/basic_programs/EvenOddNumber.java)                                                                | check given number is Even or Odd                                                                                                                                                                                  | Bitwise OR, AND, XOR operators                          | ✅          |
-| `com.sid.basic_programs`                           | [Factorial.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/basic_programs/Factorial.java)                                                                        | Factorial of number                                                                                                                                                                                                | Math operations                                         | ✅          |
-| `com.sid.basic_programs`                           | [Fibonacci.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/basic_programs/FibonacciSeries.java)                                                                  | Fibonacci series of number                                                                                                                                                                                         | For loop, Math ops                                      | ✅          |
-| `com.sid.basic_programs`                           | [FibonacciSeries.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/basic_programs/Anagram.java)                                                                    | Fibonacci series of input number                                                                                                                                                                                   | For loop, Math ops                                      | ✅          |
-| `com.sid.basic_programs`                           | [LargestOfThree.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/basic_programs/LargestOfThree.java)                                                              | Largest among three number                                                                                                                                                                                         | While loop                                              | ✅          |
-| `com.sid.basic_programs`                           | [LeapYear.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/basic_programs/LeapYear.java)                                                                          | Function to check whether given year is Leap year or not                                                                                                                                                           | Math ops                                                | ✅          |
-| `com.sid.basic_programs`                           | [PalindromeNumber.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/basic_programs/PalindromeNumber.java)                                                          | Check the given number is palindrome number or not                                                                                                                                                                 | Math ops                                                | ✅          |
-| `com.sid.basic_programs`                           | [PalindromeString.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/basic_programs/PalindromeString.java)                                                          | Check the given string is palindrome number or not                                                                                                                                                                 | While loop, Math ops                                    | ✅          |
-| `com.sid.basic_programs`                           | [PrimeFactors.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/basic_programs/PrimeFactors.java)                                                                  | Print prime factors for given number                                                                                                                                                                               | While loop, Math ops                                    | ✅          |
-| `com.sid.basic_programs`                           | [PrimeNumber.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/basic_programs/PrimeNumber.java)                                                                    | Check the given number is prime number or not                                                                                                                                                                      | Math ops                                                | ✅          |
-| `com.sid.basic_programs`                           | [PrimeNumberInRange.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/basic_programs/PrimeNumberInRange.java)                                                      | Print prime between two numbers                                                                                                                                                                                    | Math ops                                                | ✅          |
-| `com.sid.basic_programs`                           | [SwapNumbersWithoutThirdVariable.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/basic_programs/SwapNumbersWithoutThirdVariable.java)                            | Swap two numbers without using temporary variable                                                                                                                                                                  | Math ops                                                | ✅          |
-| `com.sid.com.sid.collection_framework.array`       | [ArrayOperations.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/collection_framework/array/ArrayOperations.java)                                                | Sum of array elements                                                                                                                                                                                              | For loop, Array                                         | ✅          |
-| `com.sid.com.sid.collection_framework.array`       | [ArraySort.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/collection_framework/array/ArraySort.java)                                                            | Array sort                                                                                                                                                                                                         | Arrays                                                  | ✅          |
-| `com.sid.com.sid.collection_framework.array`       | [ArraySum.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/collection_framework/array/ArraySum.java)                                                              | Array Sum                                                                                                                                                                                                          | Array                                                   | ✅          |
-| `com.sid.com.sid.collection_framework.array`       | [FindDuplicates.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/collection_framework/array/FindDuplicates.java)                                                  | Find duplicate numbers in Array                                                                                                                                                                                    | Array                                                   | ✅          |
-| `com.sid.com.sid.collection_framework.array`       | [IntersectionArrays.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/collection_framework/array/IntersectionArrays.java)                                          | Find common numbers in two arrays                                                                                                                                                                                  | Array, For loop                                         | ✅          |
-| `com.sid.com.sid.collection_framework.array`       | [KthLargestElement.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/collection_framework/array/KthLargestElement.java)                                            | Find Kth largest number in the array                                                                                                                                                                               | Arrays                                                  | ✅          |
-| `com.sid.com.sid.collection_framework.array`       | [KthSmallestElement.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/collection_framework/array/KthSmallestElement.java)                                          | Find Kth smallest number in the array                                                                                                                                                                              | Arrays                                                  | ✅          |
-| `com.sid.com.sid.collection_framework.array`       | [LargestElement.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/collection_framework/array/LargestElement.java)                                                  | Find largest number in the array                                                                                                                                                                                   | Array, For loop                                         | ✅          |
-| `com.sid.com.sid.collection_framework.array`       | [MergeArrays.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/collection_framework/array/MergeArrays.java)                                                        | Merge two arrays                                                                                                                                                                                                   | Array, While, For loop                                  | ✅          |
-| `com.sid.com.sid.collection_framework.array`       | [MissingNumber.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/collection_framework/array/MissingNumber.java)                                                    | Find missing number in array                                                                                                                                                                                       | Array, For loop                                         | 🔧         |
-| `com.sid.com.sid.collection_framework.array`       | [RemoveDuplicates.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/collection_framework/array/RemoveDuplicates.java)                                              | Remove duplicate number from array                                                                                                                                                                                 | Array, For loop                                         | ✅          |
-| `com.sid.com.sid.collection_framework.array`       | [ReverseArray.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/collection_framework/array/ReverseArray.java)                                                      | Reverse array                                                                                                                                                                                                      | Array, For loop                                         | ✅          |
-| `com.sid.com.sid.collection_framework.array`       | [RotateArray.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/collection_framework/array/RotateArray.java)                                                        | Rotate array                                                                                                                                                                                                       | Array, While, For loop                                  | 🔧         |
-| `com.sid.com.sid.collection_framework.array`       | [SearchElement.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/collection_framework/array/SearchElement.java)                                                    | Search given number in array                                                                                                                                                                                       | Array, For loop                                         | ✅          |
-| `com.sid.com.sid.collection_framework.array`       | [SecondLargest.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/collection_framework/array/SecondLargest.java)                                                    | Find second largest number in array                                                                                                                                                                                | Array, For loop                                         | ✅          |
-| `com.sid.com.sid.collection_framework.array`       | [UnionArrays.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/collection_framework/array/UnionArrays.java)                                                        | Union array                                                                                                                                                                                                        | Array, For loop                                         | ✅          |
-| `com.sid.com.sid.collection_framework.list`        | [ArrayListDemo.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/collection_framework/list/ArrayListDemo.java)                                                     | ArrayList Operations with different methods                                                                                                                                                                        | ArrayList                                               | ✅          |
-| `com.sid.com.sid.collection_framework.list`        | [RemoveDuplicateInArraylist.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/collection_framework/list/RemoveDuplicateInArraylist.java)                           | Remove duplicate elements from ArrayList                                                                                                                                                                           | ArrayList, LinkedHashSet                                | ✅          |
-| `com.sid.collection_framework.map`                 | [MapDemo1.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/collection_framework/map/MapDemo1.java)                                                                | Map demo                                                                                                                                                                                                           | Map, HashMap                                            | ✅          |
-| `com.sid.common.model`                             | [Employee.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/common/model/Employee.java)                                                                            | Employee model class                                                                                                                                                                                               | Basic                                                   | ✅          |
-| `com.sid.common.model`                             | [Student.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/common/model/Student.java)                                                                              | Student model class                                                                                                                                                                                                | Basic                                                   | ✅          |
-| `com.sid.comparable_and_comparator`                | [EmployeeSortingExample.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/comparable_and_comparator/EmployeeSortingExample.java)                                   | Demonstrate Comparable and Comparator for Employee sorting.                                                                                                                                                        | Comparator                                              | ✅          |
-| `********************`                             | ********************                                                                                                                                                                                         | ********************                                                                                                                                                                                               | ********************                                    | ✅          |
-| `com.sid.interview_questions`                      | [GroupStringsByLength.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/GroupStringsByLength.java)                                             | Group a list of strings based on their lengths and count the number of strings in each group.                                                                                                                      | Stream ops, Map functions, forEach                      | ✅          |
-| `com.sid.interview_questions`                      | [HighestOddNumberSubstring.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/HighestOddNumberSubstring.java)                                   | Find Highest Odd Number.                                                                                                                                                                                           | Stream ops, Math ops                                    | ✅          |
-| `com.sid.interview_questions`                      | [NthHighestEmployeeSalary.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/NthHighestEmployeeSalary.java)                                     | Find Nth Highest salary of Employee using Java 8 Stream.                                                                                                                                                           | Stream ops, Map                                         | ✅          |
-| `com.sid.interview_questions`                      | [ConvertWordsToNumber.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/ConvertWordsToNumber.java)                                             | Convert a string representing numbers into an integer.                                                                                                                                                             | Math ops                                                | ✅          |
-| `com.sid.interview_questions`                      | [BalancedBrackets.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/BalancedBrackets.java)                                                     | Check if a string containing brackets ((), {}, []) is balanced, ensuring each opening bracket has a corresponding closing bracket in the correct order.                                                            | Stack, Switch case                                      | ✅          |
-| `com.sid.interview_questions`                      | [TopPerformingStudents.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/TopPerformingStudents.java)                                           | Given a list of students with names, exam subjects, and grades, implement methods to find the top-performing students, return them as a map, format the results as a string, and identify a single highest scorer. | Stream ops, Map                                         | ✅          |
-| `com.sid.interview_questions`                      | [ThreeSum.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/ThreeSum.java)                                                                     | Find all unique triplets in the given integer array whose sum is zero                                                                                                                                              | Arrays, While loop                                      | ✅          |
-| `com.sid.interview_questions`                      | [TwoSum.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/TwoSum.java)                                                                         | Find the indices of two numbers in the array that add up to the given target sum.                                                                                                                                  | Map, For loop                                           | ✅          |
-| `com.sid.interview_questions`                      | [MoveSmallestCharacterToFront.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/MoveSmallestCharacterToFront.java)                             | Find smallest sub string.                                                                                                                                                                                          | StringBuilder                                           | ✅          |
-| `com.sid.interview_questions`                      | [CinemaBookingSystem.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/CinemaBookingSystem.java)                                               | Cinema Booking System                                                                                                                                                                                              | Multiple class                                          | ✅          |
-| `com.sid.interview_questions`                      | [ProductFeatureStreamOperations.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/ProductFeatureStreamOperations.java)                         | Manage product and feature data using Java 8 Stream API                                                                                                                                                            | Stream API                                              | ✅          |
-| `com.sid.interview_questions`                      | [FirstNonRepeatingCharacter.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/FirstNonRepeatingCharacter.java)                                 | Find the first occurrence of non-repeating character in String                                                                                                                                                     | Map                                                     | ✅          |
-| `com.sid.interview_questions`                      | [HighestAndSecondHighestEmployeeSalary.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/HighestAndSecondHighestEmployeeSalary.java)           | Find the highest and second highest salary of employee using java 8                                                                                                                                                | Java Stream                                             | ✅          |
-| `com.sid.interview_questions`                      | [Java8StreamOperations.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/Java8StreamOperations.java)                                           | Stream operations                                                                                                                                                                                                  | Java Stream                                             | ✅          |
-| `com.sid.interview_questions`                      | [CharacterAndWordOccurrences.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/CharacterAndWordOccurrences.java)                               | Find occurrence of Character and Word in String                                                                                                                                                                    | Java Stream, Map, TreeMap                               | ✅          |
-| `com.sid.interview_questions`                      | [PalindromeStringAndNumber.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/PalindromeStringAndNumber.java)                                   | Palindrome String and Number                                                                                                                                                                                       | Java Stream                                             | ✅          |
-| `com.sid.interview_questions`                      | [SumOfDigitsInIntegerArray.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/SumOfDigitsInIntegerArray.java)                                   | Calculate the sum of all digits present in an array of integers. I/P : int[] arr = {123, 456, 789} O/P : 45                                                                                                        | Java Stream                                             | ✅          |
-| `com.sid.interview_questions`                      | [CountAlphabetCharacters.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/CountAlphabetCharacters.java)                                       | Counts only alphabet characters ignoring digits and special characters                                                                                                                                             | Java Stream                                             | ✅          |
-| `com.sid.interview_questions`                      | [MoveZerosToEnd.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/MoveZerosToEnd.java)                                                         | Move all zeros to the end of a list while maintaining the relative order of non-zero elements using Java 8 features                                                                                                | Java Stream, Map                                        | ✅          |
-| `com.sid.interview_questions`                      | [FindRepeatedCharacters.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/FindRepeatedCharacters.java)                                         | Find and return all repeated characters in a given string                                                                                                                                                          | Java Stream, Map                                        | ✅          |
-| `com.sid.interview_questions`                      | [FlattenAndSortNestedListDescending.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/FlattenAndSortNestedListDescending.java)                 | Flatten a nested list (List of Lists of Integers) into a single list, sort all elements in descending order, and print the output                                                                                  | Stream                                                  | ✅          |
-| `com.sid.interview_questions`                      | [SearchInSorted2DMatrix.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/SearchInSorted2DMatrix.java)                                         | Search for a target element in a row-wise and column-wise sorted 2D matrix                                                                                                                                         | while, for loop                                         | ✅          |
-| `com.sid.interview_questions`                      | [FindCommonElementsInArrays.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/FindCommonElementsInArrays.java)                                 | Find common elements between two integer arrays                                                                                                                                                                    | Set, HashSet, Arrays                                    | ✅          |
-| `com.sid.interview_questions`                      | [IncreaseSalaryAndFilterEmployees.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/IncreaseSalaryAndFilterEmployees.java)                     | Increase the salary of all employees by 5000 and filter those whose names start with 'A'                                                                                                                           | Stream                                                  | ✅          |
-| `com.sid.interview_questions`                      | [SortEmployeesByNameAndDob.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/SortEmployeesByNameAndDob.java)                                   | Sort a list of Employee objects first by employee name (alphabetically), and then by date of birth (DOB) using Java Stream API                                                                                     | Stream                                                  | ✅          |
-| `com.sid.interview_questions`                      | [FindConsecutiveRepeatingCharacters.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/FindConsecutiveRepeatingCharacters.java)                 | Find all consecutive repeating characters in a string                                                                                                                                                              | Stream                                                  | ✅          |
-| `com.sid.interview_questions`                      | [SortCharactersByFrequency.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/SortCharactersByFrequency.java)                                   | Sort a string by the frequency of characters in decreasing order, where characters with higher frequency appear first.                                                                                             | Map, PriorityQueue, StringBuilder                       | ✅          |
-| `com.sid.interview_questions`                      | [EmployeeStreamOperations.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/EmployeeStreamOperations.java)                                     | Find the highest salary, sort employees based on their first name and last name, and increase salary by 20%.                                                                                                       | Map, PriorityQueue, StringBuilder                       | ✅          |
-| `com.sid.interview_questions`                      | [BinaryTreeLevelOrderTraversal.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/BinaryTreeLevelOrderTraversal.java)                           | Print the level order traversal of a binary tree, displaying each level on a new line.                                                                                                                             | Queue, LinkedList                                       | ✅          |
-| `com.sid.interview_questions`                      | [FindFruitOccurrencePositions.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/FindFruitOccurrencePositions.java)                             | Print the positions (indices) where each word/string occurs in the list of String, ignoring case sensitivity.                                                                                                      | Stream                                                  | ✅          |
-| `com.sid.interview_questions`                      | [GeneratePowerSet.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/GeneratePowerSet.java)                                                     | Given a set of distinct integers, find all possible subsets (the power set).                                                                                                                                       | IntStream, Stream, Backtracking                         | ✅          |
-| `com.sid.interview_questions`                      | [DailyTemperatures.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/DailyTemperatures.java)                                                   | Given an array of temperatures, return an array where each element tells how many days to wait for a warmer temperature; if no such day exists, set it to 0.                                                       | Loops. Deque                                            | ✅          |
-| `com.sid.interview_questions`                      | [StableThresholdSplit.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/StableThresholdSplit.java)                                             | Write a Java program to implement a method stableThresholdSplit() that accepts an integer array and a threshold value                                                                                              | Loops.                                                  | ✅          |
-| `com.sid.interview_questions`                      | [FilterValidIntegers.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/FilterValidIntegers.java)                                               | Write a Java program to implement a method filterValidInteger() that accepts an array of strings and returns a list of valid integers.                                                                             | Stream                                                  | ✅          |
-| `com.sid.interview_questions`                      | [TopThreeHighestPaidEmployeesByDepartment.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/TopThreeHighestPaidEmployeesByDepartment.java)     | Find the top 3 highest-paid employees in each department using Java 8 Stream API.                                                                                                                                  | Java Stream, groupingBy, sorting, limiting              | ✅          |
-| `com.sid.interview_questions`                      | [StockMaximumProfit.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/StockMaximumProfit.java)                                                 | Find Maximum Profit from Stock Prices.                                                                                                                                                                             | Java Stream, IntStream                                  | ✅          |
-| `com.sid.interview_questions`                      | [LongestSubstringWithoutRepeatingCharacters.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/LongestSubstringWithoutRepeatingCharacters.java) | Find the longest substring without repeating characters using multiple approaches: Brute Force, HashSet, Sliding Window, HashMap, Character Array and Java 8 Stream API.                                           | String, Sliding Window, HashMap, HashSet, Java 8 Stream | ✅          |
-| `com.sid.PACKAGE`                                  | [ABC.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/PACKAGE/ABC.java)                                                                                           
+---
 
-## 🏷 Project Status Legends
+## Table of Contents
 
-| Status                                                                                          | Meaning                                            | Remark                       |
-|-------------------------------------------------------------------------------------------------|----------------------------------------------------|------------------------------|
-| ✅ **Completed**                                                                                 | Program is fully implemented and stable.           | No further changes required. |
-| ⚠️ **In Progress**                                                                              | Work is in progress, but not fully functional yet. | Development is ongoing.      |
-| ⏳ **Planned**                                                                                   | The project is in the planning or idea phase.      | Yet to be started.           |
-| 🔧 **Need Enhancements**  The project is functional but requires improvements or optimizations. | Needs refinement or optimization.                  |
+- [Overview](#overview)
+- [Technology Stack](#technology-stack)
+- [Repository Structure](#repository-structure)
+- [Getting Started](#getting-started)
+- [Core Java Programs](#core-java-programs)
+- [Collections Framework](#collections-framework)
+- [Java 8 Features](#java-8-features)
+- [Java 21 Features](#java-21-features)
+- [Interview Coding Questions](#interview-coding-questions)
+- [Security and Cryptography](#security-and-cryptography)
+- [Additional Reference Examples](#additional-reference-examples)
+- [How to Contribute](#how-to-contribute)
 
-Project - Core_Java_Java8_Features
-============================================
+---
 
-* Package : com.sid.java8.features.stream
+## Overview
 
--------------------------------------
+This repository is a practical learning and interview-preparation collection. Examples are organized by Java topic so that individual concepts and coding exercises can be explored independently.
 
-1. MaxNumberUsingStream.java
-   =>    Problem Statement - Find the largest number using java 8 stream
+The codebase currently includes:
 
-2. FindMaxMinNumberFromListUsingStream.java
-   =>    Problem statement - Write a program to return the maximum and minimum value from
-   an integer array using java 8 stream.
+- Fundamental programming exercises covering numbers and strings.
+- Array, List, Map, Set, and other collection-related examples.
+- Java 8 features, including lambda expressions, functional interfaces, streams, collectors, Optional, and the modern Date/Time API.
+- Java 21 feature examples, including virtual threads, sequenced collections, record patterns, and pattern-matching switch.
+- Interview-style algorithmic problems involving arrays, strings, streams, collections, searching, sorting, and problem solving.
+- Cryptography and hashing demonstrations.
 
-3. FindEvenNumberFromListUsingStream.java
-   =>    Problem statement - Write a program to find even and odd numbers from list using java 8 stream.
+## Technology Stack
 
-4. SortListUsingStream.java
-   =>    Problem statement - Write a program to sort the numbers and strings using java 8 stream
+| Technology | Usage |
+|---|---|
+| Java 21 | Main language and compiler target |
+| Maven | Dependency and build management |
+| Lombok | Boilerplate reduction in selected examples |
+| Apache Commons Lang | Utility functions |
+| Jackson | JSON processing and Java time support |
+| Spring Security Crypto | Cryptographic utility examples |
 
-5. SeqParallelSortUsingStream.java
-   =>    Problem statement - Write a program to sort sequential and parallel sorting using stream
+## Repository Structure
 
-6. StreamFunctionality.java
-   =>    Problem statement - Write a program to use various method of java 8 stream
+```text
+Java-Core_Java/
+├── pom.xml
+├── README.md
+└── src/
+    └── main/
+        ├── java/
+        │   ├── com/sid/
+        │   │   ├── algorithm/security/
+        │   │   ├── basic_programs/
+        │   │   ├── collection_framework/
+        │   │   ├── interview_questions/
+        │   │   ├── java8/features/
+        │   │   └── java21/features/
+        │   └── org/references/java8/
+        └── resources/
+```
 
-7. StreamOperations1.java
-   =>    Problem statement - Write a program to perform various stream operations 1
+The tree above highlights the main learning areas; it is not an exhaustive listing of every source file.
 
-8. StreamOperations2.java
-   =>    Problem statement - Write a program to perform various stream operations 2
+## Getting Started
 
-9. StreamOperations3.java
-   =>    Problem statement - Write a program to perform various stream operations 3
+### Prerequisites
 
-10. StreamOperations4.java
-    =>    Problem statement - Write a program to perform various stream operations 4
+- JDK 21
+- Maven 3.8+ (or an IDE with Maven support)
+- Git
 
-11. StreamOperations5.java
-    =>    Problem statement - Write a program to perform various stream operations 5
+Check the installed versions:
 
-12. StreamOperations6.java
-    =>    Problem statement - Write a program to perform various stream operations 6
+```bash
+java -version
+mvn -version
+```
 
-13. StreamOperations7.java
-    =>    Problem statement - Write a program to perform various stream operations 7
+### Clone the repository
 
-14. StreamOperations8.java
-    =>    Problem statement - Write a program to perform various stream operations 8
+```bash
+git clone https://github.com/siddhantpatni0407/Java-Core_Java.git
+cd Java-Core_Java
+```
 
-* Package : com.sid.java8.features.optional
+### Build the project
 
---------------------------------------------
+```bash
+mvn clean compile
+```
 
-1. Optional1.java
-   =>    Problem statement- Optional class demo 1
+### Run an example
 
-2. Optional2.java
-   =>    Problem statement- Optional class demo 2
+Open the required class in your IDE and run its `main` method. For example:
 
-* Package : com.sid.generators
+```text
+src/main/java/com/sid/interview_questions/FirstNonRepeatingCharacter.java
+```
 
---------------------------------------------
+Many examples are standalone classes, so you can run an individual program without starting an application.
 
-1. GenerateCustomerData.java
-   =>    Problem statement- Generate Customer Data
+---
 
-2. GenerateEmployeeData.java
-   =>    Problem statement- Generate Employee Data
+## Core Java Programs
+
+**Package:** `com.sid.basic_programs`
+
+Fundamental number and string exercises:
+
+| Program | What it demonstrates |
+|---|---|
+| [Anagram.java](src/main/java/com/sid/basic_programs/Anagram.java) | Checking whether two strings are anagrams |
+| [ArmstrongNumber.java](src/main/java/com/sid/basic_programs/ArmstrongNumber.java) | Armstrong number validation |
+| [EvenOddNumber.java](src/main/java/com/sid/basic_programs/EvenOddNumber.java) | Checking even and odd numbers |
+| [Factorial.java](src/main/java/com/sid/basic_programs/Factorial.java) | Factorial calculation |
+| [Fibonacci.java](src/main/java/com/sid/basic_programs/Fibonacci.java) | Fibonacci sequence |
+| [PrimeNumber.java](src/main/java/com/sid/basic_programs/PrimeNumber.java) | Prime number validation |
+| [PrimeFactors.java](src/main/java/com/sid/basic_programs/PrimeFactors.java) | Finding prime factors |
+| [PalindromeNumber.java](src/main/java/com/sid/basic_programs/PalindromeNumber.java) | Numeric palindrome validation |
+| [PalindromeString.java](src/main/java/com/sid/basic_programs/PalindromeString.java) | String palindrome validation |
+| [LeapYear.java](src/main/java/com/sid/basic_programs/LeapYear.java) | Leap year validation |
+| [LargestOfThree.java](src/main/java/com/sid/basic_programs/LargestOfThree.java) | Finding the largest of three numbers |
+
+Browse all examples in [basic_programs](src/main/java/com/sid/basic_programs/).
+
+## Collections Framework
+
+**Package:** `com.sid.collection_framework`
+
+Examples are grouped by collection type:
+
+| Topic | Directory | Examples |
+|---|---|---|
+| Arrays | [array](src/main/java/com/sid/collection_framework/array/) | Sorting, searching, reversing, rotation, duplicates, union, intersection, Kth largest/smallest |
+| Lists | [list](src/main/java/com/sid/collection_framework/list/) | ArrayList operations, iteration, modification, conversion, duplicate removal |
+| Maps | [map](src/main/java/com/sid/collection_framework/map/) | Map operations, ConcurrentHashMap, custom HashMap |
+| Sets | [set](src/main/java/com/sid/collection_framework/set/) | Set operations and implementations, where available |
+
+Useful starting points:
+
+- [ArrayOperations.java](src/main/java/com/sid/collection_framework/array/ArrayOperations.java)
+- [KthLargestElement.java](src/main/java/com/sid/collection_framework/array/KthLargestElement.java)
+- [RemoveDuplicates.java](src/main/java/com/sid/collection_framework/array/RemoveDuplicates.java)
+- [ConcurrentHashMapExample.java](src/main/java/com/sid/collection_framework/map/ConcurrentHashMapExample.java)
+
+---
+
+## Java 8 Features
+
+**Base package:** `com.sid.java8.features`
+
+Explore Java 8 language and library features through focused examples.
+
+| Topic | Directory | Coverage |
+|---|---|---|
+| Lambda expressions | [lambda](src/main/java/com/sid/java8/features/lambda/) | Lambda syntax, sorting, functional-style implementation |
+| Functional interfaces | [functionalinterface](src/main/java/com/sid/java8/features/functionalinterface/) | Predicate, Function, Consumer, Supplier, BiFunction |
+| Method references | [methodreference](src/main/java/com/sid/java8/features/methodreference/) | Static, instance, and constructor references |
+| Stream API | [stream](src/main/java/com/sid/java8/features/stream/) | Intermediate and terminal operations |
+| Stream basics | [stream/basics](src/main/java/com/sid/java8/features/stream/basics/) | Filtering, mapping, sorting, grouping, reducing, matching |
+| Optional | [optional](src/main/java/com/sid/java8/features/optional/) | Safe null handling, map, flatMap, orElse, orElseThrow |
+| Collectors | [collectors](src/main/java/com/sid/java8/features/collectors/) | Collecting and aggregating stream results |
+| Parallel streams | [parallelstreams](src/main/java/com/sid/java8/features/parallelstreams/) | Parallel stream processing |
+| Date and Time API | [datetime](src/main/java/com/sid/java8/features/datetime/) | LocalDate, LocalDateTime, Instant, Duration, Period, formatting |
+| Default methods | [defaultmethods](src/main/java/com/sid/java8/features/defaultmethods/) | Interface default methods |
+| CompletableFuture | [completablefuture](src/main/java/com/sid/java8/features/completablefuture/) | Asynchronous task composition |
+
+Recommended examples:
+
+- [FilterAndMap.java](src/main/java/com/sid/java8/features/stream/basics/FilterAndMap.java)
+- [FlatMapExample.java](src/main/java/com/sid/java8/features/stream/basics/FlatMapExample.java)
+- [GroupByExample.java](src/main/java/com/sid/java8/features/stream/basics/GroupByExample.java)
+- [OptionalMapFlatMap.java](src/main/java/com/sid/java8/features/optional/OptionalMapFlatMap.java)
+- [CompletableFutureExample.java](src/main/java/com/sid/java8/features/completablefuture/CompletableFutureExample.java)
+
+## Java 21 Features
+
+**Package:** `com.sid.java21.features`
+
+Practical examples of modern Java capabilities:
+
+| Example | Concept |
+|---|---|
+| [VirtualThreadsExample.java](src/main/java/com/sid/java21/features/VirtualThreadsExample.java) | Creating and running virtual threads |
+| [VirtualThreadFibonacci.java](src/main/java/com/sid/java21/features/VirtualThreadFibonacci.java) | Virtual thread usage in a sample program |
+| [StructuredConcurrencyExample.java](src/main/java/com/sid/java21/features/StructuredConcurrencyExample.java) | Structured concurrency API exploration |
+| [SequencedCollectionExample.java](src/main/java/com/sid/java21/features/SequencedCollectionExample.java) | Sequenced Collection operations |
+| [SequencedMapExample.java](src/main/java/com/sid/java21/features/SequencedMapExample.java) | Sequenced Map operations |
+| [PatternMatchingSwitchExample.java](src/main/java/com/sid/java21/features/PatternMatchingSwitchExample.java) | Pattern matching in switch |
+| [RecordPatternExample.java](src/main/java/com/sid/java21/features/RecordPatternExample.java) | Record patterns |
+| [NullHandlingSwitch.java](src/main/java/com/sid/java21/features/NullHandlingSwitch.java) | Null handling in switch |
+| [CopyOfExample.java](src/main/java/com/sid/java21/features/CopyOfExample.java) | Collection copy factory methods |
+| [HttpClientExample.java](src/main/java/com/sid/java21/features/HttpClientExample.java) | HTTP Client API |
+| [ConcurrentAPICallsExample.java](src/main/java/com/sid/java21/features/ConcurrentAPICallsExample.java) | Concurrent API calls |
+| [StringEnhancementsExample.java](src/main/java/com/sid/java21/features/StringEnhancementsExample.java) | String API enhancements |
+
+Additional examples are available in the [Java 21 features directory](src/main/java/com/sid/java21/features/).
+
+> **Note:** Some newer Java APIs are preview or incubator features depending on the JDK release and compiler configuration. Check the source comments and the JDK 21 documentation before running those examples; preview features may require `--enable-preview`.
+
+---
+
+## Interview Coding Questions
+
+**Package:** `com.sid.interview_questions`
+
+This package contains standalone coding exercises covering common technical interview patterns.
+
+### Strings
+
+| Problem | Source |
+|---|---|
+| First non-repeating character | [FirstNonRepeatingCharacter.java](src/main/java/com/sid/interview_questions/FirstNonRepeatingCharacter.java) |
+| Longest substring without repeating characters | [LongestSubstringWithoutRepeatingCharacters.java](src/main/java/com/sid/interview_questions/LongestSubstringWithoutRepeatingCharacters.java) |
+| Character and word occurrences | [CharacterAndWordOccurrences.java](src/main/java/com/sid/interview_questions/CharacterAndWordOccurrences.java) |
+| Repeated characters | [FindRepeatedCharacters.java](src/main/java/com/sid/interview_questions/FindRepeatedCharacters.java) |
+| Sort characters by frequency | [SortCharactersByFrequency.java](src/main/java/com/sid/interview_questions/SortCharactersByFrequency.java) |
+| Consecutive repeating characters | [FindConsecutiveRepeatingCharacters.java](src/main/java/com/sid/interview_questions/FindConsecutiveRepeatingCharacters.java) |
+| Highest odd number substring | [HighestOddNumberSubstring.java](src/main/java/com/sid/interview_questions/HighestOddNumberSubstring.java) |
+| Group strings by length | [GroupStringsByLength.java](src/main/java/com/sid/interview_questions/GroupStringsByLength.java) |
+
+### Arrays and Searching
+
+| Problem | Source |
+|---|---|
+| Two Sum | [TwoSum.java](src/main/java/com/sid/interview_questions/TwoSum.java) |
+| Three Sum | [ThreeSum.java](src/main/java/com/sid/interview_questions/ThreeSum.java) |
+| Find common elements in arrays | [FindCommonElementsInArrays.java](src/main/java/com/sid/interview_questions/FindCommonElementsInArrays.java) |
+| Search in sorted 2D matrix | [SearchInSorted2DMatrix.java](src/main/java/com/sid/interview_questions/SearchInSorted2DMatrix.java) |
+| Generate power set | [GeneratePowerSet.java](src/main/java/com/sid/interview_questions/GeneratePowerSet.java) |
+| Daily temperatures | [DailyTemperatures.java](src/main/java/com/sid/interview_questions/DailyTemperatures.java) |
+| Stable threshold split | [StableThresholdSplit.java](src/main/java/com/sid/interview_questions/StableThresholdSplit.java) |
+| Maximum stock profit | [StockMaximumProfit.java](src/main/java/com/sid/interview_questions/StockMaximumProfit.java) |
+| Balanced brackets | [BalancedBrackets.java](src/main/java/com/sid/interview_questions/BalancedBrackets.java) |
+
+### Java 8 Streams and Collections
+
+| Problem | Source |
+|---|---|
+| Filter valid integers from strings | [FilterValidIntegers.java](src/main/java/com/sid/interview_questions/FilterValidIntegers.java) |
+| Flatten and sort a nested list | [FlattenAndSortNestedListDescending.java](src/main/java/com/sid/interview_questions/FlattenAndSortNestedListDescending.java) |
+| Move zeros to the end | [MoveZerosToEnd.java](src/main/java/com/sid/interview_questions/MoveZerosToEnd.java) |
+| Sum digits in an integer array | [SumOfDigitsInIntegerArray.java](src/main/java/com/sid/interview_questions/SumOfDigitsInIntegerArray.java) |
+| Product feature stream operations | [ProductFeatureStreamOperations.java](src/main/java/com/sid/interview_questions/ProductFeatureStreamOperations.java) |
+| Sort employees by name and DOB | [SortEmployeesByNameAndDob.java](src/main/java/com/sid/interview_questions/SortEmployeesByNameAndDob.java) |
+| Increase salary and filter employees | [IncreaseSalaryAndFilterEmployees.java](src/main/java/com/sid/interview_questions/IncreaseSalaryAndFilterEmployees.java) |
+| Top three paid employees per department | [TopThreeHighestPaidEmployeesByDepartment.java](src/main/java/com/sid/interview_questions/TopThreeHighestPaidEmployeesByDepartment.java) |
+| Highest and second-highest employee salary | [HighestAndSecondHighestEmployeeSalary.java](src/main/java/com/sid/interview_questions/HighestAndSecondHighestEmployeeSalary.java) |
+| Nth-highest employee salary | [NthHighestEmployeeSalary.java](src/main/java/com/sid/interview_questions/NthHighestEmployeeSalary.java) |
+
+### Data Structures and Object-Oriented Exercises
+
+| Problem | Source |
+|---|---|
+| Binary tree level-order traversal | [BinaryTreeLevelOrderTraversal.java](src/main/java/com/sid/interview_questions/BinaryTreeLevelOrderTraversal.java) |
+| Cinema booking system | [CinemaBookingSystem.java](src/main/java/com/sid/interview_questions/CinemaBookingSystem.java) |
+| Top-performing students | [TopPerformingStudents.java](src/main/java/com/sid/interview_questions/TopPerformingStudents.java) |
+| Convert words to number | [ConvertWordsToNumber.java](src/main/java/com/sid/interview_questions/ConvertWordsToNumber.java) |
+
+For the complete list, browse [all interview question source files](src/main/java/com/sid/interview_questions/).
+
+---
+
+## Security and Cryptography
+
+**Package:** `com.sid.algorithm.security.encryption_decryption`
+
+| Example | Concept |
+|---|---|
+| [AESExample.java](src/main/java/com/sid/algorithm/security/encryption_decryption/AESExample.java) | AES encryption/decryption demonstration |
+| [RSAExample.java](src/main/java/com/sid/algorithm/security/encryption_decryption/RSAExample.java) | RSA key-pair encryption/decryption demonstration |
+| [BlowfishExample.java](src/main/java/com/sid/algorithm/security/encryption_decryption/BlowfishExample.java) | Blowfish cipher demonstration |
+| [DESExample.java](src/main/java/com/sid/algorithm/security/encryption_decryption/DESExample.java) | DES cipher demonstration |
+| [SHA256Example.java](src/main/java/com/sid/algorithm/security/encryption_decryption/SHA256Example.java) | SHA-256 digest generation |
+| [MD5Example.java](src/main/java/com/sid/algorithm/security/encryption_decryption/MD5Example.java) | MD5 digest demonstration |
+
+These classes are learning examples, not production security guidance. DES, Blowfish, and MD5 are legacy algorithms and should not be selected for new security-sensitive applications. Prefer modern, reviewed cryptographic designs and authenticated encryption.
+
+## Additional Reference Examples
+
+The [org.references.java8](src/main/java/org/references/java8/) package contains additional reference implementations and demonstrations for Java 8 topics, including functional interfaces, Optional, streams, map vs. flatMap, parallel streams, and exception handling.
+
+---
+
+## How to Contribute
+
+1. Fork the repository.
+2. Create a feature branch for your changes.
+3. Add examples under the package that best matches the topic.
+4. Use descriptive class names and include a short problem statement or comments where useful.
+5. Verify that the project compiles with Java 21 using `mvn clean compile`.
+6. Submit a pull request with a clear summary.
+
+---
+
+**Happy Coding!**  
+If this repository helps with your Java learning or interview preparation, consider giving it a ⭐.
