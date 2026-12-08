@@ -209,6 +209,20 @@ This package contains standalone coding exercises covering common technical inte
 | Top three paid employees per department    | [TopThreeHighestPaidEmployeesByDepartment.java](src/main/java/com/sid/interview_questions/TopThreeHighestPaidEmployeesByDepartment.java) |
 | Highest and second-highest employee salary | [HighestAndSecondHighestEmployeeSalary.java](src/main/java/com/sid/interview_questions/HighestAndSecondHighestEmployeeSalary.java)       |
 | Nth-highest employee salary                | [NthHighestEmployeeSalary.java](src/main/java/com/sid/interview_questions/NthHighestEmployeeSalary.java)                                 |
+| Find duplicate numbers in a list using Java 8 Streams | [FindDuplicateNumbers.java](src/main/java/com/sid/interview_questions/FindDuplicateNumbers.java) |
+| Calculate the sum of numbers using Java 8 Streams | [SumUsingStreams.java](src/main/java/com/sid/interview_questions/SumUsingStreams.java) |
+| Calculate the average of numbers using Java 8 Streams | [AverageUsingStreams.java](src/main/java/com/sid/interview_questions/AverageUsingStreams.java) |
+| Find minimum and maximum values using Streams | [MinMaxUsingStreams.java](src/main/java/com/sid/interview_questions/MinMaxUsingStreams.java) |
+| Filter employees using multiple predicates | [FilterEmployeesUsingPredicate.java](src/main/java/com/sid/interview_questions/FilterEmployeesUsingPredicate.java) |
+| Convert a list of strings to uppercase using Streams | [ConvertStringsToUpperCase.java](src/main/java/com/sid/interview_questions/ConvertStringsToUpperCase.java) |
+| Sort employee objects using Comparator and Lambda | [SortEmployeesUsingComparator.java](src/main/java/com/sid/interview_questions/SortEmployeesUsingComparator.java) |
+| Group employees by department using groupingBy() | [GroupEmployeesByDepartment.java](src/main/java/com/sid/interview_questions/GroupEmployeesByDepartment.java) |
+| Check whether any element matches a condition using anyMatch() | [AnyMatchExample.java](src/main/java/com/sid/interview_questions/AnyMatchExample.java) |
+| Concatenate strings using reduce() | [ConcatenateStringsUsingReduce.java](src/main/java/com/sid/interview_questions/ConcatenateStringsUsingReduce.java) |
+| Remove duplicate elements using distinct() | [RemoveDuplicatesUsingStreams.java](src/main/java/com/sid/interview_questions/RemoveDuplicatesUsingStreams.java) |
+| Find the median of an integer array | [FindMedian.java](src/main/java/com/sid/interview_questions/FindMedian.java) |
+| Generate Cartesian product of two lists | [CartesianProduct.java](src/main/java/com/sid/interview_questions/CartesianProduct.java) |
+| Calculate cumulative sum of an array | [CumulativeSum.java](src/main/java/com/sid/interview_questions/CumulativeSum.java) |
 
 ### Data Structures and Object-Oriented Exercises
 
