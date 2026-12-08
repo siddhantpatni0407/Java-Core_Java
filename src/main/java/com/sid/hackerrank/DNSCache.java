@@ -1,45 +1,50 @@
 package com.sid.hackerrank;
 
-import java.util.*;
+import java.util.ArrayList;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
 
+/**
+ * Simulates URL lookups using an LRU DNS cache.
+ * A cache hit costs cacheTime; a miss costs serverTime.
+ * The returned list contains cumulative time after each lookup.
+ */
 public class DNSCache {
 
-    public static List<Integer> getMinTime(int cache_Size, int cache_time, int server_time, List<String> urls) {
-
-        // Initialize cache and time variables
-        HashMap<String, Integer> cache = new HashMap<>();
-        List<Integer> result = new ArrayList<>();
-        int totalTime = 0;
-        // Process each URL
-        for (int i = 0; i < urls.size(); i++) {
-            // Check if URL is in cache
-            if (cache.containsKey(urls)) {
-                totalTime += Math.min(cache_time, cache.get(urls)); // Use cache if possible
-            } else {
-                totalTime += server_time; // Otherwise, fetch from server
-            }
-            // Update cache
-            cache.put(String.valueOf(urls), server_time);
-            // Remove oldest URL from cache if cache is full
-            if (cache.size() > cache_Size) {
-                int oldestTime = Integer.MAX_VALUE;
-                String oldestUrl = "";
-                for (Map.Entry<String, Integer> entry : cache.entrySet()) {
-                    if (entry.getValue() < oldestTime) {
-                        oldestTime = entry.getValue();
-                        oldestUrl = entry.getKey();
-                    }
-                }
-                cache.remove(oldestUrl);
-            }
-            // Print total time
-            result.add(totalTime);
+    public static List<Integer> getMinTime(int cacheSize, int cacheTime,
+                                           int serverTime, List<String> urls) {
+        if (cacheSize < 0 || cacheTime < 0 || serverTime < 0 || urls == null) {
+            throw new IllegalArgumentException("Cache size, times and URLs must be valid");
         }
-        return result;
+
+        Map<String, Boolean> cache = new LinkedHashMap<String, Boolean>(16, 0.75f, true) {
+            @Override
+            protected boolean removeEldestEntry(Map.Entry<String, Boolean> eldest) {
+                return size() > cacheSize;
+            }
+        };
+
+        List<Integer> cumulativeTimes = new ArrayList<>();
+        int totalTime = 0;
+
+        for (String url : urls) {
+            if (cache.containsKey(url)) {
+                totalTime = Math.addExact(totalTime, cacheTime);
+                cache.get(url); // Refresh access order for LRU.
+            } else {
+                totalTime = Math.addExact(totalTime, serverTime);
+                if (cacheSize > 0) {
+                    cache.put(url, Boolean.TRUE);
+                }
+            }
+            cumulativeTimes.add(totalTime);
+        }
+        return cumulativeTimes;
     }
 
     public static void main(String[] args) {
-        System.out.println(getMinTime(4, 3, 2, Collections.singletonList("www.google.com")));
+        List<String> urls = List.of("a.com", "b.com", "a.com", "c.com", "b.com");
+        System.out.println(getMinTime(2, 1, 5, urls));
     }
-
 }

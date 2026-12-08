@@ -1,55 +1,57 @@
-/**
- * Problem statement - Java implementation to check if N can be written as sum of k primes
- */
-
 package com.sid.hackerrank;
 
 /**
- * @author Siddhant Patni
- *
+ * Determines whether N can be expressed as the sum of exactly K prime numbers.
+ * Dynamic programming avoids relying on unproven shortcuts for two-prime sums.
  */
 public class SumOfKPrimeNumbers {
-    // Checking if a number is prime or not
-    static boolean isprime(int x) {
-        // check for numbers from 2 to sqrt(x)
-        // if it is divisible return false
-        for (int i = 2; i * i <= x; i++)
-            if (x % i == 0)
-                return false;
-        return true;
-    }
 
-    // Returns true if N can be written as sum
-    // of K primes
-    static boolean isSumOfKprimes(int N, int K) {
-        // N < 2K directly return false
-        if (N < 2 * K)
+    public static boolean isSumOfKPrimes(int n, int k) {
+        if (n < 0 || k < 0) {
             return false;
-
-        // If K = 1 return value depends on primality of N
-        if (K == 1)
-            return isprime(N);
-
-        if (K == 2) {
-            // if N is even directly return true;
-            if (N % 2 == 0)
-                return true;
-
-            // If N is odd, then one prime must
-            // be 2. All other primes are odd
-            // and cannot have a pair sum as even.
-            return isprime(N - 2);
+        }
+        if (k == 0) {
+            return n == 0;
+        }
+        if (n < 2 * k) {
+            return false;
         }
 
-        // If K >= 3 return true;
-        return true;
+        boolean[] prime = sieve(n);
+        boolean[][] dp = new boolean[k + 1][n + 1];
+        dp[0][0] = true;
+
+        for (int count = 1; count <= k; count++) {
+            for (int sum = 2; sum <= n; sum++) {
+                for (int p = 2; p <= sum; p++) {
+                    if (prime[p] && dp[count - 1][sum - p]) {
+                        dp[count][sum] = true;
+                        break;
+                    }
+                }
+            }
+        }
+        return dp[k][n];
+    }
+
+    private static boolean[] sieve(int limit) {
+        boolean[] prime = new boolean[limit + 1];
+        if (limit >= 2) {
+            java.util.Arrays.fill(prime, 2, limit + 1, true);
+        }
+        for (int p = 2; p <= limit / p; p++) {
+            if (prime[p]) {
+                for (int multiple = p * p; multiple <= limit; multiple += p) {
+                    prime[multiple] = false;
+                }
+            }
+        }
+        return prime;
     }
 
     public static void main(String[] args) {
-        int n = 10, k = 2;
-        if (isSumOfKprimes(n, k))
-            System.out.print("Yes");
-        else
-            System.out.print("No");
+        int n = 10;
+        int k = 2;
+        System.out.println(isSumOfKPrimes(n, k) ? "Yes" : "No");
     }
 }
