@@ -1,6 +1,6 @@
 # 📌 Java-Core_Java
 
-## **📝 Last Updated :** **`2026-12-05`**
+## **📝 Last Updated :** **`2026-12-08`**
 
 ## 🏷 Programs Details
 
@@ -84,6 +84,7 @@
 | `com.sid.interview_questions`                      | [StableThresholdSplit.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/StableThresholdSplit.java)                                         | Write a Java program to implement a method stableThresholdSplit() that accepts an integer array and a threshold value                                                                                              | Loops.                                     | ✅          |
 | `com.sid.interview_questions`                      | [FilterValidIntegers.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/FilterValidIntegers.java)                                           | Write a Java program to implement a method filterValidInteger() that accepts an array of strings and returns a list of valid integers.                                                                             | Stream                                     | ✅          |
 | `com.sid.interview_questions`                      | [TopThreeHighestPaidEmployeesByDepartment.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/TopThreeHighestPaidEmployeesByDepartment.java) | Find the top 3 highest-paid employees in each department using Java 8 Stream API.                                                                                                                                  | Java Stream, groupingBy, sorting, limiting | ✅          |
+| `com.sid.interview_questions`                      | [StockMaximumProfit.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/interview_questions/StockMaximumProfit.java)                                             | Find Maximum Profit from Stock Prices.                                                                                                                                                                             | Java Stream, IntStream                     | ✅          |
 | `com.sid.PACKAGE`                                  | [ABC.java](https://github.com/siddhantpatni0407/Java-Core_Java/blob/master/src/main/java/com/sid/PACKAGE/ABC.java)                                                                                       
 
 ## 🏷 Project Status Legends
