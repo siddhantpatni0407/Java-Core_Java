@@ -177,6 +177,7 @@ This package contains standalone coding exercises covering common technical inte
 | Repeated characters                            | [FindRepeatedCharacters.java](src/main/java/com/sid/interview_questions/FindRepeatedCharacters.java)                                         |
 | Sort characters by frequency                   | [SortCharactersByFrequency.java](src/main/java/com/sid/interview_questions/SortCharactersByFrequency.java)                                   |
 | Consecutive repeating characters               | [FindConsecutiveRepeatingCharacters.java](src/main/java/com/sid/interview_questions/FindConsecutiveRepeatingCharacters.java)                 |
+| Minimum substrings with unique characters       | [MinimumUniqueCharacterSubstrings.java](src/main/java/com/sid/interview_questions/MinimumUniqueCharacterSubstrings.java)                     |
 | Highest odd number substring                   | [HighestOddNumberSubstring.java](src/main/java/com/sid/interview_questions/HighestOddNumberSubstring.java)                                   |
 | Group strings by length                        | [GroupStringsByLength.java](src/main/java/com/sid/interview_questions/GroupStringsByLength.java)                                             |
 
