@@ -1,28 +1,25 @@
 package com.sid.interview_questions;
 
-import java.util.ArrayList;
-import java.util.Comparator;
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
+import java.util.*;
+import java.util.stream.Collectors;
 
 /**
  * Finds the K most frequently searched keywords.
- *
+ * <p>
  * Ranking:
  * 1. Higher search count comes first.
  * 2. If counts are equal, keywords are ordered alphabetically.
- *
+ * <p>
  * recordSearch: O(1) average time.
  * topK: O(U log U) time, where U is the number of distinct keywords.
- *
+ * <p>
  * The public methods are synchronized to keep each operation thread-safe.
  *
  * @author Siddhant Patni
  */
 public class TopKFrequentSearchKeywords {
 
-    private final Map<String, Long> searchRecords = new HashMap<>();
+    private final Map<String, Integer> searchCounts = new HashMap<>();
 
     /**
      * Records one search for the supplied keyword.
@@ -33,7 +30,7 @@ public class TopKFrequentSearchKeywords {
         if (keyword == null) {
             throw new IllegalArgumentException("Keyword must not be null");
         }
-        searchRecords.merge(keyword, 1L, Long::sum);
+        searchCounts.merge(keyword, 1, Integer::sum);
     }
 
     /**
@@ -42,26 +39,21 @@ public class TopKFrequentSearchKeywords {
      * @param k maximum number of keywords to return
      * @return keywords ordered by descending count, then alphabetically
      */
-    public synchronized List<String> topK(int k) {
-        if (k <= 0 || searchRecords.isEmpty()) {
-            return new ArrayList<>();
+    public List<String> topK(int k) {
+        if (k <= 0) {
+            return Collections.emptyList();
         }
 
-        List<Map.Entry<String, Long>> ranked = new ArrayList<>(searchRecords.entrySet());
-        ranked.sort(
-                Comparator.<Map.Entry<String, Long>>comparingLong(Map.Entry::getValue)
-                        .reversed()
-                        .thenComparing(Map.Entry::getKey)
-        );
-
-        List<String> result = new ArrayList<>(Math.min(k, ranked.size()));
-        for (Map.Entry<String, Long> entry : ranked) {
-            if (result.size() == k) {
-                break;
-            }
-            result.add(entry.getKey());
-        }
-        return result;
+        return searchCounts.entrySet()
+                .stream()
+                .sorted(
+                        Map.Entry.<String, Integer>comparingByValue()
+                                .reversed()
+                                .thenComparing(Map.Entry.comparingByKey())
+                )
+                .limit(k)
+                .map(Map.Entry::getKey)
+                .collect(Collectors.toList());
     }
 
     public static void main(String[] args) {
