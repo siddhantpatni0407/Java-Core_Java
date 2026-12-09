@@ -181,6 +181,12 @@ This package contains standalone coding exercises covering common technical inte
 | Highest odd number substring                   | [HighestOddNumberSubstring.java](src/main/java/com/sid/interview_questions/HighestOddNumberSubstring.java)                                   |
 | Group strings by length                        | [GroupStringsByLength.java](src/main/java/com/sid/interview_questions/GroupStringsByLength.java)                                             |
 
+### Maps, Frequency Counting and Ranking
+
+| Problem | Source |
+|---|---|
+| Find the Top K most frequently searched keywords; break ties alphabetically | [TopKFrequentSearchKeywords.java](src/main/java/com/sid/interview_questions/TopKFrequentSearchKeywords.java) |
+
 ### Arrays and Searching
 
 | Problem                                                            | Source                                                                                                       |
