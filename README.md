@@ -378,30 +378,70 @@ Run each class independently with JDK 17 or later.
 
 ## Java 21 Features
 
-**Package:** `com.sid.java21.features`
+**Base package:** `com.sid.java21.features`
 
-Practical examples of modern Java capabilities:
+Examples are grouped by topic. Existing classes are retained and relocated into feature-oriented packages. APIs introduced
+before Java 21 are identified separately so the examples do not imply that every API below originated in Java 21.
+The repository-wide Maven compiler target remains Java 21.
 
-| Example                                                                                                      | Concept                                  |
-|--------------------------------------------------------------------------------------------------------------|------------------------------------------|
-| [VirtualThreadsExample.java](src/main/java/com/sid/java21/features/VirtualThreadsExample.java)               | Creating and running virtual threads     |
-| [VirtualThreadFibonacci.java](src/main/java/com/sid/java21/features/VirtualThreadFibonacci.java)             | Virtual thread usage in a sample program |
-| [StructuredConcurrencyExample.java](src/main/java/com/sid/java21/features/StructuredConcurrencyExample.java) | Structured concurrency API exploration   |
-| [SequencedCollectionExample.java](src/main/java/com/sid/java21/features/SequencedCollectionExample.java)     | Sequenced Collection operations          |
-| [SequencedMapExample.java](src/main/java/com/sid/java21/features/SequencedMapExample.java)                   | Sequenced Map operations                 |
-| [PatternMatchingSwitchExample.java](src/main/java/com/sid/java21/features/PatternMatchingSwitchExample.java) | Pattern matching in switch               |
-| [RecordPatternExample.java](src/main/java/com/sid/java21/features/RecordPatternExample.java)                 | Record patterns                          |
-| [NullHandlingSwitch.java](src/main/java/com/sid/java21/features/NullHandlingSwitch.java)                     | Null handling in switch                  |
-| [CopyOfExample.java](src/main/java/com/sid/java21/features/CopyOfExample.java)                               | Collection copy factory methods          |
-| [HttpClientExample.java](src/main/java/com/sid/java21/features/HttpClientExample.java)                       | HTTP Client API                          |
-| [ConcurrentAPICallsExample.java](src/main/java/com/sid/java21/features/ConcurrentAPICallsExample.java)       | Concurrent API calls                     |
-| [StringEnhancementsExample.java](src/main/java/com/sid/java21/features/StringEnhancementsExample.java)       | String API enhancements                  |
+### Finalized Java 21 features
 
-Additional examples are available in the [Java 21 features directory](src/main/java/com/sid/java21/features/).
+| Feature | Example | Coverage |
+|---|---|---|
+| Virtual threads (JEP 444) | [VirtualThreadsExample.java](src/main/java/com/sid/java21/features/concurrency/VirtualThreadsExample.java) | Virtual-thread-per-task executor |
+| Virtual threads | [VirtualThreadFibonacci.java](src/main/java/com/sid/java21/features/concurrency/VirtualThreadFibonacci.java) | Concurrent task execution and result collection |
+| Thread API | [ThreadAPIExample.java](src/main/java/com/sid/java21/features/concurrency/ThreadAPIExample.java) | Virtual/platform thread builders and isVirtual |
+| Executor lifecycle | [ExecutorServiceAutoCloseableExample.java](src/main/java/com/sid/java21/features/concurrency/ExecutorServiceAutoCloseableExample.java) | ExecutorService as AutoCloseable |
+| Sequenced collections (JEP 431) | [SequencedCollectionExample.java](src/main/java/com/sid/java21/features/collections/SequencedCollectionExample.java) | SequencedSet endpoint methods and reverse view |
+| Sequenced collections | [SequencedCollectionOperationsExample.java](src/main/java/com/sid/java21/features/collections/SequencedCollectionOperationsExample.java) | SequencedCollection endpoint operations |
+| Sequenced collections | [SequencedMapExample.java](src/main/java/com/sid/java21/features/collections/SequencedMapExample.java) | SequencedMap endpoint entries and reversed view |
+| Pattern matching for switch (JEP 441) | [PatternMatchingSwitchExample.java](src/main/java/com/sid/java21/features/language/PatternMatchingSwitchExample.java) | Type patterns in switch |
+| Pattern matching for switch | [PatternMatchingSwitchGuardExample.java](src/main/java/com/sid/java21/features/language/PatternMatchingSwitchGuardExample.java) | Guarded patterns using when |
+| Pattern matching for switch | [NullHandlingSwitch.java](src/main/java/com/sid/java21/features/language/NullHandlingSwitch.java) | Explicit null case |
+| Record patterns (JEP 440) | [RecordPatternExample.java](src/main/java/com/sid/java21/features/records/RecordPatternExample.java) | Deconstruct records in instanceof |
+| Key Encapsulation Mechanism (JEP 452) | [KeyEncapsulationMechanismExample.java](src/main/java/com/sid/java21/features/security/KeyEncapsulationMechanismExample.java) | KEM encapsulation and decapsulation |
+| Generational ZGC (JEP 439) | [GenerationalZgcExample.java](src/main/java/com/sid/java21/features/runtime/GenerationalZgcExample.java) | Inspect collectors and JVM launch flags |
 
-> **Note:** Some newer Java APIs are preview or incubator features depending on the JDK release and compiler
-> configuration. Check the source comments and the JDK 21 documentation before running those examples; preview features
-> may require `--enable-preview`.
+### Related JDK APIs available on Java 21
+
+These examples remain useful on JDK 21, but the APIs themselves were introduced earlier.
+
+| Example | API / concept |
+|---|---|
+| [CopyOfExample.java](src/main/java/com/sid/java21/features/collections/CopyOfExample.java) | Collection copyOf (Java 10) |
+| [AdvancedDateTimeExample.java](src/main/java/com/sid/java21/features/api/AdvancedDateTimeExample.java) | java.time parsing and time zones |
+| [HttpClientExample.java](src/main/java/com/sid/java21/features/api/HttpClientExample.java) | HTTP Client (Java 11) |
+| [RandomGeneratorExample.java](src/main/java/com/sid/java21/features/api/RandomGeneratorExample.java) | RandomGenerator (Java 17) |
+| [SecureRandomGeneratorExample.java](src/main/java/com/sid/java21/features/api/SecureRandomGeneratorExample.java) | SecureRandom for security-sensitive values |
+| [StringEnhancementsExample.java](src/main/java/com/sid/java21/features/strings/StringEnhancementsExample.java) | translateEscapes and stripIndent |
+| [StripIndentExample.java](src/main/java/com/sid/java21/features/strings/StripIndentExample.java) | Text blocks and stripIndent |
+| [DefaultMethodExample.java](src/main/java/com/sid/java21/features/compatibility/DefaultMethodExample.java) | Interface default methods (Java 8) |
+| [JSONToRecordExample.java](src/main/java/com/sid/java21/features/records/JSONToRecordExample.java) | Jackson mapping into nested records |
+
+### Java 21 preview APIs and language previews
+
+Preview examples are stored outside Maven's default source tree in `src/preview/java`. They require JDK 21 and both
+compilation and execution with `--enable-preview --release 21`. Preview APIs are version-specific and can change or be
+removed in later releases.
+
+| Preview | Example | JEP / status in Java 21 |
+|---|---|---|
+| Structured Concurrency | [StructuredConcurrencyExample.java](src/preview/java/com/sid/java21/features/preview/StructuredConcurrencyExample.java) | JEP 453, first preview |
+| Structured concurrent HTTP calls | [ConcurrentAPICallsExample.java](src/preview/java/com/sid/java21/features/preview/ConcurrentAPICallsExample.java) | Uses JEP 453 |
+| Foreign Function & Memory API | [ForeignAPIExample.java](src/preview/java/com/sid/java21/features/preview/ForeignAPIExample.java) | JEP 442, third preview |
+| Scoped Values | [ScopedValuesExample.java](src/preview/java/com/sid/java21/features/preview/ScopedValuesExample.java) | JEP 446, first preview |
+| String Templates | [StringTemplatesExample.java](src/preview/java/com/sid/java21/features/preview/StringTemplatesExample.java) | JEP 430, first preview; later withdrawn |
+| Unnamed Patterns and Variables | [UnnamedPatternsExample.java](src/preview/java/com/sid/java21/features/preview/UnnamedPatternsExample.java) | JEP 443, first preview |
+
+Compile preview sources separately from the repository root:
+
+```bash
+javac --enable-preview --release 21 -d target/preview-classes src/preview/java/com/sid/java21/features/preview/*.java
+java --enable-preview -cp target/preview-classes com.sid.java21.features.preview.StructuredConcurrencyExample
+```
+
+**Package layout:** `language`, `records`, `collections`, `concurrency`, `api`, `strings`, `security`,
+`runtime`, `compatibility`; preview-only sources are under `src/preview/java`.
 
 ---
 
