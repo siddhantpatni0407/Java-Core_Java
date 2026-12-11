@@ -66,21 +66,51 @@ The tree above highlights the main learning areas; it is not an exhaustive listi
 
 **Package:** `com.sid.basic_programs`
 
-Fundamental number and string exercises:
+Fundamental number, mathematical, and string exercises. Each program is a focused example with a runnable `main()`
+method; reusable logic is exposed through static methods where appropriate.
 
-| Program                                                                             | What it demonstrates                      |
-|-------------------------------------------------------------------------------------|-------------------------------------------|
-| [Anagram.java](src/main/java/com/sid/basic_programs/Anagram.java)                   | Checking whether two strings are anagrams |
-| [ArmstrongNumber.java](src/main/java/com/sid/basic_programs/ArmstrongNumber.java)   | Armstrong number validation               |
-| [EvenOddNumber.java](src/main/java/com/sid/basic_programs/EvenOddNumber.java)       | Checking even and odd numbers             |
-| [Factorial.java](src/main/java/com/sid/basic_programs/Factorial.java)               | Factorial calculation                     |
-| [Fibonacci.java](src/main/java/com/sid/basic_programs/Fibonacci.java)               | Fibonacci sequence                        |
-| [PrimeNumber.java](src/main/java/com/sid/basic_programs/PrimeNumber.java)           | Prime number validation                   |
-| [PrimeFactors.java](src/main/java/com/sid/basic_programs/PrimeFactors.java)         | Finding prime factors                     |
-| [PalindromeNumber.java](src/main/java/com/sid/basic_programs/PalindromeNumber.java) | Numeric palindrome validation             |
-| [PalindromeString.java](src/main/java/com/sid/basic_programs/PalindromeString.java) | String palindrome validation              |
-| [LeapYear.java](src/main/java/com/sid/basic_programs/LeapYear.java)                 | Leap year validation                      |
-| [LargestOfThree.java](src/main/java/com/sid/basic_programs/LargestOfThree.java)     | Finding the largest of three numbers      |
+### Existing programs
+
+| Program | What it demonstrates |
+|---|---|
+| [Anagram.java](src/main/java/com/sid/basic_programs/Anagram.java) | Check whether two strings are anagrams |
+| [ArmstrongNumber.java](src/main/java/com/sid/basic_programs/ArmstrongNumber.java) | Armstrong number validation |
+| [EvenOddNumber.java](src/main/java/com/sid/basic_programs/EvenOddNumber.java) | Check even and odd numbers |
+| [Factorial.java](src/main/java/com/sid/basic_programs/Factorial.java) | Factorial calculation |
+| [Fibonacci.java](src/main/java/com/sid/basic_programs/Fibonacci.java) | Generate a Fibonacci sequence |
+| [FibonacciSeries.java](src/main/java/com/sid/basic_programs/FibonacciSeries.java) | Fibonacci series exercise |
+| [PrimeNumber.java](src/main/java/com/sid/basic_programs/PrimeNumber.java) | Prime number validation |
+| [PrimeNumberInRange.java](src/main/java/com/sid/basic_programs/PrimeNumberInRange.java) | Find prime numbers in a range |
+| [PrimeFactors.java](src/main/java/com/sid/basic_programs/PrimeFactors.java) | Find prime factors |
+| [PalindromeNumber.java](src/main/java/com/sid/basic_programs/PalindromeNumber.java) | Numeric palindrome validation |
+| [PalindromeString.java](src/main/java/com/sid/basic_programs/PalindromeString.java) | String palindrome validation |
+| [LeapYear.java](src/main/java/com/sid/basic_programs/LeapYear.java) | Leap year validation |
+| [LargestOfThree.java](src/main/java/com/sid/basic_programs/LargestOfThree.java) | Find the largest of three numbers |
+| [SwapNumbersWithoutThirdVariable.java](src/main/java/com/sid/basic_programs/SwapNumbersWithoutThirdVariable.java) | Swap two values without a temporary variable |
+
+### Added interview-focused programs
+
+| Program | Problem / concept | Typical complexity |
+|---|---|---:|
+| [ReverseNumber.java](src/main/java/com/sid/basic_programs/ReverseNumber.java) | Reverse an integer; handles negative values and overflow | O(d) time, O(1) space |
+| [SumOfDigits.java](src/main/java/com/sid/basic_programs/SumOfDigits.java) | Calculate the sum of an integer's digits | O(d) time, O(1) space |
+| [CountDigits.java](src/main/java/com/sid/basic_programs/CountDigits.java) | Count digits, including zero and negative inputs | O(d) time, O(1) space |
+| [GcdAndLcm.java](src/main/java/com/sid/basic_programs/GcdAndLcm.java) | Euclidean GCD and derived LCM | O(log min(a,b)) time |
+| [PerfectNumber.java](src/main/java/com/sid/basic_programs/PerfectNumber.java) | Check whether a number equals the sum of its proper divisors | O(√n) time, O(1) space |
+| [PowerOfNumber.java](src/main/java/com/sid/basic_programs/PowerOfNumber.java) | Exponentiation by squaring with overflow detection | O(log exponent) time |
+| [ReverseString.java](src/main/java/com/sid/basic_programs/ReverseString.java) | Reverse a string using a two-pointer approach | O(n) time, O(n) output space |
+| [CharacterFrequency.java](src/main/java/com/sid/basic_programs/CharacterFrequency.java) | Count character occurrences while preserving encounter order | O(n) expected time |
+| [FirstNonRepeatingCharacter.java](src/main/java/com/sid/basic_programs/FirstNonRepeatingCharacter.java) | Find the first character that appears once | O(n) expected time |
+| [CountVowelsAndConsonants.java](src/main/java/com/sid/basic_programs/CountVowelsAndConsonants.java) | Count English vowels and consonants in a string | O(n) time, O(1) space |
+| [RemoveWhitespace.java](src/main/java/com/sid/basic_programs/RemoveWhitespace.java) | Remove whitespace from a string | O(n) time |
+| [SecondLargestNumber.java](src/main/java/com/sid/basic_programs/SecondLargestNumber.java) | Find the second-largest distinct array value in one pass | O(n) time, O(1) space |
+
+### Interview preparation notes
+
+- **Number problems:** Practice digit extraction with `%` and `/`, overflow checks, prime checks, GCD/LCM, and divisor iteration.
+- **String problems:** Practice two-pointer reversal, character-frequency maps, anagrams, and first non-repeating characters.
+- **Complexity:** For every solution, be ready to explain the time and auxiliary-space complexity and relevant edge cases.
+- **Input handling:** These examples use fixed sample values in `main()`; call the static methods with additional test cases when practicing.
 
 Browse all examples in [basic_programs](src/main/java/com/sid/basic_programs/).
 
