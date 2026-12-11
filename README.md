@@ -86,22 +86,112 @@ Browse all examples in [basic_programs](src/main/java/com/sid/basic_programs/).
 
 ## Collections Framework
 
-**Package:** `com.sid.collection_framework`
+**Base package:** `com.sid.collection_framework`
 
-Examples are grouped by collection type:
+This package contains focused examples of Java arrays and the Java Collections Framework. The examples cover collection
+interfaces, common implementations, iteration, ordering, utility algorithms, and concurrent collections.
 
-| Topic  | Directory                                                  | Examples                                                                                       |
-|--------|------------------------------------------------------------|------------------------------------------------------------------------------------------------|
-| Arrays | [array](src/main/java/com/sid/collection_framework/array/) | Sorting, searching, reversing, rotation, duplicates, union, intersection, Kth largest/smallest |
-| Lists  | [list](src/main/java/com/sid/collection_framework/list/)   | ArrayList operations, iteration, modification, conversion, duplicate removal                   |
-| Maps   | [map](src/main/java/com/sid/collection_framework/map/)     | Map operations, ConcurrentHashMap, custom HashMap                                              |
+### Package overview
 
-Useful starting points:
+| Topic | Directory | Coverage |
+|---|---|---|
+| Arrays | [array](src/main/java/com/sid/collection_framework/array/) | Array traversal, sorting, searching, rotation, merging, duplicates, union/intersection, missing and Kth elements |
+| Lists | [list](src/main/java/com/sid/collection_framework/list/) | ArrayList, LinkedList, Vector, CRUD operations, traversal, ListIterator, conversion and duplicate removal |
+| Sets | [set](src/main/java/com/sid/collection_framework/set/) | HashSet, LinkedHashSet, TreeSet, uniqueness, sorted sets and range/navigation operations |
+| Queues | [queue](src/main/java/com/sid/collection_framework/queue/) | FIFO queues, PriorityQueue, ArrayDeque and blocking queue implementations |
+| Maps | [map](src/main/java/com/sid/collection_framework/map/) | HashMap, LinkedHashMap, TreeMap, Map methods, ConcurrentHashMap and a custom HashMap |
+| Iteration | [iteration](src/main/java/com/sid/collection_framework/iteration/) | Iterator removal, fail-fast behavior and CopyOnWriteArrayList snapshot iteration |
+| Utilities | [utility](src/main/java/com/sid/collection_framework/utility/) | Sorting, searching, frequency, min/max, reverse and unmodifiable collection views |
 
-- [ArrayOperations.java](src/main/java/com/sid/collection_framework/array/ArrayOperations.java)
-- [KthLargestElement.java](src/main/java/com/sid/collection_framework/array/KthLargestElement.java)
-- [RemoveDuplicates.java](src/main/java/com/sid/collection_framework/array/RemoveDuplicates.java)
-- [ConcurrentHashMapExample.java](src/main/java/com/sid/collection_framework/map/ConcurrentHashMapExample.java)
+### Array examples
+
+| Program | What it demonstrates |
+|---|---|
+| [ArrayOperations.java](src/main/java/com/sid/collection_framework/array/ArrayOperations.java) | Traversal and sum |
+| [ArraySort.java](src/main/java/com/sid/collection_framework/array/ArraySort.java) | Array sorting |
+| [ArraySum.java](src/main/java/com/sid/collection_framework/array/ArraySum.java) | Sum of array elements |
+| [FindDuplicates.java](src/main/java/com/sid/collection_framework/array/FindDuplicates.java) | Find duplicate values |
+| [IntersectionArrays.java](src/main/java/com/sid/collection_framework/array/IntersectionArrays.java) | Common elements in two arrays |
+| [KthLargestElement.java](src/main/java/com/sid/collection_framework/array/KthLargestElement.java) | Kth largest element |
+| [KthSmallestElement.java](src/main/java/com/sid/collection_framework/array/KthSmallestElement.java) | Kth smallest element |
+| [LargestElement.java](src/main/java/com/sid/collection_framework/array/LargestElement.java) | Largest element |
+| [MergeArrays.java](src/main/java/com/sid/collection_framework/array/MergeArrays.java) | Merge arrays |
+| [MissingNumber.java](src/main/java/com/sid/collection_framework/array/MissingNumber.java) | Find a missing number |
+| [RemoveDuplicates.java](src/main/java/com/sid/collection_framework/array/RemoveDuplicates.java) | Remove duplicates |
+| [ReverseArray.java](src/main/java/com/sid/collection_framework/array/ReverseArray.java) | Reverse an array |
+| [RotateArray.java](src/main/java/com/sid/collection_framework/array/RotateArray.java) | Rotate an array |
+| [SearchElement.java](src/main/java/com/sid/collection_framework/array/SearchElement.java) | Search for an element |
+| [SecondLargest.java](src/main/java/com/sid/collection_framework/array/SecondLargest.java) | Second-largest element |
+| [UnionArrays.java](src/main/java/com/sid/collection_framework/array/UnionArrays.java) | Union of two arrays |
+
+### List examples
+
+| Program | What it demonstrates |
+|---|---|
+| [ArrayListDemo.java](src/main/java/com/sid/collection_framework/list/ArrayListDemo.java) | Adding elements and addAll |
+| [ArrayToListExample.java](src/main/java/com/sid/collection_framework/list/ArrayToListExample.java) | Array-to-list conversion |
+| [ListAccessExample.java](src/main/java/com/sid/collection_framework/list/ListAccessExample.java) | Access elements by index |
+| [ListClearExample.java](src/main/java/com/sid/collection_framework/list/ListClearExample.java) | Clear list contents |
+| [ListContainsExample.java](src/main/java/com/sid/collection_framework/list/ListContainsExample.java) | contains / membership check |
+| [ListEmptyExample.java](src/main/java/com/sid/collection_framework/list/ListEmptyExample.java) | isEmpty check |
+| [ListExample.java](src/main/java/com/sid/collection_framework/list/ListExample.java) | Basic List operations |
+| [ListIterationExample.java](src/main/java/com/sid/collection_framework/list/ListIterationExample.java) | Iterate through a List |
+| [ListModificationExample.java](src/main/java/com/sid/collection_framework/list/ListModificationExample.java) | Update list elements |
+| [ListRemoveExample.java](src/main/java/com/sid/collection_framework/list/ListRemoveExample.java) | Remove elements |
+| [ListSizeExample.java](src/main/java/com/sid/collection_framework/list/ListSizeExample.java) | List size |
+| [RemoveDuplicateInArraylist.java](src/main/java/com/sid/collection_framework/list/RemoveDuplicateInArraylist.java) | Remove duplicate list values |
+| [ListImplementationsExample.java](src/main/java/com/sid/collection_framework/list/ListImplementationsExample.java) | ArrayList vs LinkedList vs Vector |
+| [ListIteratorExample.java](src/main/java/com/sid/collection_framework/list/ListIteratorExample.java) | Bidirectional traversal and iterator-safe edits |
+
+### Set examples
+
+| Program | What it demonstrates |
+|---|---|
+| [SetImplementationsExample.java](src/main/java/com/sid/collection_framework/set/SetImplementationsExample.java) | HashSet, LinkedHashSet and TreeSet |
+| [SortedSetOperationsExample.java](src/main/java/com/sid/collection_framework/set/SortedSetOperationsExample.java) | NavigableSet lower/floor/ceiling/higher and range views |
+
+### Queue examples
+
+| Program | What it demonstrates |
+|---|---|
+| [QueueImplementationsExample.java](src/main/java/com/sid/collection_framework/queue/QueueImplementationsExample.java) | FIFO queue, PriorityQueue and ArrayDeque |
+| [BlockingQueueExample.java](src/main/java/com/sid/collection_framework/queue/BlockingQueueExample.java) | ArrayBlockingQueue, LinkedBlockingQueue and PriorityBlockingQueue |
+
+### Map examples
+
+| Program | What it demonstrates |
+|---|---|
+| [MapDemo1.java](src/main/java/com/sid/collection_framework/map/MapDemo1.java) | Basic HashMap and entrySet |
+| [MapDemo2.java](src/main/java/com/sid/collection_framework/map/MapDemo2.java) | Map usage example |
+| [MapDemo3.java](src/main/java/com/sid/collection_framework/map/MapDemo3.java) | Map usage example |
+| [MapDemo4.java](src/main/java/com/sid/collection_framework/map/MapDemo4.java) | Map usage example |
+| [MapDemo5.java](src/main/java/com/sid/collection_framework/map/MapDemo5.java) | Map usage example |
+| [MapDemo6.java](src/main/java/com/sid/collection_framework/map/MapDemo6.java) | Map usage example |
+| [MapDemo7.java](src/main/java/com/sid/collection_framework/map/MapDemo7.java) | Map usage example |
+| [MapImplementationsExample.java](src/main/java/com/sid/collection_framework/map/MapImplementationsExample.java) | HashMap vs LinkedHashMap vs TreeMap |
+| [MapFunctionalOperationsExample.java](src/main/java/com/sid/collection_framework/map/MapFunctionalOperationsExample.java) | putIfAbsent, compute, merge, replaceAll and getOrDefault |
+| [ConcurrentHashMapExample.java](src/main/java/com/sid/collection_framework/map/ConcurrentHashMapExample.java) | Concurrent map access and updates |
+| [CustomHashMapMain.java](src/main/java/com/sid/collection_framework/map/CustomHashMapMain.java) | Basic custom HashMap with buckets and collision chaining |
+
+### Iteration and Collections utilities
+
+| Program | What it demonstrates |
+|---|---|
+| [IteratorModificationExample.java](src/main/java/com/sid/collection_framework/iteration/IteratorModificationExample.java) | Iterator.remove and CopyOnWriteArrayList snapshot iteration |
+| [CollectionsUtilityExample.java](src/main/java/com/sid/collection_framework/utility/CollectionsUtilityExample.java) | Collections.sort, binarySearch, frequency, min/max, reverse and unmodifiableList |
+
+### Important collection concepts
+
+- **List:** Ordered and index-based; duplicates are allowed. ArrayList is typically the default choice for frequent reads.
+- **Set:** Stores unique elements. HashSet has no iteration-order guarantee, LinkedHashSet preserves insertion order, and TreeSet sorts elements.
+- **Queue:** Usually processes elements in FIFO order; PriorityQueue processes according to natural ordering or a Comparator.
+- **Deque:** Supports insertion and removal at both ends. ArrayDeque can be used as either a queue or a stack.
+- **Map:** Stores key-value pairs with unique keys. HashMap does not guarantee order, LinkedHashMap preserves encounter order, and TreeMap sorts keys.
+- **Concurrent collections:** ConcurrentHashMap, CopyOnWriteArrayList and blocking queues provide concurrency-oriented behavior with different trade-offs.
+- **Iterator:** Use Iterator.remove() for safe removal during traversal. Many standard collection iterators are fail-fast on structural modification outside the iterator.
+- **Collections utility:** The java.util.Collections class provides reusable algorithms and wrappers; it is different from the java.util.Collection interface.
+
+Run each standalone example from your IDE using its `main()` method. Prefer interface types such as `List`, `Set`, `Queue` and `Map` for variable declarations, choosing the implementation based on ordering, concurrency and performance requirements.
 
 ---
 
