@@ -11,6 +11,7 @@ examples, Java 21 feature demonstrations, and coding questions commonly discusse
 - [Getting Started](#getting-started)
 - [Core Java Programs](#core-java-programs)
 - [Collections Framework](#collections-framework)
+- [Data Structures and Algorithms](#data-structures-and-algorithms)
 - [Java 8 Features](#java-8-features)
 - [Java 21 Features](#java-21-features)
 - [Interview Coding Questions](#interview-coding-questions)
@@ -101,6 +102,68 @@ Useful starting points:
 - [KthLargestElement.java](src/main/java/com/sid/collection_framework/array/KthLargestElement.java)
 - [RemoveDuplicates.java](src/main/java/com/sid/collection_framework/array/RemoveDuplicates.java)
 - [ConcurrentHashMapExample.java](src/main/java/com/sid/collection_framework/map/ConcurrentHashMapExample.java)
+
+---
+
+
+## Data Structures and Algorithms
+
+**Base package:** `com.sid.data_structure`
+
+The package is organized by data-structure and algorithm category. Each class is a standalone example with a
+`main()` method, a short problem description, and time/space complexity notes.
+
+### Sorting
+
+**Package:** `com.sid.data_structure.sorting`
+
+| Algorithm | Source | Average time complexity |
+|---|---|---:|
+| Bubble Sort | [BubbleSort.java](src/main/java/com/sid/data_structure/sorting/BubbleSort.java) | O(n²) |
+| Selection Sort | [SelectionSort.java](src/main/java/com/sid/data_structure/sorting/SelectionSort.java) | O(n²) |
+| Insertion Sort | [InsertionSort.java](src/main/java/com/sid/data_structure/sorting/InsertionSort.java) | O(n²) |
+| Merge Sort | [MergeSort.java](src/main/java/com/sid/data_structure/sorting/MergeSort.java) | O(n log n) |
+| Quick Sort | [QuickSort.java](src/main/java/com/sid/data_structure/sorting/QuickSort.java) | O(n log n) |
+| Heap Sort | [HeapSort.java](src/main/java/com/sid/data_structure/sorting/HeapSort.java) | O(n log n) |
+| Counting Sort | [CountingSort.java](src/main/java/com/sid/data_structure/sorting/CountingSort.java) | O(n + k) |
+| Radix Sort | [RadixSort.java](src/main/java/com/sid/data_structure/sorting/RadixSort.java) | O(d(n + k)) |
+| Shell Sort | [ShellSort.java](src/main/java/com/sid/data_structure/sorting/ShellSort.java) | Gap-sequence dependent |
+
+### Searching
+
+**Package:** `com.sid.data_structure.searching`
+
+| Algorithm | Source | Time complexity |
+|---|---|---:|
+| Linear Search | [LinearSearch.java](src/main/java/com/sid/data_structure/searching/LinearSearch.java) | O(n) |
+| Binary Search | [BinarySearch.java](src/main/java/com/sid/data_structure/searching/BinarySearch.java) | O(log n) |
+| Jump Search | [JumpSearch.java](src/main/java/com/sid/data_structure/searching/JumpSearch.java) | O(√n) |
+| Interpolation Search | [InterpolationSearch.java](src/main/java/com/sid/data_structure/searching/InterpolationSearch.java) | O(log log n) average; O(n) worst |
+| Exponential Search | [ExponentialSearch.java](src/main/java/com/sid/data_structure/searching/ExponentialSearch.java) | O(log n) |
+
+> Searching algorithms other than Linear Search generally require sorted input. Interpolation Search performs best on
+> uniformly distributed sorted data.
+
+### Core Data Structure Implementations
+
+| Data structure / algorithm | Source | Key operations |
+|---|---|---|
+| Singly Linked List | [SinglyLinkedList.java](src/main/java/com/sid/data_structure/linkedlist/SinglyLinkedList.java) | Add at head/tail, delete, search, reverse |
+| Array-backed Stack | [ArrayStack.java](src/main/java/com/sid/data_structure/stack/ArrayStack.java) | Push, pop, peek; automatically grows when full |
+| Circular Queue | [CircularQueue.java](src/main/java/com/sid/data_structure/queue/CircularQueue.java) | Enqueue, dequeue, peek; reuses freed array slots |
+| Binary Search Tree | [BinarySearchTree.java](src/main/java/com/sid/data_structure/tree/BinarySearchTree.java) | Insert, search, delete, inorder/preorder/postorder traversal |
+| Graph Traversal | [GraphTraversal.java](src/main/java/com/sid/data_structure/graph/GraphTraversal.java) | Adjacency list, BFS, iterative DFS |
+
+**Complexity highlights**
+
+- Linked list: head insertion is O(1); search and deletion by value are O(n).
+- Stack: push is O(1) amortized; pop and peek are O(1).
+- Circular queue: enqueue, dequeue, and peek are O(1).
+- Binary Search Tree: operations are O(log n) on average and O(n) in the worst case for a skewed tree.
+- Graph traversal: BFS and DFS take O(V + E) with an adjacency-list representation.
+
+Run each class independently from your IDE or invoke its `main()` method. The stack and queue implementations are
+integer-based learning examples; the linked list, tree, and graph use focused APIs to make the core operations clear.
 
 ---
 
