@@ -151,6 +151,11 @@ The package is organized by data-structure and algorithm category. Each class is
 | Singly Linked List | [SinglyLinkedList.java](src/main/java/com/sid/data_structure/linkedlist/SinglyLinkedList.java) | Add at head/tail, delete, search, reverse |
 | Array-backed Stack | [ArrayStack.java](src/main/java/com/sid/data_structure/stack/ArrayStack.java) | Push, pop, peek; automatically grows when full |
 | Circular Queue | [CircularQueue.java](src/main/java/com/sid/data_structure/queue/CircularQueue.java) | Enqueue, dequeue, peek; reuses freed array slots |
+| Priority Queue | [PriorityQueueExample.java](src/main/java/com/sid/data_structure/queue/PriorityQueueExample.java) | Min-heap, max-heap, custom comparator ordering |
+| Deque (ArrayDeque) | [DequeExample.java](src/main/java/com/sid/data_structure/queue/DequeExample.java) | Add/remove at both ends; use as queue or stack |
+| LinkedList-backed Queue | [LinkedListQueueExample.java](src/main/java/com/sid/data_structure/queue/LinkedListQueueExample.java) | FIFO queue using the Queue interface |
+| ConcurrentLinkedQueue | [ConcurrentLinkedQueueExample.java](src/main/java/com/sid/data_structure/queue/ConcurrentLinkedQueueExample.java) | Thread-safe, non-blocking FIFO queue |
+| ArrayBlockingQueue | [ArrayBlockingQueueExample.java](src/main/java/com/sid/data_structure/queue/ArrayBlockingQueueExample.java) | Bounded blocking queue for producer-consumer workflows |
 | Binary Search Tree | [BinarySearchTree.java](src/main/java/com/sid/data_structure/tree/BinarySearchTree.java) | Insert, search, delete, inorder/preorder/postorder traversal |
 | Graph Traversal | [GraphTraversal.java](src/main/java/com/sid/data_structure/graph/GraphTraversal.java) | Adjacency list, BFS, iterative DFS |
 
@@ -162,8 +167,13 @@ The package is organized by data-structure and algorithm category. Each class is
 - Binary Search Tree: operations are O(log n) on average and O(n) in the worst case for a skewed tree.
 - Graph traversal: BFS and DFS take O(V + E) with an adjacency-list representation.
 
-Run each class independently from your IDE or invoke its `main()` method. The stack and queue implementations are
-integer-based learning examples; the linked list, tree, and graph use focused APIs to make the core operations clear.
+Run each class independently from your IDE or invoke its `main()` method. The stack and basic queue implementations are integer-based learning examples; the linked list, tree, and graph use focused APIs to make the core operations clear.
+
+Queue implementation notes:
+- `PriorityQueue` retrieves the least (or comparator-highest) element first; its iterator is not sorted.
+- `ArrayDeque` is a resizable double-ended queue and is usually preferred over the legacy `Stack` class for stack behavior.
+- `ConcurrentLinkedQueue` is thread-safe and non-blocking, but unbounded.
+- `ArrayBlockingQueue` is bounded and supports blocking producer-consumer coordination.
 
 ---
 
