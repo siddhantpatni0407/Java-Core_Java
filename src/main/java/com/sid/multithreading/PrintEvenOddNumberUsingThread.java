@@ -1,84 +1,41 @@
-/**
- * Problem statement - Write a program to print even and odd number using threads
- */
 package com.sid.multithreading;
 
+/** Prints numbers in order by coordinating odd and even threads with wait/notifyAll. */
 public class PrintEvenOddNumberUsingThread {
-    boolean odd;
-    int count = 1;
-    int MAX = 20;
+    private final int maximum;
+    private int number = 1;
 
-    public static void main(String[] args) {
-        PrintEvenOddNumberUsingThread oddEvenNumber = new PrintEvenOddNumberUsingThread();
-        oddEvenNumber.odd = true;
-        Thread t1 = new Thread(new Runnable() {
-            @Override
-            public void run() {
-                oddEvenNumber.printEven();
-            }
-        });
-        Thread t2 = new Thread(new Runnable() {
-            @Override
-            public void run() {
-                oddEvenNumber.printOdd();
-            }
-        });
-
-        t1.start();
-        t2.start();
-
-        try {
-            t1.join();
-            t2.join();
-        } catch (InterruptedException e) {
-            e.printStackTrace();
-        }
+    private PrintEvenOddNumberUsingThread(int maximum) {
+        if (maximum < 1) throw new IllegalArgumentException("maximum must be positive");
+        this.maximum = maximum;
     }
 
-    public void printOdd() {
-        synchronized (this) {
-            while (count < MAX) {
-                System.out.println("Checking odd loop");
-                while (!odd) {
-                    try {
-                        System.out.println("Odd waiting : " + count);
-                        wait();
-                        System.out.println("Notified odd :" + count);
-                    } catch (InterruptedException e) {
-                        e.printStackTrace();
-                    }
+    private synchronized void print(boolean oddTurn) {
+        while (number <= maximum) {
+            while (number <= maximum && (number % 2 == 1) != oddTurn) {
+                try {
+                    wait();
+                } catch (InterruptedException exception) {
+                    Thread.currentThread().interrupt();
+                    notifyAll();
+                    return;
                 }
-                System.out.println("Odd Thread :" + count);
-                count++;
-                odd = false;
-                notify();
+            }
+            if (number <= maximum) {
+                System.out.println(Thread.currentThread().getName() + ": " + number++);
+                notifyAll();
             }
         }
+        notifyAll();
     }
 
-    public void printEven() {
-        try {
-            Thread.sleep(1000);
-        } catch (InterruptedException e1) {
-            e1.printStackTrace();
-        }
-        synchronized (this) {
-            while (count < MAX) {
-                System.out.println("Checking even loop");
-                while (odd) {
-                    try {
-                        System.out.println("Even waiting: " + count);
-                        wait();
-                        System.out.println("Notified even:" + count);
-                    } catch (InterruptedException e) {
-                        e.printStackTrace();
-                    }
-                }
-                System.out.println("Even thread :" + count);
-                count++;
-                odd = true;
-                notify();
-            }
-        }
+    public static void main(String[] args) throws InterruptedException {
+        PrintEvenOddNumberUsingThread printer = new PrintEvenOddNumberUsingThread(20);
+        Thread odd = new Thread(() -> printer.print(true), "Odd");
+        Thread even = new Thread(() -> printer.print(false), "Even");
+        odd.start();
+        even.start();
+        odd.join();
+        even.join();
     }
 }
