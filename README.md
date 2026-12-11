@@ -13,6 +13,7 @@ examples, Java 21 feature demonstrations, and coding questions commonly discusse
 - [Collections Framework](#collections-framework)
 - [Data Structures and Algorithms](#data-structures-and-algorithms)
 - [Java 8 Features](#java-8-features)
+- [Java 17 Features](#java-17-features)
 - [Java 21 Features](#java-21-features)
 - [Interview Coding Questions](#interview-coding-questions)
 - [Database Operations and JDBC](#database-operations-and-jdbc)
@@ -327,6 +328,53 @@ Recommended examples:
 - [GroupByExample.java](src/main/java/com/sid/java8/features/stream/basics/GroupByExample.java)
 - [OptionalMapFlatMap.java](src/main/java/com/sid/java8/features/optional/OptionalMapFlatMap.java)
 - [CompletableFutureExample.java](src/main/java/com/sid/java8/features/completablefuture/CompletableFutureExample.java)
+
+## Java 17 Features
+
+**Package:** `com.sid.java17.features`
+
+Examples cover features finalized in Java 17 and selected standard-library improvements introduced in earlier releases
+that are available on Java 17. Each class is independently runnable.
+
+| Topic | Example | What it demonstrates |
+|---|---|---|
+| Language | [RecordsExample.java](src/main/java/com/sid/java17/features/language/RecordsExample.java) | Records, compact constructors and value semantics |
+| Language | [SealedClassesExample.java](src/main/java/com/sid/java17/features/language/SealedClassesExample.java) | Sealed interfaces and permitted implementations |
+| Language | [PatternMatchingInstanceofExample.java](src/main/java/com/sid/java17/features/language/PatternMatchingInstanceofExample.java) | Pattern matching for instanceof |
+| Language | [SwitchExpressionsExample.java](src/main/java/com/sid/java17/features/language/SwitchExpressionsExample.java) | Switch expressions and arrow labels |
+| Language | [TextBlocksExample.java](src/main/java/com/sid/java17/features/language/TextBlocksExample.java) | Multi-line text blocks |
+| Language | [LocalVariableTypeInferenceExample.java](src/main/java/com/sid/java17/features/language/LocalVariableTypeInferenceExample.java) | Local variable type inference with var |
+| Language | [PrivateInterfaceMethodsExample.java](src/main/java/com/sid/java17/features/language/PrivateInterfaceMethodsExample.java) | Private interface methods |
+| Collections | [CollectionFactoryMethodsExample.java](src/main/java/com/sid/java17/features/collections/CollectionFactoryMethodsExample.java) | List.of and Set.of |
+| Collections | [MapFactoryMethodsExample.java](src/main/java/com/sid/java17/features/collections/MapFactoryMethodsExample.java) | Map.of and Map.ofEntries |
+| Collections | [CopyOfExample.java](src/main/java/com/sid/java17/features/collections/CopyOfExample.java) | Unmodifiable collection snapshots |
+| Streams | [StreamToListExample.java](src/main/java/com/sid/java17/features/streams/StreamToListExample.java) | Stream.toList |
+| Streams | [StreamMapMultiExample.java](src/main/java/com/sid/java17/features/streams/StreamMapMultiExample.java) | Stream.mapMulti |
+| Streams | [StreamTakeWhileDropWhileExample.java](src/main/java/com/sid/java17/features/streams/StreamTakeWhileDropWhileExample.java) | takeWhile and dropWhile |
+| Streams | [CollectorsEnhancementsExample.java](src/main/java/com/sid/java17/features/streams/CollectorsEnhancementsExample.java) | filtering, mapping and teeing collectors |
+| Strings | [StringEnhancementsExample.java](src/main/java/com/sid/java17/features/strings/StringEnhancementsExample.java) | isBlank, strip, lines and repeat |
+| Strings | [StringTransformExample.java](src/main/java/com/sid/java17/features/strings/StringTransformExample.java) | transform and indent |
+| Optional | [OptionalEnhancementsExample.java](src/main/java/com/sid/java17/features/optional/OptionalEnhancementsExample.java) | isEmpty and ifPresentOrElse |
+| I/O | [FilesReadWriteStringExample.java](src/main/java/com/sid/java17/features/io/FilesReadWriteStringExample.java) | Files.readString and writeString |
+| I/O | [PathOfExample.java](src/main/java/com/sid/java17/features/io/PathOfExample.java) | Path.of |
+| Utility | [HexFormatExample.java](src/main/java/com/sid/java17/features/util/HexFormatExample.java) | Hexadecimal conversion with HexFormat (Java 17) |
+| Utility | [RandomGeneratorExample.java](src/main/java/com/sid/java17/features/util/RandomGeneratorExample.java) | RandomGenerator API |
+| Process | [ProcessHandleExample.java](src/main/java/com/sid/java17/features/process/ProcessHandleExample.java) | Current process metadata |
+| Concurrency | [CompletableFutureTimeoutExample.java](src/main/java/com/sid/java17/features/concurrency/CompletableFutureTimeoutExample.java) | CompletableFuture timeout and fallback |
+| Concurrency | [CompletableFutureDelayedExecutorExample.java](src/main/java/com/sid/java17/features/concurrency/CompletableFutureDelayedExecutorExample.java) | Delayed asynchronous task execution |
+| HTTP | [HttpClientBuilderExample.java](src/main/java/com/sid/java17/features/http/HttpClientBuilderExample.java) | Configuring the standard HttpClient |
+
+### Important notes
+
+- **Java 17 final features:** Records, sealed classes/interfaces, pattern matching for instanceof, and the standard HexFormat API.
+- **Earlier additions available in Java 17:** Text blocks, switch expressions, var, collection factory methods, Stream.toList, mapMulti, String enhancements, Optional enhancements, Files.readString/writeString, and HttpClient.
+- **Preview features:** Pattern matching for switch and other preview APIs are intentionally not used here; they are not final in Java 17.
+- **JVM and runtime:** Strong encapsulation of JDK internals affects reflective access to non-public JDK implementation details.
+- **Compatibility:** These examples use Java 17 language/API capabilities. The repository-wide Maven compiler target remains Java 21.
+
+Run each class independently with JDK 17 or later.
+
+---
 
 ## Java 21 Features
 
