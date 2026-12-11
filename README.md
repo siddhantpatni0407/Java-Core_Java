@@ -473,6 +473,15 @@ This package contains standalone coding exercises covering common technical inte
 
 ### Arrays and Searching
 
+| Problem | Source | Approaches |
+|---|---|---|
+| Find largest number in an integer array | [FindLargestNumberInArray.java](src/main/java/com/sid/interview_questions/FindLargestNumberInArray.java) | Single pass, sorting, streams |
+| Find second-largest distinct number in an integer array | [FindSecondLargestNumberInArray.java](src/main/java/com/sid/interview_questions/FindSecondLargestNumberInArray.java) | Single pass, sorting, TreeSet |
+| Find Nth-highest distinct number in an integer array | [FindNthHighestNumberInArray.java](src/main/java/com/sid/interview_questions/FindNthHighestNumberInArray.java) | Sorting, TreeSet, min-heap, streams |
+
+**Array ranking notes:** These programs use one-based ranking and count distinct values. For example, the second-largest value ignores duplicate occurrences of the maximum. Invalid ranks, empty arrays, null arrays, and arrays without enough distinct values are handled explicitly.
+
+
 | Problem                                                            | Source                                                                                                       |
 |--------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
 | Two Sum                                                            | [TwoSum.java](src/main/java/com/sid/interview_questions/TwoSum.java)                                         |
