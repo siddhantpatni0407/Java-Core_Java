@@ -1,6 +1,8 @@
 package com.sid.multithreading;
 
-/** Demonstrates creating and starting a thread by extending Thread. */
+/**
+ * Demonstrates creating and starting a thread by extending Thread.
+ */
 public class ThreadCreationExample extends Thread {
     @Override
     public void run() {

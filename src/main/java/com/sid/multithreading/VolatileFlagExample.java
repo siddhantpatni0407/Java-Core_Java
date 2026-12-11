@@ -1,6 +1,8 @@
 package com.sid.multithreading;
 
-/** Demonstrates visibility of a stop flag; volatile does not make compound updates atomic. */
+/**
+ * Demonstrates visibility of a stop flag; volatile does not make compound updates atomic.
+ */
 public class VolatileFlagExample {
     private static volatile boolean running = true;
 

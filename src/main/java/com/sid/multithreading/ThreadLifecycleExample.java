@@ -1,6 +1,8 @@
 package com.sid.multithreading;
 
-/** Prints representative Thread.State values during a worker's lifecycle. */
+/**
+ * Prints representative Thread.State values during a worker's lifecycle.
+ */
 public class ThreadLifecycleExample {
     public static void main(String[] args) throws InterruptedException {
         Thread worker = new Thread(() -> {

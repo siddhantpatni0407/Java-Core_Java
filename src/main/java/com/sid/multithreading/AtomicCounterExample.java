@@ -2,7 +2,9 @@ package com.sid.multithreading;
 
 import java.util.concurrent.atomic.AtomicInteger;
 
-/** Uses compare-and-set capable atomic operations instead of explicit locking. */
+/**
+ * Uses compare-and-set capable atomic operations instead of explicit locking.
+ */
 public class AtomicCounterExample {
     public static void main(String[] args) throws InterruptedException {
         AtomicInteger counter = new AtomicInteger();

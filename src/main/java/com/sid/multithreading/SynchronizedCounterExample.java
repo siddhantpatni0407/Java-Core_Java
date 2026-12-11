@@ -1,6 +1,8 @@
 package com.sid.multithreading;
 
-/** Protects a shared mutable counter with an intrinsic monitor. */
+/**
+ * Protects a shared mutable counter with an intrinsic monitor.
+ */
 public class SynchronizedCounterExample {
     private int count;
 
