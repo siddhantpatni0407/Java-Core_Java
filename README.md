@@ -17,6 +17,7 @@ examples, Java 21 feature demonstrations, and coding questions commonly discusse
 - [Interview Coding Questions](#interview-coding-questions)
 - [Database Operations and JDBC](#database-operations-and-jdbc)
 - [Multithreading and Concurrency](#multithreading-and-concurrency)
+- [Java Basic Concepts - Strings](#java-basic-concepts---strings)
 - [Security and Cryptography](#security-and-cryptography)
 - [Additional Reference Examples](#additional-reference-examples)
 - [How to Contribute](#how-to-contribute)
@@ -627,6 +628,58 @@ may vary unless an explicit coordination mechanism establishes an order.
 
 Run each class independently from your IDE. These are educational examples; use bounded executors, explicit cancellation, observability,
 and workload-specific sizing in production systems.
+
+---
+
+## Java Basic Concepts - Strings
+
+**Package:** `com.sid.java_basic_concepts.string`
+
+A progression from String fundamentals and JVM string-pool behavior to commonly asked string coding problems.
+The examples use the Java String API and reusable methods where appropriate.
+
+### String fundamentals
+
+| Example | Concept |
+|---|---|
+| [StringExample1.java](src/main/java/com/sid/java_basic_concepts/string/StringExample1.java) | String literals, heap objects, intern() and reference comparison |
+| [StringImmutabilityExample.java](src/main/java/com/sid/java_basic_concepts/string/StringImmutabilityExample.java) | String immutability |
+| [StringComparisonExample.java](src/main/java/com/sid/java_basic_concepts/string/StringComparisonExample.java) | == vs equals(), equalsIgnoreCase() and compareTo() |
+| [StringPoolExample.java](src/main/java/com/sid/java_basic_concepts/string/StringPoolExample.java) | JVM String Pool and intern() |
+| [CustomStringPool.java](src/main/java/com/sid/java_basic_concepts/string/CustomStringPool.java) | Thread-safe application-level canonicalization map (not the JVM pool) |
+| [StringBuilderVsStringBufferExample.java](src/main/java/com/sid/java_basic_concepts/string/StringBuilderVsStringBufferExample.java) | Mutable strings and thread-safety differences |
+| [StringMethodsExample.java](src/main/java/com/sid/java_basic_concepts/string/StringMethodsExample.java) | Common String API methods |
+| [StringJoinerExample.java](src/main/java/com/sid/java_basic_concepts/string/StringJoinerExample.java) | Delimited string construction |
+| [UnicodeCodePointExample.java](src/main/java/com/sid/java_basic_concepts/string/UnicodeCodePointExample.java) | UTF-16 code units vs Unicode code points |
+
+### String coding and interview problems
+
+| Example | Problem |
+|---|---|
+| [ReverseStringExample.java](src/main/java/com/sid/java_basic_concepts/string/ReverseStringExample.java) | Reverse a string |
+| [StringPalindromeExample.java](src/main/java/com/sid/java_basic_concepts/string/StringPalindromeExample.java) | Check palindrome ignoring punctuation and case |
+| [AnagramStringsExample.java](src/main/java/com/sid/java_basic_concepts/string/AnagramStringsExample.java) | Check whether two strings are anagrams |
+| [CharacterFrequencyExample.java](src/main/java/com/sid/java_basic_concepts/string/CharacterFrequencyExample.java) | Count frequency of each character |
+| [FirstNonRepeatingCharacterExample.java](src/main/java/com/sid/java_basic_concepts/string/FirstNonRepeatingCharacterExample.java) | Find the first non-repeating character |
+| [RemoveDuplicateCharactersExample.java](src/main/java/com/sid/java_basic_concepts/string/RemoveDuplicateCharactersExample.java) | Remove duplicate characters while preserving order |
+| [LongestSubstringWithoutRepeatingCharacters.java](src/main/java/com/sid/java_basic_concepts/string/LongestSubstringWithoutRepeatingCharacters.java) | Sliding-window longest unique substring |
+| [LongestPalindromicSubstringExample.java](src/main/java/com/sid/java_basic_concepts/string/LongestPalindromicSubstringExample.java) | Longest palindromic substring by center expansion |
+| [StringRotationExample.java](src/main/java/com/sid/java_basic_concepts/string/StringRotationExample.java) | Check whether one string is a rotation of another |
+| [StringCompressionExample.java](src/main/java/com/sid/java_basic_concepts/string/StringCompressionExample.java) | Run-length encode repeated characters |
+| [WordFrequencyExample.java](src/main/java/com/sid/java_basic_concepts/string/WordFrequencyExample.java) | Count word occurrences |
+| [StringRegexValidationExample.java](src/main/java/com/sid/java_basic_concepts/string/StringRegexValidationExample.java) | Validate email-like text and digit-only input |
+
+### Important interview notes
+
+- **String is immutable:** Any apparent modification creates or returns another String; the original object remains unchanged.
+- **`==` vs `equals()`:** `==` compares references; `equals()` compares character content.
+- **String Pool:** String literals are interned by the JVM. `intern()` returns the canonical pooled reference.
+- **StringBuilder vs StringBuffer:** Both are mutable; StringBuilder is generally preferred for single-threaded building, while StringBuffer synchronizes its methods.
+- **Character encoding:** Java String uses UTF-16. A `char` is a code unit and may not represent a complete Unicode code point; use code-point APIs for supplementary characters.
+- **Algorithmic patterns:** Frequency maps for anagrams/counting, sliding windows for unique substrings, and center expansion for palindromic substrings.
+- **Complexity:** Be ready to explain time and auxiliary-space costs, as well as null, empty-string, case-sensitivity and Unicode assumptions.
+
+Run each class independently from your IDE. Some demonstrations intentionally use ASCII/English-character assumptions for concise interview solutions; production text processing should define its Unicode normalization and locale requirements.
 
 ---
 
