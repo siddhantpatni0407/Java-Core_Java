@@ -1,6 +1,8 @@
 package com.sid.java17.features.language;
 
-/** Switch expressions became a permanent language feature in Java 14. */
+/**
+ * Switch expressions became a permanent language feature in Java 14.
+ */
 public class SwitchExpressionsExample {
     static String getQuarter(int month) {
         return switch (month) {

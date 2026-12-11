@@ -4,7 +4,9 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
-/** Java 9: List.of, Set.of and Map.of create unmodifiable collections. */
+/**
+ * Java 9: List.of, Set.of and Map.of create unmodifiable collections.
+ */
 public class CollectionFactoryMethodsExample {
     public static void main(String[] args) {
         List<String> languages = List.of("Java", "Kotlin", "Scala");

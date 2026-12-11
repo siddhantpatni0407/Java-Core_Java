@@ -6,7 +6,9 @@ import java.util.HexFormat;
 import java.util.Optional;
 import java.util.random.RandomGenerator;
 
-/** Demonstrates useful JDK APIs available by Java 17. */
+/**
+ * Demonstrates useful JDK APIs available by Java 17.
+ */
 public class JdkApiEnhancementsExample {
     public static void main(String[] args) throws Exception {
         System.out.println("Optional empty: " + Optional.empty().isEmpty());

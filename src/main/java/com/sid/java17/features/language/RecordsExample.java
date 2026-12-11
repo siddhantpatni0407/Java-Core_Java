@@ -1,6 +1,8 @@
 package com.sid.java17.features.language;
 
-/** Java 16+: records are concise data carriers with value-based equality. */
+/**
+ * Java 16+: records are concise data carriers with value-based equality.
+ */
 public class RecordsExample {
     record Employee(long id, String name, String department) {
         Employee {

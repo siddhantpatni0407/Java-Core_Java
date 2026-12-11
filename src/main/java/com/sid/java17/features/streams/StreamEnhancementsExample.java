@@ -3,7 +3,9 @@ package com.sid.java17.features.streams;
 import java.util.List;
 import java.util.stream.Collectors;
 
-/** Demonstrates Stream.toList, mapMulti, takeWhile and dropWhile. */
+/**
+ * Demonstrates Stream.toList, mapMulti, takeWhile and dropWhile.
+ */
 public class StreamEnhancementsExample {
     public static void main(String[] args) {
         List<String> names = List.of("siddhant", "aarav", "mira");

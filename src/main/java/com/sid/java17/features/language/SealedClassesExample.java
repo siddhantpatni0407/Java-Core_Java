@@ -1,10 +1,17 @@
 package com.sid.java17.features.language;
 
-/** Java 17: sealed types restrict the classes allowed to extend or implement them. */
+/**
+ * Java 17: sealed types restrict the classes allowed to extend or implement them.
+ */
 public class SealedClassesExample {
-    sealed interface Payment permits CardPayment, UpiPayment { }
-    record CardPayment(String lastFourDigits) implements Payment { }
-    record UpiPayment(String upiId) implements Payment { }
+    sealed interface Payment permits CardPayment, UpiPayment {
+    }
+
+    record CardPayment(String lastFourDigits) implements Payment {
+    }
+
+    record UpiPayment(String upiId) implements Payment {
+    }
 
     static String describe(Payment payment) {
         if (payment instanceof CardPayment card) return "Card ending " + card.lastFourDigits();

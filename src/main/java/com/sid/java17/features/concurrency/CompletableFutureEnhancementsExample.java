@@ -3,7 +3,9 @@ package com.sid.java17.features.concurrency;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.TimeUnit;
 
-/** Java 9: delayedExecutor, completeOnTimeout and orTimeout. */
+/**
+ * Java 9: delayedExecutor, completeOnTimeout and orTimeout.
+ */
 public class CompletableFutureEnhancementsExample {
     public static void main(String[] args) {
         CompletableFuture.runAsync(
