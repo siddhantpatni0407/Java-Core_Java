@@ -474,6 +474,37 @@ Run each standalone example by executing its `main()` method from your IDE. The 
 
 ---
 
+## Algorithms
+
+**Base package:** `com.sid.algorithm`
+
+This package contains standalone implementations of commonly asked algorithmic patterns. Each example includes a runnable
+`main()` method and reusable static methods.
+
+| Pattern | Source | Problem | Complexity |
+|---|---|---|---|
+| Two Pointers | [TwoSumSortedArray.java](src/main/java/com/sid/algorithm/two_pointers/TwoSumSortedArray.java) | Find a pair with a target sum in a sorted array | O(n) time, O(1) space |
+| Sliding Window | [MaximumSumSubarrayK.java](src/main/java/com/sid/algorithm/sliding_window/MaximumSumSubarrayK.java) | Maximum sum of a contiguous subarray of size k | O(n) time, O(1) space |
+| Dynamic Programming | [LongestCommonSubsequence.java](src/main/java/com/sid/algorithm/dynamic_programming/LongestCommonSubsequence.java) | Longest common subsequence length | O(m*n) time and space |
+| Dynamic Programming | [CoinChangeMinimumCoins.java](src/main/java/com/sid/algorithm/dynamic_programming/CoinChangeMinimumCoins.java) | Minimum coins required to make an amount | O(amount * coin types) time |
+| Greedy | [ActivitySelection.java](src/main/java/com/sid/algorithm/greedy/ActivitySelection.java) | Select maximum non-overlapping activities | O(n log n) time |
+| Backtracking | [NQueens.java](src/main/java/com/sid/algorithm/backtracking/NQueens.java) | Generate all valid N-Queens arrangements | Exponential time |
+| Recursion | [GenerateSubsets.java](src/main/java/com/sid/algorithm/recursion/GenerateSubsets.java) | Generate the power set of an array | O(n * 2^n) time |
+| Graph | [DijkstraShortestPath.java](src/main/java/com/sid/algorithm/graph/DijkstraShortestPath.java) | Single-source shortest paths for non-negative edge weights | O((V + E) log V) with a heap |
+
+### Algorithm selection notes
+
+- **Two pointers:** Useful for sorted arrays, pair searches, in-place partitioning, and palindrome-style scans.
+- **Sliding window:** Useful for contiguous subarray or substring problems where a moving range can update its state incrementally.
+- **Dynamic programming:** Breaks problems into overlapping subproblems and stores results to avoid repeated work.
+- **Greedy:** Makes locally optimal choices; correctness depends on a suitable greedy-choice proof.
+- **Backtracking:** Explores candidate solutions and abandons partial candidates that cannot lead to a valid solution.
+- **Graph shortest paths:** Dijkstra requires non-negative edge weights. Use Bellman-Ford when negative edges must be supported (and detect negative cycles).
+
+Existing cryptography demonstrations remain under [security/encryption_decryption](src/main/java/com/sid/algorithm/security/encryption_decryption/).
+
+---
+
 ## Security and Cryptography
 
 **Package:** `com.sid.algorithm.security.encryption_decryption`
