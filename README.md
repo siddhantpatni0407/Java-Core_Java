@@ -199,6 +199,7 @@ This package contains standalone coding exercises covering common technical inte
 | Generate power set                                                 | [GeneratePowerSet.java](src/main/java/com/sid/interview_questions/GeneratePowerSet.java)                     |
 | Daily temperatures                                                 | [DailyTemperatures.java](src/main/java/com/sid/interview_questions/DailyTemperatures.java)                   |
 | Stable threshold split                                             | [StableThresholdSplit.java](src/main/java/com/sid/interview_questions/StableThresholdSplit.java)             |
+| Sort an array in descending order using multiple approaches | [SortArrayDescending.java](src/main/java/com/sid/interview_questions/SortArrayDescending.java) |
 | Maximum stock profit                                               | [StockMaximumProfit.java](src/main/java/com/sid/interview_questions/StockMaximumProfit.java)                 |
 | Balanced brackets                                                  | [BalancedBrackets.java](src/main/java/com/sid/interview_questions/BalancedBrackets.java)                     |
 
