@@ -1,31 +1,29 @@
 package com.sid.java_basic_concepts.string;
 
-import java.util.HashMap;
-import java.util.Map;
+import java.util.concurrent.ConcurrentHashMap;
+import java.util.concurrent.ConcurrentMap;
 
 /**
- * @author Siddhant Patni
+ * A simple application-level string canonicalization map.
+ * This is an educational simulation, not the JVM's String Pool.
  */
 public class CustomStringPool {
+    private static final ConcurrentMap<String, String> STRING_POOL = new ConcurrentHashMap<>();
 
-    // Simulating the String Pool using a HashMap
-    private static final Map<String, String> stringPool = new HashMap<>();
-
-    public static String intern(String str) {
-        if (!stringPool.containsKey(str)) {
-            stringPool.put(str, str); // Store only one instance
+    public static String intern(String value) {
+        if (value == null) {
+            throw new IllegalArgumentException("value cannot be null");
         }
-        return stringPool.get(str);
+        return STRING_POOL.computeIfAbsent(value, key -> key);
     }
 
     public static void main(String[] args) {
-        String s1 = new String("Hello");
-        String s2 = intern(s1); // Custom intern() method
-        String s3 = "Hello"; // Already in pool
+        String first = intern(new String("Hello"));
+        String second = intern(new String("Hello"));
+        String jvmPooled = "Hello";
 
-        System.out.println(s1 == s2); // false (s1 is in heap)
-        System.out.println(s2 == s3); // true (same reference from pool)
+        System.out.println("Custom pool returns canonical reference: " + (first == second));
+        System.out.println("Custom pool and JVM pool are distinct: " + (first != jvmPooled));
+        System.out.println("Content equality: " + first.equals(jvmPooled));
     }
-
-
 }
