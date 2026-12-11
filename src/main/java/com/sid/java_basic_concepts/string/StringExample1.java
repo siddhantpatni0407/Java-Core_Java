@@ -1,6 +1,8 @@
 package com.sid.java_basic_concepts.string;
 
-/** Demonstrates String literals, heap objects and String.intern(). */
+/**
+ * Demonstrates String literals, heap objects and String.intern().
+ */
 public class StringExample1 {
     public static void main(String[] args) {
         String s1 = new String("Hello");
