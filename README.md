@@ -15,6 +15,7 @@ examples, Java 21 feature demonstrations, and coding questions commonly discusse
 - [Java 8 Features](#java-8-features)
 - [Java 21 Features](#java-21-features)
 - [Interview Coding Questions](#interview-coding-questions)
+- [Database Operations and JDBC](#database-operations-and-jdbc)
 - [Security and Cryptography](#security-and-cryptography)
 - [Additional Reference Examples](#additional-reference-examples)
 - [How to Contribute](#how-to-contribute)
@@ -502,6 +503,48 @@ This package contains standalone implementations of commonly asked algorithmic p
 - **Graph shortest paths:** Dijkstra requires non-negative edge weights. Use Bellman-Ford when negative edges must be supported (and detect negative cycles).
 
 Existing cryptography demonstrations remain under [security/encryption_decryption](src/main/java/com/sid/algorithm/security/encryption_decryption/).
+
+---
+
+## Database Operations and JDBC
+
+**Package:** `com.sid.database_operations`
+
+JDBC examples for connecting to relational databases and performing common database tasks. Examples use try-with-resources
+to close JDBC resources and parameterized statements for values supplied at runtime.
+
+| Example | Concept |
+|---|---|
+| [DatabaseConnection.java](src/main/java/com/sid/database_operations/DatabaseConnection.java) | Shared MySQL connection configuration using environment variables |
+| [MySQLConnection.java](src/main/java/com/sid/database_operations/MySQLConnection.java) | Connect to MySQL and read employee rows |
+| [PostgreSQLConnection.java](src/main/java/com/sid/database_operations/PostgreSQLConnection.java) | Connect to PostgreSQL and read employee rows |
+| [JdbcCrudOperations.java](src/main/java/com/sid/database_operations/JdbcCrudOperations.java) | Insert, select, update and delete employee records |
+| [PreparedStatementExample.java](src/main/java/com/sid/database_operations/PreparedStatementExample.java) | Parameterized query and safe input binding |
+| [BatchInsertExample.java](src/main/java/com/sid/database_operations/BatchInsertExample.java) | Insert multiple rows using addBatch/executeBatch |
+| [TransactionManagementExample.java](src/main/java/com/sid/database_operations/TransactionManagementExample.java) | Commit and rollback an atomic account transfer |
+| [JdbcPaginationExample.java](src/main/java/com/sid/database_operations/JdbcPaginationExample.java) | LIMIT/OFFSET pagination |
+| [JdbcMetadataExample.java](src/main/java/com/sid/database_operations/JdbcMetadataExample.java) | Inspect database, driver and table-column metadata |
+| [CallableStatementExample.java](src/main/java/com/sid/database_operations/CallableStatementExample.java) | Invoke a stored procedure with an OUT parameter |
+
+### Database setup
+
+- Add the JDBC driver for the database you use to `pom.xml` (MySQL Connector/J or PostgreSQL JDBC Driver).
+- Create a database named `sid` and an `employee` table with `id`, `name`, `department`, and `salary` columns for employee examples.
+- The transaction example additionally requires an `account` table with `account_id` and `balance` columns.
+- The callable-statement example requires a stored procedure named `get_employee_salary` with an employee ID input and salary output. Stored-procedure syntax varies by database.
+- Set `DB_URL`, `DB_USERNAME`, and `DB_PASSWORD` for the shared MySQL connection. PostgreSQLConnection uses `PG_DB_URL`, `PG_DB_USERNAME`, and `PG_DB_PASSWORD`.
+- Never commit real database credentials. The defaults are local development placeholders.
+
+### JDBC interview concepts
+
+- **Statement vs PreparedStatement:** PreparedStatement binds values, improves repeated execution ergonomics and helps prevent SQL injection; use it for parameterized SQL.
+- **executeQuery vs executeUpdate vs execute:** Use executeQuery for queries returning a ResultSet, executeUpdate for DML/DDL update counts, and execute when the result type may vary.
+- **Transactions:** Disable auto-commit, perform related operations, commit on success and rollback on failure.
+- **Batch processing:** addBatch/executeBatch reduces round trips for groups of similar statements.
+- **Resource management:** Use try-with-resources for Connection, Statement, PreparedStatement, CallableStatement and ResultSet.
+- **Pagination:** Always use a deterministic ORDER BY; LIMIT/OFFSET syntax is database-specific.
+
+Run the standalone examples from your IDE after configuring the database and JDBC driver.
 
 ---
 
