@@ -16,6 +16,7 @@ examples, Java 21 feature demonstrations, and coding questions commonly discusse
 - [Java 17 Features](#java-17-features)
 - [Java 21 Features](#java-21-features)
 - [Interview Coding Questions](#interview-coding-questions)
+- [Interview Programs](#interview-programs)
 - [Database Operations and JDBC](#database-operations-and-jdbc)
 - [Multithreading and Concurrency](#multithreading-and-concurrency)
 - [Java Basic Concepts - Strings](#java-basic-concepts---strings)
@@ -602,6 +603,28 @@ This package contains standalone implementations of commonly asked algorithmic p
 - **Graph shortest paths:** Dijkstra requires non-negative edge weights. Use Bellman-Ford when negative edges must be supported (and detect negative cycles).
 
 Existing cryptography demonstrations remain under [security/encryption_decryption](src/main/java/com/sid/algorithm/security/encryption_decryption/).
+
+---
+
+## Interview Programs
+
+**Package:** `com.sid.interview_programs`
+
+Standalone programs for classic interview problems, with multiple solution approaches and complexity notes.
+
+| Problem | Source | Approaches |
+|---|---|---|
+| Climbing stairs (1 or 2 steps at a time) | [ClimbingStairs.java](src/main/java/com/sid/interview_programs/ClimbingStairs.java) | Backtracking to print all combinations; recursion, memoization, tabulation, and space-optimized dynamic programming to count ways |
+
+For `n = 4`, the program prints five ordered combinations: `[1, 1, 1, 1]`, `[1, 1, 2]`, `[1, 2, 1]`, `[2, 1, 1]`, and `[2, 2]`. The counting approaches use the recurrence `ways(n) = ways(n - 1) + ways(n - 2)`, with `ways(0) = ways(1) = 1`. The count methods return a `long` and validate inputs up to 91 steps to avoid numeric overflow.
+
+| Approach | Time | Auxiliary space |
+|---|---:|---:|
+| Backtracking (generate all combinations) | O(2^n) worst case, excluding output-copy costs | O(n) recursion/path |
+| Plain recursion (count) | O(2^n) | O(n) |
+| Memoization (count) | O(n) | O(n) |
+| Tabulation (count) | O(n) | O(n) |
+| Space-optimized DP (count) | O(n) | O(1) |
 
 ---
 
