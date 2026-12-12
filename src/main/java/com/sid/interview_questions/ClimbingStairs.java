@@ -1,4 +1,4 @@
-package com.sid.interview_programs;
+package com.sid.interview_questions;
 
 import java.util.ArrayList;
 import java.util.List;
