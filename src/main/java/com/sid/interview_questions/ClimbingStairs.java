@@ -2,6 +2,7 @@ package com.sid.interview_questions;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.stream.Stream;
 
 /**
  * Problem: A person can climb either 1 or 2 steps at a time.
@@ -26,6 +27,8 @@ public class ClimbingStairs {
                 + countWaysUsingTabulation(numberOfSteps));
         System.out.println("Count using optimized DP: "
                 + countWaysOptimized(numberOfSteps));
+        System.out.println("Count using Java Streams: "
+                + countWaysUsingStreams(numberOfSteps));
     }
 
     /**
@@ -149,6 +152,23 @@ public class ClimbingStairs {
         }
 
         return oneStepBack;
+    }
+
+    /**
+     * Approach 5: Java Stream API using a lazily generated Fibonacci sequence.
+     * Time: O(n), Space: O(1) auxiliary space (sequential stream).
+     *
+     * Each stream element stores the counts for the current and next step.
+     */
+    public static long countWaysUsingStreams(int numberOfSteps) {
+        validateCountInput(numberOfSteps);
+
+        return Stream.iterate(
+                        new long[]{1L, 1L},
+                        pair -> new long[]{pair[1], pair[0] + pair[1]})
+                .skip(numberOfSteps)
+                .findFirst()
+                .orElseThrow()[0];
     }
 
     private static void validateSteps(int numberOfSteps) {

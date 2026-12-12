@@ -512,6 +512,7 @@ For `n = 4`, the program prints five ordered combinations: `[1, 1, 1, 1]`, `[1, 
 | Memoization (count) | O(n) | O(n) |
 | Tabulation (count) | O(n) | O(n) |
 | Space-optimized DP (count) | O(n) | O(1) |
+| Java Streams (count) | O(n) | O(1) auxiliary space (sequential stream) |
 
 ### Java 8 Streams and Collections
 
