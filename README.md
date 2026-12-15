@@ -457,6 +457,7 @@ This package contains standalone coding exercises covering common technical inte
 |------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
 | First non-repeating character                  | [FirstNonRepeatingCharacter.java](src/main/java/com/sid/interview_questions/FirstNonRepeatingCharacter.java)                                 |
 | Longest substring without repeating characters | [LongestSubstringWithoutRepeatingCharacters.java](src/main/java/com/sid/interview_questions/LongestSubstringWithoutRepeatingCharacters.java) |
+| Longest substring length and all longest substrings (sliding window) | [LongestSubstring.java](src/main/java/com/sid/interview_questions/LongestSubstring.java) |
 | Character and word occurrences                 | [CharacterAndWordOccurrences.java](src/main/java/com/sid/interview_questions/CharacterAndWordOccurrences.java)                               |
 | Repeated characters                            | [FindRepeatedCharacters.java](src/main/java/com/sid/interview_questions/FindRepeatedCharacters.java)                                         |
 | Sort characters by frequency                   | [SortCharactersByFrequency.java](src/main/java/com/sid/interview_questions/SortCharactersByFrequency.java)                                   |
