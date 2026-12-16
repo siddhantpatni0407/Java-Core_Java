@@ -12,10 +12,12 @@ import java.util.Scanner;
  * substring that contains exactly K distinct characters.
  * Print -1 if no such substring exists.
  *
- * Sample:
- * K = 3
- * String = aabacbebebe
- * Output = 7
+ * Sample Input:
+ * 3
+ * aabacbebebe
+ *
+ * Sample Output:
+ * 7
  *
  * Approach: Sliding window with a HashMap of character frequencies.
  *
