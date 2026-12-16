@@ -18,9 +18,9 @@ import java.util.Scanner;
  *
  * Sample Test Case 2 (duplicate characters)
  * Input:
- * aabdec
- * aabc
- * Output: aabdec
+ * AAABBC
+ * AABC
+ * Output: AABBC
  *
  * Sample Test Case 3 (no valid window)
  * Input:
