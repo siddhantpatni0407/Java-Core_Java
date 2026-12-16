@@ -578,6 +578,8 @@ This package contains algorithmic challenges and problem-solving exercises inspi
 | [SherlockAndAnagrams.java](src/main/java/com/sid/hackerrank/SherlockAndAnagrams.java) | Count pairs of anagrammatic substrings |
 | [ValidAnagramCheck.java](src/main/java/com/sid/hackerrank/ValidAnagramCheck.java) | Check whether two lowercase strings contain the same characters with identical frequencies |
 | [MinimumWindowSubstring.java](src/main/java/com/sid/hackerrank/MinimumWindowSubstring.java) | Find the shortest case-sensitive substring containing all characters of the target, including duplicates |
+| [LongestSubstringWithKDistinctCharacters.java](src/main/java/com/sid/hackerrank/LongestSubstringWithKDistinctCharacters.java) | Find the length of the longest substring containing exactly K distinct characters using a sliding window |
+| [SecondHighestNumber.java](src/main/java/com/sid/hackerrank/SecondHighestNumber.java) | Find the second-highest distinct integer for each test case; reads array values across multiple input lines |
 | [MinimumSwaps2.java](src/main/java/com/sid/hackerrank/MinimumSwaps2.java) | Find minimum swaps to sort a permutation |
 | [ArrayManipulation.java](src/main/java/com/sid/hackerrank/ArrayManipulation.java) | Apply range updates using a difference array and prefix sums |
 | [FrequencyQueries.java](src/main/java/com/sid/hackerrank/FrequencyQueries.java) | Support insert, delete and frequency-existence queries efficiently |
