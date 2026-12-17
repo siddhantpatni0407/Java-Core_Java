@@ -544,6 +544,14 @@ For `n = 4`, the program prints five ordered combinations: `[1, 1, 1, 1]`, `[1, 
 | Generate Cartesian product of two lists | [CartesianProduct.java](src/main/java/com/sid/interview_questions/CartesianProduct.java) |
 | Calculate cumulative sum of an array | [CumulativeSum.java](src/main/java/com/sid/interview_questions/CumulativeSum.java) |
 
+### Cache Design
+
+| Problem | Source | Approach | Complexity |
+|---|---|---|---|
+| Implement an LFU (Least Frequently Used) cache | [LFUCache.java](src/main/java/com/sid/interview_questions/LFUCache.java) | HashMap for values and frequencies, plus frequency buckets backed by LinkedHashSet | O(1) average for get() and put() |
+
+The implementation evicts the least frequently used key. When multiple keys share the minimum frequency, it evicts the least recently used key among them (LRU tie-breaking). A new key starts at frequency 1; both get() and updating an existing key with put() increase its frequency. A cache with zero capacity stores no entries.
+
 ### Data Structures and Object-Oriented Exercises
 
 | Problem                           | Source                                                                                                             |
