@@ -544,6 +544,14 @@ For `n = 4`, the program prints five ordered combinations: `[1, 1, 1, 1]`, `[1, 
 | Generate Cartesian product of two lists | [CartesianProduct.java](src/main/java/com/sid/interview_questions/CartesianProduct.java) |
 | Calculate cumulative sum of an array | [CumulativeSum.java](src/main/java/com/sid/interview_questions/CumulativeSum.java) |
 
+### String Manipulation
+
+| Problem | Source | Approaches | Complexity |
+|---|---|---|---|
+| Reverse each word without changing word order | [ReverseEachWord.java](src/main/java/com/sid/interview_questions/ReverseEachWord.java) | StringBuilder, two pointers, Java 8 Streams, character-array scan, stack, recursion | O(n) for the first five approaches; recursion can take O(n²) due to string copying |
+
+The program includes the problem definition, sample input/output, runnable `main()` method, and all six approaches in one class. The character-array approach preserves all whitespace characters; the other token-based approaches preserve repeated, leading, and trailing literal spaces.
+
 ### Cache Design
 
 | Problem | Source | Approach | Complexity |
