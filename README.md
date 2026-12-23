@@ -38,6 +38,7 @@ The codebase currently includes:
   Date/Time API.
 - Java 21 feature examples, including virtual threads, sequenced collections, record patterns, and pattern-matching
   switch.
+- Multithreading examples covering synchronization, locks, coordination utilities, executors, futures, fork/join, and virtual threads.
 - Interview-style algorithmic problems involving arrays, strings, streams, collections, searching, sorting, and problem
   solving.
 - Cryptography and hashing demonstrations.
@@ -56,6 +57,7 @@ Java-Core_Java/
         │   │   ├── basic_programs/
         │   │   ├── collection_framework/
         │   │   ├── interview_questions/
+        │   │   ├── multithreading/
         │   │   ├── java8/features/
         │   │   └── java21/features/
         │   └── org/references/java8/
@@ -687,82 +689,135 @@ Run the standalone examples from your IDE after configuring the database and JDB
 
 ## Multithreading and Concurrency
 
-**Package:** `com.sid.multithreading`
+**Package:** `com.sid.multithreading`  
+**Java baseline:** Java 21
 
-A progressive collection of standalone Java examples, from thread fundamentals to advanced concurrency utilities.
-Examples target Java 21 and use short, runnable demonstrations. Thread scheduling is nondeterministic, so output order
-may vary unless an explicit coordination mechanism establishes an order.
+A progressive learning path from thread fundamentals through shared-state safety, locks, coordination, executors, futures, concurrent collections, fork/join, and virtual threads. Each class is a standalone runnable example.
 
-### Fundamentals and thread coordination
+### Package structure
 
-| Example | Concept |
-|---|---|
-| [ThreadCreationExample.java](src/main/java/com/sid/multithreading/ThreadCreationExample.java) | Create a thread by extending Thread |
-| [RunnableExample.java](src/main/java/com/sid/multithreading/RunnableExample.java) | Separate task logic from thread execution |
-| [ThreadLifecycleExample.java](src/main/java/com/sid/multithreading/ThreadLifecycleExample.java) | Thread states and lifecycle |
-| [InterruptionExample.java](src/main/java/com/sid/multithreading/InterruptionExample.java) | Cooperative cancellation and interrupt handling |
-| [DaemonThreadExample.java](src/main/java/com/sid/multithreading/DaemonThreadExample.java) | Daemon vs. user threads |
-| [WaitSleepMethodDemo.java](src/main/java/com/sid/multithreading/WaitSleepMethodDemo.java) | Difference between wait and sleep |
-| [PrintEvenOddNumberUsingThread.java](src/main/java/com/sid/multithreading/PrintEvenOddNumberUsingThread.java) | Coordinate two threads using wait/notifyAll |
-| [UncaughtExceptionHandlerExample.java](src/main/java/com/sid/multithreading/UncaughtExceptionHandlerExample.java) | Handle uncaught worker-thread exceptions |
+```text
+com.sid.multithreading
+├── basics/                 Thread creation, lifecycle, interruption and monitor methods
+├── synchronization/        synchronized, volatile, atomics, ThreadLocal and ordering
+├── locks/                  Lock, Condition, read/write locks, StampedLock and deadlock
+├── coordination/           BlockingQueue, latch, barrier, phaser and semaphore
+├── executors/              ExecutorService, scheduling, bounded queues and rejection
+├── futures/                Callable, Future and CompletableFuture composition
+├── concurrentcollections/  Concurrent collections and atomic map operations
+├── forkjoin/               RecursiveTask and work-stealing
+└── virtualthreads/          Java 21 virtual-thread APIs
+```
 
-### Synchronization and thread safety
+### 1. Thread fundamentals
 
-| Example | Concept |
-|---|---|
-| [SynchronizedCounterExample.java](src/main/java/com/sid/multithreading/SynchronizedCounterExample.java) | Intrinsic locks and synchronized methods |
-| [VolatileFlagExample.java](src/main/java/com/sid/multithreading/VolatileFlagExample.java) | Visibility guarantees and volatile limitations |
-| [AtomicCounterExample.java](src/main/java/com/sid/multithreading/AtomicCounterExample.java) | Atomic variables and lock-free increments |
-| [ReentrantLockExample.java](src/main/java/com/sid/multithreading/ReentrantLockExample.java) | Explicit locking and unlock in finally |
-| [ReadWriteLockExample.java](src/main/java/com/sid/multithreading/ReadWriteLockExample.java) | Concurrent reads and exclusive writes |
-| [StampedLockExample.java](src/main/java/com/sid/multithreading/StampedLockExample.java) | Optimistic reads and stamp validation |
-| [ThreadLocalExample.java](src/main/java/com/sid/multithreading/ThreadLocalExample.java) | Per-thread context and cleanup |
-| [DeadlockPreventionExample.java](src/main/java/com/sid/multithreading/DeadlockPreventionExample.java) | Consistent lock ordering to prevent deadlock |
-| [ConcurrentMapExample.java](src/main/java/com/sid/multithreading/ConcurrentMapExample.java) | Atomic map updates using ConcurrentHashMap |
-
-### Executors and asynchronous programming
+Start here to understand how work is represented, started, observed and stopped. Calling `start()` schedules a new thread; calling `run()` directly is an ordinary method call.
 
 | Example | Concept |
 |---|---|
-| [ThreadPoolExample.java](src/main/java/com/sid/multithreading/ThreadPoolExample.java) | Fixed-size ExecutorService |
-| [ThreadPoolExecutorExample.java](src/main/java/com/sid/multithreading/ThreadPoolExecutorExample.java) | Fixed, cached, single and scheduled executor types |
-| [CallableFutureExample.java](src/main/java/com/sid/multithreading/CallableFutureExample.java) | Callable return values and Future |
-| [ScheduledExecutorExample.java](src/main/java/com/sid/multithreading/ScheduledExecutorExample.java) | Delayed and periodic task scheduling |
-| [CompletableFutureExample.java](src/main/java/com/sid/multithreading/CompletableFutureExample.java) | Async pipelines and exception recovery |
-| [CompletableFutureCombineExample.java](src/main/java/com/sid/multithreading/CompletableFutureCombineExample.java) | Combine independent async tasks |
-| [ForkJoinPoolExample.java](src/main/java/com/sid/multithreading/ForkJoinPoolExample.java) | RecursiveTask and work-stealing |
+| [ThreadCreationExample.java](src/main/java/com/sid/multithreading/basics/ThreadCreationExample.java) | Creating a thread by extending `Thread` |
+| [RunnableExample.java](src/main/java/com/sid/multithreading/basics/RunnableExample.java) | Separating task logic from the thread |
+| [ThreadLifecycleExample.java](src/main/java/com/sid/multithreading/basics/ThreadLifecycleExample.java) | Thread states: NEW, RUNNABLE, BLOCKED, WAITING, TIMED_WAITING and TERMINATED |
+| [DaemonThreadExample.java](src/main/java/com/sid/multithreading/basics/DaemonThreadExample.java) | Daemon and user threads |
+| [InterruptionExample.java](src/main/java/com/sid/multithreading/basics/InterruptionExample.java) | Cooperative cancellation and interrupt status |
+| [UncaughtExceptionHandlerExample.java](src/main/java/com/sid/multithreading/basics/UncaughtExceptionHandlerExample.java) | Handling exceptions escaping a thread |
+| [WaitSleepMethodDemo.java](src/main/java/com/sid/multithreading/basics/WaitSleepMethodDemo.java) | Difference between `Object.wait()` and `Thread.sleep()` |
 
-### Concurrent coordination utilities
-
-| Example | Concept |
-|---|---|
-| [BlockingQueueProducerConsumerExample.java](src/main/java/com/sid/multithreading/BlockingQueueProducerConsumerExample.java) | Bounded producer-consumer pattern |
-| [CountDownLatchExample.java](src/main/java/com/sid/multithreading/CountDownLatchExample.java) | Wait for one-time completion of multiple tasks |
-| [CyclicBarrierExample.java](src/main/java/com/sid/multithreading/CyclicBarrierExample.java) | Synchronize participants at a reusable barrier |
-| [PhaserExample.java](src/main/java/com/sid/multithreading/PhaserExample.java) | Coordinate multiple phases and dynamic parties |
-| [SemaphoreExample.java](src/main/java/com/sid/multithreading/SemaphoreExample.java) | Limit concurrent access with permits |
-
-### Java 21 concurrency
+### 2. Shared state, visibility and synchronization
 
 | Example | Concept |
 |---|---|
-| [VirtualThreadsExample.java](src/main/java/com/sid/multithreading/VirtualThreadsExample.java) | Create lightweight virtual threads |
+| [SynchronizedCounterExample.java](src/main/java/com/sid/multithreading/synchronization/SynchronizedCounterExample.java) | Intrinsic monitor with synchronized methods |
+| [SynchronizedBlockExample.java](src/main/java/com/sid/multithreading/synchronization/SynchronizedBlockExample.java) | Synchronizing only a critical section |
+| [VolatileFlagExample.java](src/main/java/com/sid/multithreading/synchronization/VolatileFlagExample.java) | Visibility guarantees; volatile does not make compound operations atomic |
+| [AtomicCounterExample.java](src/main/java/com/sid/multithreading/synchronization/AtomicCounterExample.java) | Atomic variables and compare-and-set operations |
+| [ThreadLocalExample.java](src/main/java/com/sid/multithreading/synchronization/ThreadLocalExample.java) | Per-thread state and cleanup |
+| [PrintEvenOddNumberUsingThread.java](src/main/java/com/sid/multithreading/synchronization/PrintEvenOddNumberUsingThread.java) | Ordered output using `wait()` and `notifyAll()` |
 
-### Interview concepts to understand
+### 3. Explicit locks and deadlock
 
-- **Concurrency vs. parallelism:** Concurrency is managing multiple tasks in overlapping time; parallelism executes tasks simultaneously on multiple processing resources.
-- **Race condition:** Multiple threads access shared state and at least one modifies it without adequate coordination.
-- **Visibility vs. atomicity:** volatile provides visibility/order guarantees for a variable; it does not make compound operations such as `count++` atomic.
-- **Intrinsic monitor vs. Lock:** synchronized uses an object's monitor; Lock APIs provide capabilities such as timed and interruptible acquisition.
-- **wait/notify:** Must be called while owning the same object's monitor. Always wait in a condition-checking loop to handle spurious wakeups.
-- **ExecutorService:** Prefer task submission to manually creating unbounded numbers of platform threads. Choose pool size and queue/rejection policy for the workload.
-- **CompletableFuture:** Compose asynchronous stages; use an explicit executor when execution placement and resource isolation matter.
-- **BlockingQueue:** Useful for producer-consumer pipelines because it provides thread-safe handoff and backpressure through bounded capacity.
-- **Virtual threads:** Useful for high-concurrency blocking I/O workloads; they do not make CPU-bound work faster and should not be pooled like platform threads.
-- **Deadlocks:** Avoid circular lock dependencies, keep critical sections small, and acquire multiple locks in a consistent order.
+| Example | Concept |
+|---|---|
+| [ReentrantLockExample.java](src/main/java/com/sid/multithreading/locks/ReentrantLockExample.java) | Explicit locking and unlock in `finally` |
+| [ConditionLockExample.java](src/main/java/com/sid/multithreading/locks/ConditionLockExample.java) | Condition-based waiting and signaling |
+| [ReadWriteLockExample.java](src/main/java/com/sid/multithreading/locks/ReadWriteLockExample.java) | Concurrent readers and exclusive writers |
+| [StampedLockExample.java](src/main/java/com/sid/multithreading/locks/StampedLockExample.java) | Optimistic reads and stamp validation |
+| [DeadlockPreventionExample.java](src/main/java/com/sid/multithreading/locks/DeadlockPreventionExample.java) | Consistent lock acquisition order |
 
-Run each class independently from your IDE. These are educational examples; use bounded executors, explicit cancellation, observability,
-and workload-specific sizing in production systems.
+### 4. Thread coordination and producer-consumer
+
+| Example | Concept |
+|---|---|
+| [BlockingQueueProducerConsumerExample.java](src/main/java/com/sid/multithreading/coordination/BlockingQueueProducerConsumerExample.java) | Bounded producer-consumer pipeline and poison-pill shutdown |
+| [CountDownLatchExample.java](src/main/java/com/sid/multithreading/coordination/CountDownLatchExample.java) | Waiting for one-time completion of multiple workers |
+| [CyclicBarrierExample.java](src/main/java/com/sid/multithreading/coordination/CyclicBarrierExample.java) | Reusable synchronization point for a fixed number of parties |
+| [PhaserExample.java](src/main/java/com/sid/multithreading/coordination/PhaserExample.java) | Multi-phase coordination with dynamic registration |
+| [SemaphoreExample.java](src/main/java/com/sid/multithreading/coordination/SemaphoreExample.java) | Limiting concurrent access with permits |
+
+### 5. Executors and thread pools
+
+Prefer task submission to creating a new platform thread for every unit of work. Pool sizing, queue capacity and rejection policy determine how an executor behaves under load.
+
+| Example | Concept |
+|---|---|
+| [ThreadPoolExample.java](src/main/java/com/sid/multithreading/executors/ThreadPoolExample.java) | Fixed-size thread pool |
+| [ThreadPoolExecutorExample.java](src/main/java/com/sid/multithreading/executors/ThreadPoolExecutorExample.java) | Fixed, cached, single-thread and scheduled executors; Runnable and Callable submission |
+| [ScheduledExecutorExample.java](src/main/java/com/sid/multithreading/executors/ScheduledExecutorExample.java) | Delayed and periodic task execution |
+| [ThreadPoolRejectionPolicyExample.java](src/main/java/com/sid/multithreading/executors/ThreadPoolRejectionPolicyExample.java) | Bounded work queue and CallerRunsPolicy backpressure |
+
+### 6. Future and asynchronous composition
+
+| Example | Concept |
+|---|---|
+| [CallableFutureExample.java](src/main/java/com/sid/multithreading/futures/CallableFutureExample.java) | Return values from Callable and retrieve them with Future |
+| [FutureCancellationAndTimeoutExample.java](src/main/java/com/sid/multithreading/futures/FutureCancellationAndTimeoutExample.java) | Timed result retrieval and cooperative cancellation |
+| [CompletableFutureExample.java](src/main/java/com/sid/multithreading/futures/CompletableFutureExample.java) | Asynchronous stages and exception recovery |
+| [CompletableFutureCombineExample.java](src/main/java/com/sid/multithreading/futures/CompletableFutureCombineExample.java) | Combine independent tasks with thenCombine and allOf |
+| [CompletableFutureCompositionExample.java](src/main/java/com/sid/multithreading/futures/CompletableFutureCompositionExample.java) | Dependent stages with thenCompose and independent result combination |
+
+### 7. Concurrent collections
+
+| Example | Concept |
+|---|---|
+| [ConcurrentMapExample.java](src/main/java/com/sid/multithreading/concurrentcollections/ConcurrentMapExample.java) | Thread-safe map updates with ConcurrentHashMap.merge |
+
+### 8. Fork/Join framework
+
+| Example | Concept |
+|---|---|
+| [ForkJoinPoolExample.java](src/main/java/com/sid/multithreading/forkjoin/ForkJoinPoolExample.java) | Divide-and-conquer tasks, RecursiveTask and work-stealing |
+
+### 9. Java 21 virtual threads
+
+| Example | Concept |
+|---|---|
+| [VirtualThreadsExample.java](src/main/java/com/sid/multithreading/virtualthreads/VirtualThreadsExample.java) | Creating and joining virtual threads |
+| [VirtualThreadPerTaskExecutorExample.java](src/main/java/com/sid/multithreading/virtualthreads/VirtualThreadPerTaskExecutorExample.java) | Virtual-thread-per-task executor |
+
+### Key concepts to revise
+
+- **Concurrency vs. parallelism:** overlapping progress vs. simultaneous execution.
+- **Race condition and critical section:** shared mutable state needs a synchronization strategy.
+- **Java Memory Model and happens-before:** visibility and ordering guarantees from synchronization, volatile access, thread start/join, and concurrency utilities.
+- **Atomicity vs. visibility:** volatile provides visibility/order guarantees but does not make `count++` atomic.
+- **Intrinsic monitor vs. Lock:** `synchronized` uses an object's monitor; Lock APIs add timed, interruptible and condition-based coordination.
+- **wait/notify:** call while owning the same monitor and always check the condition in a loop.
+- **Executor lifecycle:** stop submissions with `shutdown()`, wait with `awaitTermination()`, and use `shutdownNow()` for interruption-based cancellation.
+- **Backpressure:** bounded queues and explicit rejection policies keep overload visible and controlled.
+- **Future vs. CompletableFuture:** Future represents a result to retrieve; CompletableFuture supports composable asynchronous stages.
+- **Concurrent collections:** use atomic collection operations instead of unsafe read-modify-write sequences.
+- **Fork/Join:** split CPU work into smaller tasks for divide-and-conquer workloads.
+- **Virtual threads:** useful for high-concurrency blocking workloads; they do not accelerate CPU-bound computation and generally should not be pooled.
+
+### Run an example
+
+Run any class's `main()` method from the IDE, or compile with the repository's Java 21 Maven configuration:
+
+```bash
+mvn clean compile
+```
+
+Thread scheduling is nondeterministic. Output order can vary unless the example uses `join`, a lock, a barrier, a latch, a queue or another explicit coordination mechanism. These examples are educational; production systems also need workload-specific pool sizing, timeouts, cancellation, error handling and observability.
 
 ---
 
