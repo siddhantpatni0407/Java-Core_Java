@@ -16,6 +16,7 @@ examples, Java 21 feature demonstrations, and coding questions commonly discusse
 - [Java 17 Features](#java-17-features)
 - [Java 21 Features](#java-21-features)
 - [Interview Coding Questions](#interview-coding-questions)
+- [LeetCode Problems](#leetcode-problems)
 - [Database Operations and JDBC](#database-operations-and-jdbc)
 - [Multithreading and Concurrency](#multithreading-and-concurrency)
 - [Java Basic Concepts - Strings](#java-basic-concepts---strings)
@@ -642,6 +643,67 @@ This package contains standalone implementations of commonly asked algorithmic p
 - **Graph shortest paths:** Dijkstra requires non-negative edge weights. Use Bellman-Ford when negative edges must be supported (and detect negative cycles).
 
 Existing cryptography demonstrations remain under [security/encryption_decryption](src/main/java/com/sid/algorithm/security/encryption_decryption/).
+
+---
+
+## LeetCode Problems
+
+**Base package:** `com.sid.leetcode`
+
+Solutions are grouped by the difficulty used on LeetCode. Class names follow the repository convention:
+`ProblemName_LeetCodeNumber.java`. The tables below cover LeetCode problems **1 through 25**. Existing solutions are linked at their current paths; newly added solutions use the same package and naming convention.
+
+### Easy
+
+| LeetCode # | Problem | Source |
+|---:|---|---|
+| 1 | Two Sum | [TwoSum_1.java](src/main/java/com/sid/leetcode/easy/TwoSum_1.java) |
+| 9 | Palindrome Number | [PalindromeNumber_9.java](src/main/java/com/sid/leetcode/easy/PalindromeNumber_9.java) |
+| 13 | Roman to Integer | [RomanToInteger_13.java](src/main/java/com/sid/leetcode/easy/RomanToInteger_13.java) |
+| 14 | Longest Common Prefix | [LongestCommonPrefix_14.java](src/main/java/com/sid/leetcode/easy/LongestCommonPrefix_14.java) |
+| 20 | Valid Parentheses | [ValidParentheses_20.java](src/main/java/com/sid/leetcode/easy/ValidParentheses_20.java) |
+| 21 | Merge Two Sorted Lists | [MergeTwoSortedLists_21.java](src/main/java/com/sid/leetcode/easy/MergeTwoSortedLists_21.java) |
+
+### Medium
+
+| LeetCode # | Problem | Source |
+|---:|---|---|
+| 2 | Add Two Numbers | [AddTwoNumbers_2.java](src/main/java/com/sid/leetcode/medium/AddTwoNumbers_2.java) |
+| 3 | Longest Substring Without Repeating Characters | [LongestSubstringWithoutRepeatingCharacters_3.java](src/main/java/com/sid/leetcode/medium/LongestSubstringWithoutRepeatingCharacters_3.java) |
+| 5 | Longest Palindromic Substring | [LongestPalindromicSubstring_5.java](src/main/java/com/sid/leetcode/medium/LongestPalindromicSubstring_5.java) |
+| 6 | Zigzag Conversion | [ZigzagConversion_6.java](src/main/java/com/sid/leetcode/medium/ZigzagConversion_6.java) |
+| 7 | Reverse Integer | [ReverseInteger_7.java](src/main/java/com/sid/leetcode/medium/ReverseInteger_7.java) |
+| 8 | String to Integer (atoi) | [StringToInteger_8.java](src/main/java/com/sid/leetcode/medium/StringToInteger_8.java) |
+| 11 | Container With Most Water | [ContainerWithMostWater_11.java](src/main/java/com/sid/leetcode/medium/ContainerWithMostWater_11.java) |
+| 12 | Integer to Roman | [IntegerToRoman_12.java](src/main/java/com/sid/leetcode/medium/IntegerToRoman_12.java) |
+| 15 | 3Sum | [ThreeSum_15.java](src/main/java/com/sid/leetcode/medium/ThreeSum_15.java) |
+| 16 | 3Sum Closest | [ThreeSumClosest_16.java](src/main/java/com/sid/leetcode/medium/ThreeSumClosest_16.java) |
+| 17 | Letter Combinations of a Phone Number | [LetterCombinationsOfPhoneNumber_17.java](src/main/java/com/sid/leetcode/medium/LetterCombinationsOfPhoneNumber_17.java) |
+| 18 | 4Sum | [FourSum_18.java](src/main/java/com/sid/leetcode/medium/FourSum_18.java) |
+| 19 | Remove Nth Node From End of List | [RemoveNthNodeFromEndOfList_19.java](src/main/java/com/sid/leetcode/medium/RemoveNthNodeFromEndOfList_19.java) |
+| 22 | Generate Parentheses | [GenerateParentheses_22.java](src/main/java/com/sid/leetcode/medium/GenerateParentheses_22.java) |
+| 24 | Swap Nodes in Pairs | [SwapNodesInPairs_24.java](src/main/java/com/sid/leetcode/medium/SwapNodesInPairs_24.java) |
+
+### Hard
+
+| LeetCode # | Problem | Source |
+|---:|---|---|
+| 4 | Median of Two Sorted Arrays | [MedianOfTwoSortedArrays_4.java](src/main/java/com/sid/leetcode/hard/MedianOfTwoSortedArrays_4.java) |
+| 10 | Regular Expression Matching | [RegularExpressionMatching_10.java](src/main/java/com/sid/leetcode/hard/RegularExpressionMatching_10.java) |
+| 23 | Merge k Sorted Lists | [MergeKSortedLists_23.java](src/main/java/com/sid/leetcode/hard/MergeKSortedLists_23.java) |
+| 25 | Reverse Nodes in k-Group | [ReverseNodesInKGroup_25.java](src/main/java/com/sid/leetcode/hard/ReverseNodesInKGroup_25.java) |
+
+### Additional LeetCode solutions
+
+These existing solutions are outside the 1–25 sequence and are retained in their current locations.
+
+| Problem | Source |
+|---|---|
+| FizzBuzz (412) | [FizzBuzz_412.java](src/main/java/com/sid/leetcode/easy/FizzBuzz_412.java) |
+| Single Number (136) | [SingleNumber_136.java](src/main/java/com/sid/leetcode/easy/SingleNumber_136.java) |
+| Sliding Window Maximum (239) | [SlidingWindowMaximum_239.java](src/main/java/com/sid/leetcode/hard/SlidingWindowMaximum_239.java) |
+
+Each solution includes a short explanation, relevant edge-case handling, and time/space complexity notes. Run an individual class from the IDE and test its public solution method with the LeetCode sample cases.
 
 ---
 
