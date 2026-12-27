@@ -8,6 +8,7 @@ examples, Java 21 feature demonstrations, and coding questions commonly discusse
 - [Overview](#overview)
 - [Technology Stack](#technology-stack)
 - [Repository Structure](#repository-structure)
+- [Codebase Mind Map](#codebase-mind-map)
 - [Getting Started](#getting-started)
 - [Core Java Programs](#core-java-programs)
 - [Collections Framework](#collections-framework)
@@ -50,6 +51,7 @@ The codebase currently includes:
 Java-Core_Java/
 ├── pom.xml
 ├── README.md
+├── CODEBASE_MINDMAP.md
 └── src/
     └── main/
         ├── java/
@@ -66,6 +68,14 @@ Java-Core_Java/
 ```
 
 The tree above highlights the main learning areas; it is not an exhaustive listing of every source file.
+
+## Codebase Mind Map
+
+A repository-wide visual index of all **972 Java classes across 118 packages**, organized by their actual source folders.
+
+See [CODEBASE_MINDMAP.md](CODEBASE_MINDMAP.md) for the full Mermaid mind map and package index.
+
+---
 
 ## Getting Started
 
