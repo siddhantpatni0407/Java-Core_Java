@@ -661,7 +661,7 @@ Existing cryptography demonstrations remain under [security/encryption_decryptio
 **Base package:** `com.sid.leetcode`
 
 Solutions are grouped by the difficulty used on LeetCode. Class names follow the repository convention:
-`ProblemName_LeetCodeNumber.java`. The tables below cover LeetCode problems **1 through 50**. Existing solutions are linked at their current paths; newly added solutions use the same package and naming convention.
+`ProblemName_LeetCodeNumber.java`. The tables below cover LeetCode problems **1 through 100**. Existing solutions are linked at their current paths; newly added solutions use the same package and naming convention.
 
 ### Easy
 
@@ -677,6 +677,15 @@ Solutions are grouped by the difficulty used on LeetCode. Class names follow the
 | 27 | Remove Element | [RemoveElement_27.java](src/main/java/com/sid/leetcode/easy/RemoveElement_27.java) |
 | 28 | Find the Index of the First Occurrence in a String | [FindIndexOfFirstOccurrenceInString_28.java](src/main/java/com/sid/leetcode/easy/FindIndexOfFirstOccurrenceInString_28.java) |
 | 35 | Search Insert Position | [SearchInsertPosition_35.java](src/main/java/com/sid/leetcode/easy/SearchInsertPosition_35.java) |
+| 58 | Length of Last Word | [LengthOfLastWord_58.java](src/main/java/com/sid/leetcode/easy/LengthOfLastWord_58.java) |
+| 66 | Plus One | [PlusOne_66.java](src/main/java/com/sid/leetcode/easy/PlusOne_66.java) |
+| 67 | Add Binary | [AddBinary_67.java](src/main/java/com/sid/leetcode/easy/AddBinary_67.java) |
+| 69 | Sqrt(x) | [SqrtX_69.java](src/main/java/com/sid/leetcode/easy/SqrtX_69.java) |
+| 70 | Climbing Stairs | [ClimbingStairs_70.java](src/main/java/com/sid/leetcode/easy/ClimbingStairs_70.java) |
+| 83 | Remove Duplicates from Sorted List | [RemoveDuplicatesFromSortedList_83.java](src/main/java/com/sid/leetcode/easy/RemoveDuplicatesFromSortedList_83.java) |
+| 88 | Merge Sorted Array | [MergeSortedArray_88.java](src/main/java/com/sid/leetcode/easy/MergeSortedArray_88.java) |
+| 94 | Binary Tree Inorder Traversal | [BinaryTreeInorderTraversal_94.java](src/main/java/com/sid/leetcode/easy/BinaryTreeInorderTraversal_94.java) |
+| 100 | Same Tree | [SameTree_100.java](src/main/java/com/sid/leetcode/easy/SameTree_100.java) |
 
 ### Medium
 
@@ -712,6 +721,36 @@ Solutions are grouped by the difficulty used on LeetCode. Class names follow the
 | 48 | Rotate Image | [RotateImage_48.java](src/main/java/com/sid/leetcode/medium/RotateImage_48.java) |
 | 49 | Group Anagrams | [GroupAnagrams_49.java](src/main/java/com/sid/leetcode/medium/GroupAnagrams_49.java) |
 | 50 | Pow(x, n) | [PowXN_50.java](src/main/java/com/sid/leetcode/medium/PowXN_50.java) |
+| 53 | Maximum Subarray | [MaximumSubarray_53.java](src/main/java/com/sid/leetcode/medium/MaximumSubarray_53.java) |
+| 54 | Spiral Matrix | [SpiralMatrix_54.java](src/main/java/com/sid/leetcode/medium/SpiralMatrix_54.java) |
+| 55 | Jump Game | [JumpGame_55.java](src/main/java/com/sid/leetcode/medium/JumpGame_55.java) |
+| 56 | Merge Intervals | [MergeIntervals_56.java](src/main/java/com/sid/leetcode/medium/MergeIntervals_56.java) |
+| 57 | Insert Interval | [InsertInterval_57.java](src/main/java/com/sid/leetcode/medium/InsertInterval_57.java) |
+| 59 | Spiral Matrix II | [SpiralMatrixII_59.java](src/main/java/com/sid/leetcode/medium/SpiralMatrixII_59.java) |
+| 61 | Rotate List | [RotateList_61.java](src/main/java/com/sid/leetcode/medium/RotateList_61.java) |
+| 62 | Unique Paths | [UniquePaths_62.java](src/main/java/com/sid/leetcode/medium/UniquePaths_62.java) |
+| 63 | Unique Paths II | [UniquePathsII_63.java](src/main/java/com/sid/leetcode/medium/UniquePathsII_63.java) |
+| 64 | Minimum Path Sum | [MinimumPathSum_64.java](src/main/java/com/sid/leetcode/medium/MinimumPathSum_64.java) |
+| 71 | Simplify Path | [SimplifyPath_71.java](src/main/java/com/sid/leetcode/medium/SimplifyPath_71.java) |
+| 73 | Set Matrix Zeroes | [SetMatrixZeroes_73.java](src/main/java/com/sid/leetcode/medium/SetMatrixZeroes_73.java) |
+| 74 | Search a 2D Matrix | [SearchA2DMatrix_74.java](src/main/java/com/sid/leetcode/medium/SearchA2DMatrix_74.java) |
+| 75 | Sort Colors | [SortColors_75.java](src/main/java/com/sid/leetcode/medium/SortColors_75.java) |
+| 77 | Combinations | [Combinations_77.java](src/main/java/com/sid/leetcode/medium/Combinations_77.java) |
+| 78 | Subsets | [Subsets_78.java](src/main/java/com/sid/leetcode/medium/Subsets_78.java) |
+| 79 | Word Search | [WordSearch_79.java](src/main/java/com/sid/leetcode/medium/WordSearch_79.java) |
+| 80 | Remove Duplicates from Sorted Array II | [RemoveDuplicatesFromSortedArrayII_80.java](src/main/java/com/sid/leetcode/medium/RemoveDuplicatesFromSortedArrayII_80.java) |
+| 81 | Search in Rotated Sorted Array II | [SearchInRotatedSortedArrayII_81.java](src/main/java/com/sid/leetcode/medium/SearchInRotatedSortedArrayII_81.java) |
+| 82 | Remove Duplicates from Sorted List II | [RemoveDuplicatesFromSortedListII_82.java](src/main/java/com/sid/leetcode/medium/RemoveDuplicatesFromSortedListII_82.java) |
+| 86 | Partition List | [PartitionList_86.java](src/main/java/com/sid/leetcode/medium/PartitionList_86.java) |
+| 89 | Gray Code | [GrayCode_89.java](src/main/java/com/sid/leetcode/medium/GrayCode_89.java) |
+| 90 | Subsets II | [SubsetsII_90.java](src/main/java/com/sid/leetcode/medium/SubsetsII_90.java) |
+| 91 | Decode Ways | [DecodeWays_91.java](src/main/java/com/sid/leetcode/medium/DecodeWays_91.java) |
+| 92 | Reverse Linked List II | [ReverseLinkedListII_92.java](src/main/java/com/sid/leetcode/medium/ReverseLinkedListII_92.java) |
+| 93 | Restore IP Addresses | [RestoreIPAddresses_93.java](src/main/java/com/sid/leetcode/medium/RestoreIPAddresses_93.java) |
+| 95 | Unique Binary Search Trees II | [UniqueBinarySearchTreesII_95.java](src/main/java/com/sid/leetcode/medium/UniqueBinarySearchTreesII_95.java) |
+| 96 | Unique Binary Search Trees | [UniqueBinarySearchTrees_96.java](src/main/java/com/sid/leetcode/medium/UniqueBinarySearchTrees_96.java) |
+| 98 | Validate Binary Search Tree | [ValidateBinarySearchTree_98.java](src/main/java/com/sid/leetcode/medium/ValidateBinarySearchTree_98.java) |
+| 99 | Recover Binary Search Tree | [RecoverBinarySearchTree_99.java](src/main/java/com/sid/leetcode/medium/RecoverBinarySearchTree_99.java) |
 
 ### Hard
 
@@ -727,6 +766,17 @@ Solutions are grouped by the difficulty used on LeetCode. Class names follow the
 | 41 | First Missing Positive | [FirstMissingPositive_41.java](src/main/java/com/sid/leetcode/hard/FirstMissingPositive_41.java) |
 | 42 | Trapping Rain Water | [TrappingRainWater_42.java](src/main/java/com/sid/leetcode/hard/TrappingRainWater_42.java) |
 | 44 | Wildcard Matching | [WildcardMatching_44.java](src/main/java/com/sid/leetcode/hard/WildcardMatching_44.java) |
+| 51 | N-Queens | [NQueens_51.java](src/main/java/com/sid/leetcode/hard/NQueens_51.java) |
+| 52 | N-Queens II | [NQueensII_52.java](src/main/java/com/sid/leetcode/hard/NQueensII_52.java) |
+| 60 | Permutation Sequence | [PermutationSequence_60.java](src/main/java/com/sid/leetcode/hard/PermutationSequence_60.java) |
+| 65 | Valid Number | [ValidNumber_65.java](src/main/java/com/sid/leetcode/hard/ValidNumber_65.java) |
+| 68 | Text Justification | [TextJustification_68.java](src/main/java/com/sid/leetcode/hard/TextJustification_68.java) |
+| 72 | Edit Distance | [EditDistance_72.java](src/main/java/com/sid/leetcode/hard/EditDistance_72.java) |
+| 76 | Minimum Window Substring | [MinimumWindowSubstring_76.java](src/main/java/com/sid/leetcode/hard/MinimumWindowSubstring_76.java) |
+| 84 | Largest Rectangle in Histogram | [LargestRectangleInHistogram_84.java](src/main/java/com/sid/leetcode/hard/LargestRectangleInHistogram_84.java) |
+| 85 | Maximal Rectangle | [MaximalRectangle_85.java](src/main/java/com/sid/leetcode/hard/MaximalRectangle_85.java) |
+| 87 | Scramble String | [ScrambleString_87.java](src/main/java/com/sid/leetcode/hard/ScrambleString_87.java) |
+| 97 | Interleaving String | [InterleavingString_97.java](src/main/java/com/sid/leetcode/hard/InterleavingString_97.java) |
 
 ### Additional LeetCode solutions
 
