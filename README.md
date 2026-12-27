@@ -651,7 +651,7 @@ Existing cryptography demonstrations remain under [security/encryption_decryptio
 **Base package:** `com.sid.leetcode`
 
 Solutions are grouped by the difficulty used on LeetCode. Class names follow the repository convention:
-`ProblemName_LeetCodeNumber.java`. The tables below cover LeetCode problems **1 through 25**. Existing solutions are linked at their current paths; newly added solutions use the same package and naming convention.
+`ProblemName_LeetCodeNumber.java`. The tables below cover LeetCode problems **1 through 50**. Existing solutions are linked at their current paths; newly added solutions use the same package and naming convention.
 
 ### Easy
 
@@ -663,6 +663,10 @@ Solutions are grouped by the difficulty used on LeetCode. Class names follow the
 | 14 | Longest Common Prefix | [LongestCommonPrefix_14.java](src/main/java/com/sid/leetcode/easy/LongestCommonPrefix_14.java) |
 | 20 | Valid Parentheses | [ValidParentheses_20.java](src/main/java/com/sid/leetcode/easy/ValidParentheses_20.java) |
 | 21 | Merge Two Sorted Lists | [MergeTwoSortedLists_21.java](src/main/java/com/sid/leetcode/easy/MergeTwoSortedLists_21.java) |
+| 26 | Remove Duplicates from Sorted Array | [RemoveDuplicatesFromSortedArray_26.java](src/main/java/com/sid/leetcode/easy/RemoveDuplicatesFromSortedArray_26.java) |
+| 27 | Remove Element | [RemoveElement_27.java](src/main/java/com/sid/leetcode/easy/RemoveElement_27.java) |
+| 28 | Find the Index of the First Occurrence in a String | [FindIndexOfFirstOccurrenceInString_28.java](src/main/java/com/sid/leetcode/easy/FindIndexOfFirstOccurrenceInString_28.java) |
+| 35 | Search Insert Position | [SearchInsertPosition_35.java](src/main/java/com/sid/leetcode/easy/SearchInsertPosition_35.java) |
 
 ### Medium
 
@@ -683,6 +687,21 @@ Solutions are grouped by the difficulty used on LeetCode. Class names follow the
 | 19 | Remove Nth Node From End of List | [RemoveNthNodeFromEndOfList_19.java](src/main/java/com/sid/leetcode/medium/RemoveNthNodeFromEndOfList_19.java) |
 | 22 | Generate Parentheses | [GenerateParentheses_22.java](src/main/java/com/sid/leetcode/medium/GenerateParentheses_22.java) |
 | 24 | Swap Nodes in Pairs | [SwapNodesInPairs_24.java](src/main/java/com/sid/leetcode/medium/SwapNodesInPairs_24.java) |
+| 29 | Divide Two Integers | [DivideTwoIntegers_29.java](src/main/java/com/sid/leetcode/medium/DivideTwoIntegers_29.java) |
+| 31 | Next Permutation | [NextPermutation_31.java](src/main/java/com/sid/leetcode/medium/NextPermutation_31.java) |
+| 33 | Search in Rotated Sorted Array | [SearchInRotatedSortedArray_33.java](src/main/java/com/sid/leetcode/medium/SearchInRotatedSortedArray_33.java) |
+| 34 | Find First and Last Position of Element in Sorted Array | [FindFirstAndLastPositionOfElementInSortedArray_34.java](src/main/java/com/sid/leetcode/medium/FindFirstAndLastPositionOfElementInSortedArray_34.java) |
+| 36 | Valid Sudoku | [ValidSudoku_36.java](src/main/java/com/sid/leetcode/medium/ValidSudoku_36.java) |
+| 38 | Count and Say | [CountAndSay_38.java](src/main/java/com/sid/leetcode/medium/CountAndSay_38.java) |
+| 39 | Combination Sum | [CombinationSum_39.java](src/main/java/com/sid/leetcode/medium/CombinationSum_39.java) |
+| 40 | Combination Sum II | [CombinationSumII_40.java](src/main/java/com/sid/leetcode/medium/CombinationSumII_40.java) |
+| 43 | Multiply Strings | [MultiplyStrings_43.java](src/main/java/com/sid/leetcode/medium/MultiplyStrings_43.java) |
+| 45 | Jump Game II | [JumpGameII_45.java](src/main/java/com/sid/leetcode/medium/JumpGameII_45.java) |
+| 46 | Permutations | [Permutations_46.java](src/main/java/com/sid/leetcode/medium/Permutations_46.java) |
+| 47 | Permutations II | [PermutationsII_47.java](src/main/java/com/sid/leetcode/medium/PermutationsII_47.java) |
+| 48 | Rotate Image | [RotateImage_48.java](src/main/java/com/sid/leetcode/medium/RotateImage_48.java) |
+| 49 | Group Anagrams | [GroupAnagrams_49.java](src/main/java/com/sid/leetcode/medium/GroupAnagrams_49.java) |
+| 50 | Pow(x, n) | [PowXN_50.java](src/main/java/com/sid/leetcode/medium/PowXN_50.java) |
 
 ### Hard
 
@@ -692,6 +711,12 @@ Solutions are grouped by the difficulty used on LeetCode. Class names follow the
 | 10 | Regular Expression Matching | [RegularExpressionMatching_10.java](src/main/java/com/sid/leetcode/hard/RegularExpressionMatching_10.java) |
 | 23 | Merge k Sorted Lists | [MergeKSortedLists_23.java](src/main/java/com/sid/leetcode/hard/MergeKSortedLists_23.java) |
 | 25 | Reverse Nodes in k-Group | [ReverseNodesInKGroup_25.java](src/main/java/com/sid/leetcode/hard/ReverseNodesInKGroup_25.java) |
+| 30 | Substring with Concatenation of All Words | [SubstringWithConcatenationOfAllWords_30.java](src/main/java/com/sid/leetcode/hard/SubstringWithConcatenationOfAllWords_30.java) |
+| 32 | Longest Valid Parentheses | [LongestValidParentheses_32.java](src/main/java/com/sid/leetcode/hard/LongestValidParentheses_32.java) |
+| 37 | Sudoku Solver | [SudokuSolver_37.java](src/main/java/com/sid/leetcode/hard/SudokuSolver_37.java) |
+| 41 | First Missing Positive | [FirstMissingPositive_41.java](src/main/java/com/sid/leetcode/hard/FirstMissingPositive_41.java) |
+| 42 | Trapping Rain Water | [TrappingRainWater_42.java](src/main/java/com/sid/leetcode/hard/TrappingRainWater_42.java) |
+| 44 | Wildcard Matching | [WildcardMatching_44.java](src/main/java/com/sid/leetcode/hard/WildcardMatching_44.java) |
 
 ### Additional LeetCode solutions
 
