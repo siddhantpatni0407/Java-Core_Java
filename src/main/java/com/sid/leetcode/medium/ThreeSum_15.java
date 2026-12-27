@@ -5,27 +5,41 @@ import java.util.Arrays;
 import java.util.List;
 
 /**
- * LeetCode 15 - 3Sum.
- * Sorts the array, fixes one value, and uses two pointers to find pairs
- * that complete a zero sum. Duplicate values are skipped.
+ * LeetCode 15 - 3Sum
  *
- * Time: O(N^2), Space: O(1) auxiliary space excluding the result
- * (the input array is sorted in place).
+ * Problem definition:
+ * Find all distinct triplets of array values whose sum is zero.
+ *
+ * Input:
+ * An integer array nums.
+ *
+ * Expected output:
+ * Return a list of unique triplets [a, b, c] whose values sum to zero.
+ *
+ * Rules and constraints:
+ * A triplet uses three different indices. The result must not contain duplicate value combinations; output order is irrelevant.
+ *
+ * Example:
+ * nums = [-1, 0, 1, 2, -1, -4]
+ * [[-1, -1, 2], [-1, 0, 1]].
+ *
+ * Solution overview:
+ * Sort the input, fix one value, and use two pointers while skipping duplicates. O(N squared) time.
+ *
+ * Problem link:
+ * https://leetcode.com/problems/3sum/
  */
 public class ThreeSum_15 {
-
     public List<List<Integer>> threeSum(int[] nums) {
         List<List<Integer>> result = new ArrayList<>();
         if (nums == null || nums.length < 3) {
             return result;
         }
-
         Arrays.sort(nums);
         for (int i = 0; i < nums.length - 2; i++) {
             if (i > 0 && nums[i] == nums[i - 1]) {
                 continue;
             }
-
             int left = i + 1;
             int right = nums.length - 1;
             while (left < right) {
@@ -34,8 +48,10 @@ public class ThreeSum_15 {
                     result.add(Arrays.asList(nums[i], nums[left], nums[right]));
                     left++;
                     right--;
-                    while (left < right && nums[left] == nums[left - 1]) left++;
-                    while (left < right && nums[right] == nums[right + 1]) right--;
+                    while (left < right && nums[left] == nums[left - 1])
+                        left++;
+                    while (left < right && nums[right] == nums[right + 1])
+                        right--;
                 } else if (sum < 0) {
                     left++;
                 } else {
@@ -47,6 +63,14 @@ public class ThreeSum_15 {
     }
 
     public static void main(String[] args) {
-        System.out.println(new ThreeSum_15().threeSum(new int[]{-1, 0, 1, 2, -1, -4}));
+        System.out.println(new ThreeSum_15().threeSum(new int[]{
+            -1,
+            0,
+            1,
+            2,
+            -1,
+            -4
+        }
+        ));
     }
 }

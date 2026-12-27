@@ -1,22 +1,3 @@
-/**
- * Leetcode Problem 1 : Two Sum
- * Link : https://leetcode.com/problems/two-sum/description/
- * <p>
- * Given an array of integers, return indices of the two numbers such that
- * they add up to a specific target.
- * <p>
- * Assumptions:
- * - Each input has exactly one solution.
- * - The same element may not be used twice.
- * <p>
- * Example:
- * Input: nums = [2, 7, 11, 15], target = 9
- * Output: [0, 1]
- * <p>
- * Because nums[0] + nums[1] = 2 + 7 = 9
- * <p>
- */
-
 package com.sid.leetcode.easy;
 
 import java.util.Arrays;
@@ -24,14 +5,31 @@ import java.util.HashMap;
 import java.util.Map;
 
 /**
- * Solves the Two Sum problem using HashMap for efficient lookup.
- * Time Complexity: O(n)
- * Space Complexity: O(n)
- * <p>
- * Author: Siddhant Patni
+ * LeetCode 1 - Two Sum
+ *
+ * Problem definition:
+ * Given an integer array and a target, identify two different array elements whose values sum to the target.
+ *
+ * Input:
+ * An integer array nums and an integer target.
+ *
+ * Expected output:
+ * Return the two zero-based indices of the selected elements.
+ *
+ * Rules and constraints:
+ * The same index cannot be used twice. Exactly one valid pair is guaranteed; return indices rather than values.
+ *
+ * Example:
+ * nums = [2, 7, 11, 15], target = 9
+ * [0, 1]. The values at these positions add up to 9.
+ *
+ * Solution overview:
+ * Use a hash map to look up each value's complement in one pass. Expected O(N) time and O(N) space.
+ *
+ * Problem link:
+ * https://leetcode.com/problems/two-sum/
  */
 public class TwoSum_1 {
-
     /**
      * Finds indices of two numbers that add up to the target.
      *
@@ -41,7 +39,6 @@ public class TwoSum_1 {
      */
     public int[] twoSum(int[] nums, int target) {
         Map<Integer, Integer> foundSet = new HashMap<>();
-
         int[] returns = new int[2];
         for (int i = 0; i < nums.length; i++) {
             int now = nums[i];
@@ -59,27 +56,36 @@ public class TwoSum_1 {
 
     public static void main(String[] args) {
         TwoSum_1 ts = new TwoSum_1();
-
         int[][] testCases = {
-                {2, 7, 11, 15},
-                {1, 2, 3},
-                {3, 3},
-                {0, 4, 3, 0}
+            {
+                2,
+                7,
+                11,
+                15
+            },
+            {
+                1, 2, 3
+            },
+            {
+                3, 3
+            },
+            {
+                0, 4, 3, 0
+            }
         };
-        int[] targets = {9, 5, 6, 0};
-
+        int[] targets = {
+            9,
+            5,
+            6,
+            0
+        };
         for (int i = 0; i < testCases.length; i++) {
             try {
                 int[] result = ts.twoSum(testCases[i], targets[i]);
-                System.out.println("Input: " + Arrays.toString(testCases[i]) +
-                        ", Target: " + targets[i] +
-                        " → Output: " + Arrays.toString(result));
+                System.out.println("Input: " + Arrays.toString(testCases[i]) + ", Target: " + targets[i] + " → Output: " + Arrays.toString(result));
             } catch (IllegalArgumentException e) {
-                System.out.println("Input: " + Arrays.toString(testCases[i]) +
-                        ", Target: " + targets[i] +
-                        " → " + e.getMessage());
+                System.out.println("Input: " + Arrays.toString(testCases[i]) + ", Target: " + targets[i] + " → " + e.getMessage());
             }
         }
     }
-
 }

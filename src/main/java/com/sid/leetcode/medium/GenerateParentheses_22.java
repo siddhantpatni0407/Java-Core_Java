@@ -4,15 +4,31 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * LeetCode 22 - Generate Parentheses.
- * Backtracking adds '(' while fewer than n are used and ')' only when
- * doing so cannot create an invalid prefix.
+ * LeetCode 22 - Generate Parentheses
  *
- * Time: O(Cn * n), where Cn is the nth Catalan number.
- * Space: O(n) auxiliary recursion space, excluding results.
+ * Problem definition:
+ * Generate every distinct string containing n pairs of parentheses that forms a valid balanced expression.
+ *
+ * Input:
+ * An integer n representing the number of parenthesis pairs.
+ *
+ * Expected output:
+ * Return all valid combinations in any order.
+ *
+ * Rules and constraints:
+ * Every opening parenthesis must be matched by a closing parenthesis, and no prefix may contain more closing than opening parentheses. For n = 0, the empty string is the only combination.
+ *
+ * Example:
+ * n = 3
+ * ["((()))", "(()())", "(())()", "()(())", "()()()"].
+ *
+ * Solution overview:
+ * Backtrack by adding an opening parenthesis while fewer than n are used, and a closing one only when it keeps the prefix valid. Output-sensitive Catalan growth.
+ *
+ * Problem link:
+ * https://leetcode.com/problems/generate-parentheses/
  */
 public class GenerateParentheses_22 {
-
     public List<String> generateParenthesis(int n) {
         if (n < 0) {
             throw new IllegalArgumentException("n cannot be negative");
@@ -22,13 +38,11 @@ public class GenerateParentheses_22 {
         return result;
     }
 
-    private void backtrack(int n, int open, int close,
-                           StringBuilder current, List<String> result) {
+    private void backtrack(int n, int open, int close, StringBuilder current, List<String> result) {
         if (current.length() == 2 * n) {
             result.add(current.toString());
             return;
         }
-
         if (open < n) {
             current.append('(');
             backtrack(n, open + 1, close, current, result);

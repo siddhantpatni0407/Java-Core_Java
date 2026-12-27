@@ -4,18 +4,43 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * LeetCode 17 - Letter Combinations of a Phone Number.
- * Backtracking appends one valid letter for each digit and explores
- * all combinations before restoring the StringBuilder to its prior state.
+ * LeetCode 17 - Letter Combinations of a Phone Number
  *
- * Time: O(4^N * N) upper bound, Space: O(N) recursion/output-building space.
+ * Problem definition:
+ * Generate every possible letter string represented by a sequence of phone keypad digits.
+ *
+ * Input:
+ * A string digits containing digits from 2 through 9.
+ *
+ * Expected output:
+ * Return all possible letter combinations in any order.
+ *
+ * Rules and constraints:
+ * Each digit maps to its traditional telephone keypad letters. An empty input produces an empty result.
+ *
+ * Example:
+ * digits = "23"
+ * ["ad", "ae", "af", "bd", "be", "bf", "cd", "ce", "cf"].
+ *
+ * Solution overview:
+ * Use backtracking to choose one mapped letter for each digit. O(4^N * N) upper-bound time, with O(N) recursion depth plus result storage.
+ *
+ * Problem link:
+ * https://leetcode.com/problems/letter-combinations-of-a-phone-number/
  */
 public class LetterCombinationsOfPhoneNumber_17 {
-
     private static final String[] LETTERS = {
-            "", "", "abc", "def", "ghi", "jkl", "mno", "pqrs", "tuv", "wxyz"
+        "",
+        "",
+        "abc",
+        "def",
+        "ghi",
+        "jkl",
+        "mno",
+        "pqrs",
+        "tuv",
+        "wxyz"
     };
-
     public List<String> letterCombinations(String digits) {
         List<String> result = new ArrayList<>();
         if (digits == null || digits.isEmpty()) {
@@ -35,7 +60,6 @@ public class LetterCombinationsOfPhoneNumber_17 {
             result.add(current.toString());
             return;
         }
-
         String choices = LETTERS[digits.charAt(index) - '0'];
         for (int i = 0; i < choices.length(); i++) {
             current.append(choices.charAt(i));
